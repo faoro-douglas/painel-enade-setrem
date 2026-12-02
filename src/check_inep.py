@@ -40,7 +40,7 @@ RET_FIX = {
     "retificacao-740594934": ("27/10/2026", "2026-10-27"),  # ret. 27/10/2026 do Edital 49 (Questionário do Ingressante -> 30/10)
 }
 
-INCLUI = re.compile(r"edital|portaria|retifica", re.I)
+INCLUI = re.compile(r"edital|portaria|retifica|nota t[eé]cnica|instru[cç][aã]o normativa|resolu[cç][aã]o|delibera[cç][aã]o", re.I)
 EXCLUI = re.compile(r"medicina|enamed|rede nacional de certificadores|\bRNC\b|"
                     r"interlocutores do enem|chamada p[uú]blica|resultados da chamada|colaboradores|"
                     r"exame nacional do ensino m[eé]dio|\benem\b|\bsaeb\b|celpe-?bras|revalida|encceja", re.I)

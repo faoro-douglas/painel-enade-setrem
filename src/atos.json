@@ -1,5 +1,23 @@
 [
  {
+  "key": "retificação, de 02 de dezembro de 2026 (que retifica edital inep nº 49, de 24 de abril de ",
+  "d": "02/12/2026",
+  "iso": "2026-12-02",
+  "titulo": "Retificação, de 02 de dezembro de 2026 (que retifica Edital INEP nº 49, de 24 de abril de 2026)",
+  "link": "https://mecnormas.mec.gov.br/pesquisa/detalhar/16112",
+  "fonte": "MEC",
+  "ementa": "Torna públicas as diretrizes, os procedimentos, os prazos e os demais aspectos relativos à realização da edição de 2026 do Exame Nacional de Desempenho dos Estudantes (Enade)"
+ },
+ {
+  "key": "retificação no edital nº 49, de 24 de abril de 2026: torna públicas as diretrizes, os proc",
+  "d": "27/10/2026",
+  "iso": "2026-10-27",
+  "titulo": "Retificação no edital nº 49, de 24 de abril de 2026: torna públicas as diretrizes, os procedimentos, os prazos e os demais aspectos relativos à realização da edição do Enade 2026",
+  "link": "https://www.in.gov.br/web/dou/-/retificacao-740594934",
+  "fonte": "INEP",
+  "ementa": ""
+ },
+ {
   "key": "retificação, de 01 de outubro de 2026 (que retifica edital inep nº 67, de 22 de maio de 20",
   "d": "01/10/2026",
   "iso": "2026-10-01",
@@ -54,6 +72,15 @@
   "ementa": "CONVOCAÇÃO DOS SUPERVISORES DE ESTÁGIO CURRICULAR SUPERVISIONADO DA AVALIAÇÃO DA PRÁTICA (AP) DO ENADE DAS LICENCIATURAS, DAS EDIÇÕES 2024 E 2025, PARA ATUALIZAÇÃO CADASTRAL NO SISTEMA ENADE, COM VISTAS À VIABILIZAÇÃO DO"
  },
  {
+  "key": "retificação no edital nº 67, de 22 de maio de 2026: diretrizes, procedimentos, prazos e os",
+  "d": "22/05/2026",
+  "iso": "2026-05-22",
+  "titulo": "Retificação no edital nº 67, de 22 de maio de 2026: diretrizes, procedimentos, prazos e os demais aspectos relativos à realização da edição de 2026 da PND",
+  "link": "https://www.in.gov.br/web/dou/-/retificacao-728480497",
+  "fonte": "INEP",
+  "ementa": ""
+ },
+ {
   "key": "edital-67-2026",
   "d": "22/05/2026",
   "iso": "2026-05-22",
@@ -84,10 +111,10 @@
   "key": "edital-49-2026",
   "d": "24/04/2026",
   "iso": "2026-04-24",
-  "titulo": "Edital INEP nº 49, de 24 de abril de 2026",
-  "link": "https://mecnormas.mec.gov.br/pesquisa/detalhar/14487",
-  "fonte": "MEC",
-  "ementa": "Torna públicas as diretrizes, os procedimentos, os prazos e os demais aspectos relativos à realização da edição de 2026 do Exame Nacional de Desempenho dos Estudantes (Enade)."
+  "titulo": "Edital nº 49, de 24 de abril de 2026: diretrizes, os procedimentos, os prazos e os demais aspectos relativos à realização da edição de 2026 do Enade",
+  "link": "https://www.in.gov.br/web/dou/-/edital-n-49-de-24-de-abril-de-2026-701698729",
+  "fonte": "INEP",
+  "ementa": ""
  },
  {
   "key": "portaria-154-2026",
@@ -115,6 +142,24 @@
   "link": "https://mecnormas.mec.gov.br/pesquisa/detalhar/9233",
   "fonte": "MEC",
   "ementa": "Dispõe sobre a Prova Nacional Docente - PND."
+ },
+ {
+  "key": "retificação no edital nº 30, de 30 de março de 2026: dispõe sobre as as diretrizes, os pro",
+  "d": "30/03/2026",
+  "iso": "2026-03-30",
+  "titulo": "Retificação no edital nº 30, de 30 de março de 2026: dispõe sobre as as diretrizes, os procedimentos, os prazos e os demais aspectos relativos à realização da edição de 2026 do Enade das Licenciaturas",
+  "link": "https://www.in.gov.br/web/dou/-/retificacao-712016305",
+  "fonte": "INEP",
+  "ementa": ""
+ },
+ {
+  "key": "edital-30-2026",
+  "d": "30/03/2026",
+  "iso": "2026-03-30",
+  "titulo": "Edital nº 30, de 30 de março de 2026: torna públicas as diretrizes, os procedimentos, os prazos e os demais aspectos relativos à realização da edição de 2026 para os cursos de licenciaturas",
+  "link": "https://www.in.gov.br/web/dou/-/edital-n-30-de-30-de-marco-de-2026-697037834",
+  "fonte": "INEP",
+  "ementa": ""
  },
  {
   "key": "portaria-276-2026",
@@ -147,19 +192,19 @@
   "key": "portaria-331-2025",
   "d": "26/05/2025",
   "iso": "2025-05-26",
-  "titulo": "Portaria INEP nº 331, de 26 de maio de 2025",
-  "link": "https://mecnormas.mec.gov.br/pesquisa/detalhar/4993",
-  "fonte": "MEC",
-  "ementa": "Dispõe sobre a Matriz de Referência do componente específico de Licenciatura em Pedagogia, no âmbito do Exame Nacional de Desempenho dos Estudantes (Enade) das Licenciaturas e da Prova Nacional Docente (PND), a partir da"
+  "titulo": "Portaria nº 331, de 26 de maio de 2025: Matriz de Referência do componente específico de Licenciatura em Pedagogia",
+  "link": "https://www.in.gov.br/web/dou/-/portaria-n-331-de-26-de-maio-de-2025-632239272",
+  "fonte": "INEP",
+  "ementa": ""
  },
  {
   "key": "portaria-315-2025",
   "d": "26/05/2025",
   "iso": "2025-05-26",
-  "titulo": "Portaria INEP nº 315, de 26 de maio de 2025",
-  "link": "https://mecnormas.mec.gov.br/pesquisa/detalhar/4977",
-  "fonte": "MEC",
-  "ementa": "Dispõe sobre a Matriz de Referência do componente de Formação Geral Docente, no âmbito do Exame Nacional de Desempenho dos Estudantes (Enade) das Licenciaturas e da Prova Nacional Docente (PND), a partir da edição 2025."
+  "titulo": "Portaria nº 315, de 26 de maio de 2025: Matriz de Referência do componente de Formação Geral Docente",
+  "link": "https://www.in.gov.br/web/dou/-/portaria-n-315-de-26-de-maio-de-2025-632236512",
+  "fonte": "INEP",
+  "ementa": ""
  },
  {
   "key": "portaria-202-2025",
@@ -178,5 +223,23 @@
   "link": "https://mecnormas.mec.gov.br/pesquisa/detalhar/10373",
   "fonte": "MEC",
   "ementa": "Publicar os resultados do Conceito Enade referentes ao ano de 2023, conforme Anexo I, os resultados do Indicador de Diferença entre os Desempenhos Observado e Esperado referentes ao ano de 2023 (IDD 2023), conforme Anexo"
+ },
+ {
+  "key": "retificação do edital nº 49/2026: torna públicas as diretrizes, os procedimentos, os prazo",
+  "d": "",
+  "iso": "",
+  "titulo": "Retificação do edital nº 49/2026: torna públicas as diretrizes, os procedimentos, os prazos e os demais aspectos relativos à realização da edição de 2026 Enade",
+  "link": "https://www.in.gov.br/web/dou/-/edital-de-retificacao-735883304",
+  "fonte": "INEP",
+  "ementa": ""
+ },
+ {
+  "key": "retificação do edital nº 49/2026: diretrizes, os procedimentos, os prazos e os demais aspe",
+  "d": "",
+  "iso": "",
+  "titulo": "Retificação do edital nº 49/2026: diretrizes, os procedimentos, os prazos e os demais aspectos relativos à realização da edição de 2026 do Enade",
+  "link": "https://www.in.gov.br/web/dou/-/edital-de-retificacao-735883304",
+  "fonte": "INEP",
+  "ementa": ""
  }
 ]
