@@ -38,6 +38,8 @@ NOVI_AUTO = "novidades_auto.json"  # novidades detectadas (aba Novidades)
 # do link. Quando o monitor acusar uma nova retificação, acrescentar a linha aqui.
 RET_FIX = {
     "retificacao-740594934": ("27/10/2026", "2026-10-27"),  # ret. 27/10/2026 do Edital 49 (Questionário do Ingressante -> 30/10)
+    "edital-de-retificacao-735883304": ("09/09/2026", "2026-09-09"),  # ret. 09/09/2026 do Edital 49 (torna públicas diretrizes/prazos; D.O.U. 09/09, conf. ABMES leg. 5649)
+    "edital-730698839": ("10/08/2026", "2026-08-10"),  # republicação 10/08/2026 do Edital 49 (único evento entre 24/04 e 09/09; conf. ABMES leg. 5614, Ed.149 S3 p.58-63)
 }
 
 INCLUI = re.compile(r"edital|portaria|retifica|nota t[eé]cnica|instru[cç][aã]o normativa|resolu[cç][aã]o|delibera[cç][aã]o", re.I)
@@ -185,8 +187,14 @@ def main():
         return
 
     by = {}
+    seen_links = set()
     for a in inep + mec:   # INEP primeiro -> prioriza o link do Diário Oficial na deduplicação
-        by.setdefault(a["key"], a)
+        lk = (a.get("link") or "").strip()
+        if (lk and lk in seen_links) or a["key"] in by:   # mesmo ato (mesmo link do DOU, ou mesma key) -> não duplica
+            continue
+        by[a["key"]] = a
+        if lk:
+            seen_links.add(lk)
     for a in by.values():                       # corrige datas de retificações conhecidas (pelo link)
         for slug, (dd, ii) in RET_FIX.items():
             if slug in (a.get("link") or ""):
