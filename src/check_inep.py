@@ -32,6 +32,7 @@ def mec_url(aid, page=1):
 ANO_MIN = 2025                      # ciclo atual (matrizes de licenciatura saíram em 2025)
 ATOS = "atos.json"                 # lista completa atual de atos ENADE/PND (para o painel)
 NOVI_AUTO = "novidades_auto.json"  # novidades detectadas (aba Novidades)
+ATOS_MANUAIS = "atos_manuais.json" # camada fixa: atos verificados à mão que as fontes automáticas não trazem (nunca somem)
 
 # Retificações cuja data de PUBLICAÇÃO não vem do título nem da fonte (o título traz a
 # data do edital-mãe, e a origem INEP/DOU não manda dataDePublicacao). Fixadas pelo trecho
@@ -199,18 +200,40 @@ def main():
         for slug, (dd, ii) in RET_FIX.items():
             if slug in (a.get("link") or ""):
                 a["d"], a["iso"] = dd, ii
-    cur = sorted(by.values(), key=lambda a: a["iso"] or "0000", reverse=True)
+    cur_auto = sorted(by.values(), key=lambda a: a["iso"] or "0000", reverse=True)
 
     first = not os.path.exists(ATOS)
     prevkeys = set(a.get("key") for a in load(ATOS, []))
+
+    # Camada fixa (atos_manuais.json): atos verificados à mão — acrescenta os que as fontes
+    # automáticas não trazem (ou que poderiam cair) e os mantém SEMPRE, em ordem de data.
+    manuais = load(ATOS_MANUAIS, [])
+    cur = list(cur_auto)
+    have_links = set((a.get("link") or "").strip() for a in cur if (a.get("link") or "").strip())
+    have_keys = set(a.get("key") for a in cur)
+    nman = 0
+    for m in manuais:
+        lk = (m.get("link") or "").strip()
+        if (lk and lk in have_links) or m.get("key") in have_keys:
+            continue
+        cur.append(m)
+        have_keys.add(m.get("key"))
+        if lk:
+            have_links.add(lk)
+        nman += 1
+    if nman:
+        cur = sorted(cur, key=lambda a: a.get("iso") or "0000", reverse=True)
+
     io.open(ATOS, "w", encoding="utf-8").write(json.dumps(cur, ensure_ascii=False, indent=1))
-    print("Atos ENADE/PND no total: %d (INEP+MEC, deduplicados)" % len(cur))
+    print("Atos ENADE/PND no total: %d (%d automáticos + %d da camada fixa)" % (len(cur), len(cur_auto), nman))
 
     if first:
         print("Baseline criado (primeira execução — nada reportado).")
         return
 
-    novos = [a for a in cur if a["key"] not in prevkeys]
+    # Novidades: só o que as FONTES AUTOMÁTICAS trouxeram de novo (a camada fixa não vira "novidade")
+    manual_keys = set(m.get("key") for m in manuais)
+    novos = [a for a in cur_auto if a["key"] not in prevkeys and a["key"] not in manual_keys]
     if not novos:
         print("Sem novidades nesta semana.")
         return
