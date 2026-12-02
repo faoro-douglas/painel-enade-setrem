@@ -478,13 +478,15 @@ var DATA = {
    {d:'20/11/2026 a 29/01/2027',s:mk(2026,11,20),e:mk(2027,1,29),t:'Análise e deliberação das dispensas pela IES (PND)',w:'Coordenador',de:'A IES analisa e delibera sobre os pedidos de dispensa dos estudantes.'},
    {d:'20/11/2026 a 29/01/2027',s:mk(2026,11,20),e:mk(2027,1,29),t:'Análise, pelo Inep, das dispensas solicitadas pela IES (PND)',w:'INEP',de:'O Inep analisa e delibera sobre os pedidos de dispensa feitos pela IES.'},
    {d:'A partir de 26/11/2026',s:mk(2026,11,26),e:null,t:'AP — Declaração de Responsabilidade da IES (2º período)',w:'Coordenador',de:'Avaliação da Prática, 2º período.'},
+   {d:'03 a 07/12/2026',s:mk(2026,12,3),e:mk(2026,12,7),t:'Manifestação sobre os insumos do Conceito Enade das Licenciaturas',w:'Procuradoria',de:'Ação do PI (Portaria Inep 599/2026): no Módulo de Manifestações do e-MEC, conferir os insumos do Conceito das Licenciaturas 2026 (nº de concluintes inscritos e de participantes com resultados válidos) e manifestar se houver erro. Etapa única e restrita; ausência de manifestação = concordância.'},
    {d:'03/12 a 14/12/2026',s:mk(2026,12,3),e:mk(2026,12,14),t:'Questionário do Coordenador de Curso',w:'Coordenador',de:'O coordenador preenche o Questionário do Coordenador no Sistema Enade. Prazo alterado para 03/12 a 14/12 na retificação de 02/12/2026 (antes 30/11 a 04/12).'},
    {d:'15/12/2026',s:mk(2026,12,15),e:mk(2026,12,15),t:'Resultado do recurso e versão final dos gabaritos das objetivas (PND)',w:'INEP / Estudante',de:'O Inep divulga o resultado dos recursos e a versão final dos gabaritos das objetivas.'},
    {d:'15/12/2026',s:mk(2026,12,15),e:mk(2026,12,15),t:'Resultado individual na PND e Boletim de Desempenho Individual',w:'INEP / Estudante',de:'O Inep divulga o resultado individual na Avaliação Teórica e o Boletim de Desempenho Individual.'},
+   {d:'A partir de 15/12/2026',s:mk(2026,12,15),e:null,t:'Divulgação do Conceito Enade das Licenciaturas',w:'INEP / Coordenador / Estudante',de:'A Portaria Inep 599/2026 fixa a divulgação do Conceito Enade das Licenciaturas 2026 a partir de 15/12/2026. Antes, o Edital 49 (Anexo III) previa o Conceito junto com os microdados em 10/03/2027.'},
    {d:'A partir de 26/01/2027',s:mk(2027,1,26),e:null,t:'Divulgação do Boletim de Desempenho do Enade',w:'INEP / Estudante',de:'O Inep divulga o Boletim de Desempenho do Enade.'},
    {d:'01/02/2027',s:mk(2027,2,1),e:mk(2027,2,1),t:'Recurso das dispensas do estudante indeferidas pela IES (PND)',w:'Estudante / Coordenador',de:'O Edital 49 (Anexo III) atribui ao coordenador; o Edital 67 (Anexo I) ao estudante. Na dúvida, ambos acompanham.'},
    {d:'01/02/2027',s:mk(2027,2,1),e:mk(2027,2,1),t:'Recurso das dispensas da IES indeferidas pelo Inep (PND)',w:'Coordenador',de:'A IES pode recorrer do indeferimento da dispensa pelo Inep.'},
-   {d:'A partir de 10/03/2027',s:mk(2027,3,10),e:null,t:'Divulgação dos resultados: Microdados e Conceito Enade',w:'INEP / Coordenador / Estudante',de:'O Inep divulga os Microdados e o Conceito Enade das Licenciaturas 2026.'},
+   {d:'A partir de 10/03/2027',s:mk(2027,3,10),e:null,t:'Divulgação dos Microdados do Enade (Licenciaturas)',w:'INEP / Coordenador / Estudante',de:'O Inep divulga os Microdados das Licenciaturas 2026 (Edital 49, Anexo III, item XXX). O Conceito Enade já sai antes, a partir de 15/12/2026 (Portaria Inep 599/2026).'},
    {d:'Até 12/03/2027',s:null,e:mk(2027,3,12),t:'Resultado dos recursos de dispensa (estudante e IES)',w:'INEP',de:'O Inep divulga o resultado dos recursos de dispensa.'},
    {d:'02/08/2027',s:mk(2027,8,2),e:mk(2027,8,2),t:'Regularização de estudantes por ato do Inep',w:'INEP',de:'O Inep regulariza estudantes por ato próprio, quando cabível.'}
   ],
@@ -500,6 +502,7 @@ var DATA = {
    {b:'Registrar não enquadramento, se for o caso',s:'27/04 a 18/05/2026: registrar a declaração de não enquadramento do curso. Ação exclusiva do PI.'},
    {b:'Retificar enquadramento e inscrições de concluintes',s:'19 a 27/05/2026: corrigir, com o coordenador, o enquadramento e as inscrições de concluintes.'},
    {b:'Acompanhar as ações dos inscritos até a regularização',s:'Contínuo: acompanhar, com o coordenador, tudo o que os estudantes inscritos precisam fazer, até a regularização.'},
+   {b:'Manifestação sobre os insumos do Conceito Enade (Licenciaturas)',s:'03 a 07/12/2026 (Portaria Inep 599/2026): conferir, no Módulo de Manifestações do e-MEC, os insumos do Conceito das Licenciaturas 2026 (concluintes inscritos e participantes com resultados válidos) e manifestar se houver erro. Silêncio = concordância; após a divulgação (a partir de 15/12) não muda mais.'},
    {b:'Acompanhar a regularidade e os resultados',s:'Conferir a regularidade geral e acompanhar a divulgação dos resultados (Boletim / Conceito Enade).'}
   ],
   coord:[
@@ -818,7 +821,7 @@ function renderProvas(){
   h+='<a class="pg-btn" href="'+PROVAS+'" target="_blank" rel="noopener">Abrir provas e gabaritos (INEP) ›</a>';
   h+='</div>';
   if(!lic){
-    if(c.wait){ var ap=(c.ano||'').replace(/\s*\(.*\)/,''); h+='<p class="note"><b>Próxima avaliação: '+esc(ap)+' (provável)</b> — o ENADE dos bacharelados é trienal e o edital desse ano ainda não foi publicado; a data só é confirmada quando ele sair (o monitor avisa).</p>'; }
+    if(c.wait){ var ap=(c.ano||'').replace(/\s*\(.*\)/,''); h+='<p class="note"><b>Próxima avaliação: '+esc(ap)+' (provável)</b> — o ENADE dos bacharelados é trienal, com as áreas de cada ano definidas pela Portaria MEC 610/2024; o edital desta edição ainda não foi publicado, então a data só se confirma quando ele sair (o monitor avisa).</p>'; }
     else { h+='<p class="note"><b>Em avaliação no ciclo atual ('+esc((c.ano||'').replace(/\s*\(.*\)/,''))+')</b>, conforme o edital.</p>'; }
   }
   if(lic){
