@@ -92,6 +92,13 @@
     color:var(--muted);background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:1px 7px}
   .course.wait .dot{opacity:.72}
   .course.wait .nm{color:var(--muted)}
+  .course .pi-alert{position:absolute;bottom:8px;right:10px;display:none;font-size:10px;font-weight:700;
+    letter-spacing:.3px;background:var(--amber);color:#fff;border-radius:999px;padding:1px 7px;line-height:1.5}
+  body.pi .course .pi-alert{display:inline-block}
+  body.pi .course.has-pi{box-shadow:var(--shadow),0 0 0 1.6px var(--amber)}
+  .cal-course{display:inline-block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.3px;
+    padding:2px 7px;border-radius:6px;background:var(--surface2);color:var(--muted);border:1px solid var(--line);margin-right:7px}
+  .pi-course-h{font-family:var(--font-d);font-size:15px;margin:16px 0 6px;color:var(--ink)}
 
   nav.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:4px;
     border-bottom:1px solid var(--line);scrollbar-width:thin}
@@ -710,7 +717,7 @@ function calItem(it){
   var whcls = cls==='soon'?'s-urgent':(cls==='now'?'s-now':(cls==='next'?'s-soon':'s-past'));
   var pf=(isPI && it.aud.indexOf('Procuradoria')>=0)?' pi-focus':'';
   return '<div class="cal-item '+cls+pf+'"><div class="cal-bar"></div><div class="cal-bd">'+
-    '<div class="cal-top"><span class="cal-date tnum">'+esc(p.d)+'</span>'+
+    '<div class="cal-top">'+(it.course?'<span class="cal-course">'+esc(it.course)+'</span>':'')+'<span class="cal-date tnum">'+esc(p.d)+'</span>'+
     '<span class="cal-when '+whcls+'">'+esc(when)+'</span></div>'+
     '<div class="cal-ti">'+esc(p.t)+'</div>'+
     '<div class="cal-de">'+esc(p.de)+'</div>'+
@@ -760,6 +767,81 @@ function checklist(arr,titulo,cx,piFlag,hintTxt){
   return '<div class="panel-head"><h2>'+titulo+'</h2><span class="cx">'+esc(cx)+'</span></div>'+
     (hintTxt?'<div class="role-hint">'+hintTxt+'</div>':'')+
     '<div class="card"><ul class="ck'+(piFlag?' pi':'')+'">'+li+'</ul></div>';
+}
+
+/* ---------- visão consolidada da Procuradoria (todos os cursos) ---------- */
+function piList(){ return ['ped','comp','agro','enf','adm','dir','psi']; }
+function piAlertCount(k){
+  var c=DATA[k]; if(!c||!c.prazos) return 0; var n=0;
+  c.prazos.forEach(function(p){
+    if(parseAud(p.w).indexOf('Procuradoria')<0) return;
+    if(p.e && TODAY>p.e) return;                     /* já encerrado */
+    if(p.s && p.s>TODAY){ if(days(p.s)<=15) n++; }    /* começa em breve */
+    else if(p.e){ if(days(p.e)<=15) n++; }            /* encerra em breve */
+    /* ação contínua, sem data final, não dispara alerta */
+  });
+  return n;
+}
+function refreshPIBadges(){
+  piList().forEach(function(k){
+    var b=document.getElementById('btn-'+k); if(!b) return;
+    var bd=b.querySelector('.pi-alert');
+    var n=isPI?piAlertCount(k):0;
+    if(n>0){
+      if(!bd){ bd=document.createElement('span'); bd.className='pi-alert'; b.appendChild(bd); }
+      bd.textContent='PI · '+n; b.classList.add('has-pi');
+    } else {
+      if(bd && bd.parentNode) bd.parentNode.removeChild(bd); b.classList.remove('has-pi');
+    }
+  });
+}
+function piAgendaItems(){
+  var all=[];
+  piList().forEach(function(k){
+    var c=DATA[k]; if(!c||!c.prazos) return;
+    c.prazos.forEach(function(p){
+      var aud=parseAud(p.w); if(aud.indexOf('Procuradoria')<0) return;
+      var bucket, ref, when;
+      if(p.e && TODAY>p.e){bucket='past';ref=p.e;when='Encerrado';}
+      else if(p.s && p.s>TODAY){var ds=days(p.s);bucket='next';ref=p.s;when=ds<=0?'Começa hoje':('Começa em '+ds+(ds===1?' dia':' dias'));}
+      else {ref=p.e||p.s;var de=p.e?days(p.e):999;bucket=(de<=10?'soon':'now');when=p.e?(de<=0?'Encerra hoje':('Encerra em '+de+(de===1?' dia':' dias'))):'Sem data final';}
+      all.push({p:p,aud:aud,bucket:bucket,cls:bucket,ref:ref,when:when,course:c.nome});
+    });
+  });
+  return all;
+}
+function renderPIHub(){
+  var all=piAgendaItems();
+  var asc=function(a,b){return (a.ref||0)-(b.ref||0);};
+  var desc=function(a,b){return (b.ref||0)-(a.ref||0);};
+  var nowA=all.filter(function(it){return it.bucket==='now'||it.bucket==='soon';}).sort(asc);
+  var nextA=all.filter(function(it){return it.bucket==='next';}).sort(asc);
+  var pastA=all.filter(function(it){return it.bucket==='past';}).sort(desc);
+
+  var h='<div class="panel-head"><h2>Procuradoria — tudo num lugar só</h2><span class="cx">prazos e tarefas do PI nos 7 cursos · independe do curso selecionado acima</span></div>';
+  h+='<div class="cal-today">Hoje — <b>'+esc(fmtLongToday())+'</b></div>';
+  h+='<div class="cal-group">Acontecendo agora</div>';
+  h+= nowA.length? '<div class="cal">'+nowA.map(calItem).join('')+'</div>' : '<div class="cal-empty">Nada do PI em andamento neste momento.</div>';
+  h+='<div class="cal-group">A seguir</div>';
+  h+= nextA.length? '<div class="cal">'+nextA.map(calItem).join('')+'</div>' : '<div class="cal-empty">Nenhum prazo do PI a vir.</div>';
+  if(pastA.length){ h+='<details class="cal-past"><summary>Já encerrado ('+pastA.length+')</summary><div class="cal" style="margin-top:8px">'+pastA.map(calItem).join('')+'</div></details>'; }
+
+  h+='<div style="margin-top:20px"></div>'+margensPI();
+
+  var blocks='';
+  piList().forEach(function(k){
+    var c=DATA[k]; if(!c) return;
+    var arr=c.pi||[];
+    var rEmec=(typeof RESULTADOS!=='undefined'&&RESULTADOS[k])||null;
+    var al=(rEmec&&rEmec.alerta_emec)?'<p class="note" style="border-left:3px solid var(--amber);border-radius:0;padding-left:10px"><b>Atenção (e-MEC):</b> '+esc(rEmec.alerta_emec)+'</p>':'';
+    if(!arr.length && !al) return;
+    var li=arr.map(function(o){return '<li><span class="mk">✓</span><span class="tx"><b>'+esc(o.b)+'</b><small>'+esc(o.s)+'</small></span></li>';}).join('');
+    blocks+='<div class="pi-course-blk"><h3 class="pi-course-h">'+esc(c.nome)+' · '+esc(c.grau)+'</h3>'+al+(li?'<div class="card"><ul class="ck pi">'+li+'</ul></div>':'')+'</div>';
+  });
+  if(blocks){ h+='<div class="cal-group" style="margin-top:20px">Checklist do PI, por curso</div>'+blocks; }
+
+  h+='<p class="note">Esta aba só aparece com o seu acesso — os coordenadores não a veem. Reúne, num lugar só, <b>todos os prazos e tarefas marcados como Procuradoria dos 7 cursos</b>, por data e com o curso indicado, independentemente do curso selecionado acima. Confira sempre o ato oficial antes de agir.</p>';
+  return h;
 }
 
 function margemTbl(mg,lic,rec){
@@ -1060,21 +1142,16 @@ function renderMain(){
       '<div class="card">'+ed+'</div>'+
       '<p class="note">Clique em um edital para ver o resumo e o que ele significa para o curso; o botão abre o ato oficial no Diário Oficial da União (DOU).</p>';
     }
-  } else if(curTab==='pi' || curTab==='coord' || curTab==='estud'){
-    var arr = curTab==='pi'?c.pi:(curTab==='coord'?c.coord:c.estud);
-    var titulo = curTab==='pi'?'O que a Procuradoria precisa cuidar':(curTab==='coord'?'O que o coordenador precisa cuidar':'O que o estudante precisa cuidar');
-    var hint = curTab==='pi'?'A Procuradoria Institucional inicia e acompanha o processo <b>antes</b> do coordenador e dos estudantes (legislação, habilitação, acessos e declarações da IES).':
-               (curTab==='coord'?'Depois da etapa institucional, o coordenador cuida das inscrições, da Avaliação da Prática (quando houver) e do acompanhamento dos seus estudantes.':
+  } else if(curTab==='pi'){
+    h=renderPIHub();
+  } else if(curTab==='coord' || curTab==='estud'){
+    var arr = (curTab==='coord'?c.coord:c.estud);
+    var titulo = (curTab==='coord'?'O que o coordenador precisa cuidar':'O que o estudante precisa cuidar');
+    var hint = (curTab==='coord'?'Depois da etapa institucional, o coordenador cuida das inscrições, da Avaliação da Prática (quando houver) e do acompanhamento dos seus estudantes.':
                'Por fim, o estudante cumpre o que é dele: questionário, prova e, se precisar, recursos e dispensa.');
-    var rEmec = (typeof RESULTADOS!=='undefined'&&RESULTADOS[curCourse])||null;
-    var alertaEmec = (curTab==='pi' && rEmec && rEmec.alerta_emec) ? '<p class="note" style="border-left:3px solid var(--amber);border-radius:0;padding-left:10px"><b>Atenção (e-MEC):</b> '+esc(rEmec.alerta_emec)+'</p>' : '';
-    var pre = (curTab==='pi') ? margensPI()+alertaEmec : '';
-    if(c.wait){ h=pre+'<div class="panel-head"><h2>'+titulo+'</h2><span class="cx">'+esc(cx)+'</span></div>'+waitBox('Será preenchido quando sair o edital de '+c.nome+'.'); }
-    else if(!arr || !arr.length){ h=pre+'<div class="panel-head"><h2>'+titulo+'</h2><span class="cx">'+esc(cx)+'</span></div>'+waitBox('Nada a listar neste momento.'); }
-    else {
-      h=pre+checklist(arr,titulo,cx,curTab==='pi',hint);
-      if(curTab==='pi') h+='<p class="note">Esta aba só aparece com o seu acesso (código) — os coordenadores não a veem. Lista proposta com base no fluxo oficial do ENADE/PND; ajuste conforme a rotina da SETREM (é só me avisar).</p>';
-    }
+    if(c.wait){ h='<div class="panel-head"><h2>'+titulo+'</h2><span class="cx">'+esc(cx)+'</span></div>'+waitBox('Será preenchido quando sair o edital de '+c.nome+'.'); }
+    else if(!arr || !arr.length){ h='<div class="panel-head"><h2>'+titulo+'</h2><span class="cx">'+esc(cx)+'</span></div>'+waitBox('Nada a listar neste momento.'); }
+    else { h=checklist(arr,titulo,cx,false,hint); }
   } else if(curTab==='novi'){
     var nv=NOVI.map(function(o){return '<div class="novi"><div class="d tnum">'+esc(o.d)+'</div><div class="t">'+esc(o.t)+'</div><div class="x">'+esc(o.x)+(o.link?' <a href="'+esc(o.link)+'" target="_blank" rel="noopener">ver no DOU ›</a>':'')+'</div></div>';}).join('');
     h='<div class="panel-head"><h2>Novidades e mudanças</h2><span class="cx">o que saiu depois do edital original</span></div>'+
@@ -1135,7 +1212,7 @@ function pick(co){
 })();
 
 /* ---------- acesso da Procuradoria (destrava aba/filtro com código) ---------- */
-function applyPI(){ document.body.classList.toggle('pi', isPI); }
+function applyPI(){ document.body.classList.toggle('pi', isPI); refreshPIBadges(); }
 (function(){
   var acc=document.getElementById('pi-access'), form=document.getElementById('pi-form'),
       code=document.getElementById('pi-code'), enter=document.getElementById('pi-enter'), msg=document.getElementById('pi-msg');
