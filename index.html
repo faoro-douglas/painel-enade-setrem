@@ -396,7 +396,7 @@
 <script>
 /* ---------- estado ---------- */
 var TODAY=new Date(); TODAY.setHours(0,0,0,0);           /* data real (dinâmico) */
-var curCourse='ped', curTab='cal', calFilter='todos';
+var curCourse='ped', curTab='cal', calFilter='todos', piSub='enade';
 var PI_CODE='pi-setrem';                                  /* destrava a aba/filtro Procuradoria */
 var isPI=false; try{isPI=localStorage.getItem('painel-enade-pi')==='1';}catch(e){}
 
@@ -811,6 +811,52 @@ function piAgendaItems(){
   return all;
 }
 function renderPIHub(){
+  var sb=function(id,txt,on){return '<button type="button" onclick="piSub=\''+id+'\';renderMain();window.scrollTo(0,0);" style="flex:1;cursor:pointer;font-family:inherit;font-size:13px;font-weight:'+(on?'700':'600')+';padding:9px 12px;border-radius:10px;border:1.5px solid '+(on?'var(--teal)':'var(--line)')+';background:'+(on?'var(--st-now-bg)':'var(--surface)')+';color:'+(on?'var(--ink)':'var(--muted)')+'">'+txt+'</button>';};
+  var seg='<div style="display:flex;gap:8px;margin-bottom:14px">'+sb('enade','ENADE 2026',piSub==='enade')+sb('censo','Censo da Educação Superior',piSub==='censo')+'</div>';
+  return seg+(piSub==='censo'?renderCenso():renderPIEnade());
+}
+function renderCenso(){
+  var L={p771:'https://www.in.gov.br/web/dou/-/portaria-n-771-de-5-de-dezembro-de-2025-673667088',d9235:'https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9235.htm',legHub:'https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/censo-da-educacao-superior',orient:'https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-da-educacao-superior/orientacoes',cartilha:'https://download.inep.gov.br/publicacoes/institucionais/estatisticas_e_indicadores/cartilha_de_orientacao_censo_da_educacao_superior_2026.pdf',censup:'https://censosuperior.inep.gov.br/censosuperior/',result:'https://www.gov.br/inep/pt-br/areas-de-atuacao/pesquisas-estatisticas-e-indicadores/censo-da-educacao-superior/resultados'};
+  var pill=function(txt,sanc){return '<span style="font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;white-space:nowrap;background:'+(sanc?'var(--st-urgent-bg)':'var(--st-past-bg)')+';color:'+(sanc?'var(--st-urgent)':'var(--st-past)')+'">'+esc(txt)+'</span>';};
+  var fases=[
+    {d:'02/03 a 10/07/2026',t:'Coleta dos dados no Censup'},
+    {d:'02/03 a 17/04/2026',t:'Conferência dos dados cadastrais (carregados do e-MEC)'},
+    {d:'02/03 a 30/04/2026',t:'Preenchimento dos dados censitários, sem pendências'},
+    {d:'31/03 a 22/05/2026',t:'Conferência e justificativas dos relatórios de consistência'},
+    {d:'15/06 a 10/07/2026',t:'Liberação do módulo de Fechamento (Censup)'},
+    {d:'14/07 a 31/07/2026',t:'Notificação no DOU das IES que não fecharam o Censo',sanc:true},
+    {d:'22/09/2026',t:'Divulgação dos resultados',nota:'previsto para 22/09; adiado — os resultados foram divulgados em novembro/2026'}
+  ];
+  var rows=fases.map(function(f){
+    return '<div style="display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)">'+pill(f.d,f.sanc)+'<div style="font-size:13.5px"><b>'+esc(f.t)+'</b>'+(f.sanc?' <span style="color:var(--wine);font-size:11.5px">· sanção — ponto de atenção do PI</span>':'')+(f.nota?'<div style="font-size:12px;color:var(--muted)">'+esc(f.nota)+'</div>':'')+'</div></div>';
+  }).join('');
+  var h='<div class="panel-head"><h2>Censo da Educação Superior</h2><span class="cx">só Procuradoria · declaração institucional no Censup</span></div>';
+  h+='<p class="note">Área só sua. Os coordenadores não cuidam do Censo — quem declara é a IES (representante legal + Recenseador Institucional). Esta aba reúne, num lugar só, o cronograma, a legislação e os manuais.</p>';
+  h+='<div style="background:var(--surface2);border-left:4px solid var(--violet);border-radius:0 10px 10px 0;padding:11px 14px;margin:6px 0 16px">'+
+     '<div style="font-weight:700;color:var(--violet);font-size:13.5px">Próximo ciclo — Censo 2026 (coleta em 2027)</div>'+
+     '<div style="font-size:12.5px;color:var(--ink);margin-top:3px">Cronograma <b>ainda não publicado</b> — deve sair por volta de dezembro/2026 (a Portaria 771 do ciclo anterior saiu em 05/12/2025). O robô vigia todo dia útil e avisa por e-mail assim que a portaria sair.</div></div>';
+  h+='<div class="cal-group">Calendário do ciclo 2025 (coleta 2026) — encerrado</div>';
+  h+='<p class="note" style="margin-top:2px">Prazos fixados pela <a href="'+L.p771+'" target="_blank" rel="noopener">Portaria INEP nº 771, de 05/12/2025</a> (conferidos na cartilha oficial do INEP).</p>';
+  h+='<div class="card" style="padding:4px 14px">'+rows+'</div>';
+  h+='<div class="cal-group" style="margin-top:18px">Legislação do Censo</div>';
+  h+='<div class="card"><div style="font-size:13px;line-height:2">'+
+     '<a href="'+L.p771+'" target="_blank" rel="noopener">Portaria INEP nº 771/2025 — Cronograma do Censo</a><br>'+
+     '<a href="'+L.d9235+'" target="_blank" rel="noopener">Decreto nº 9.235/2017, art. 103 — obrigação de declarar o Censo todo ano</a><br>'+
+     '<b>Portaria MEC nº 794/2013</b> — regras gerais do Censo<br>'+
+     '<b>Decreto nº 6.425/2008</b> — base da obrigatoriedade<br>'+
+     '<a href="'+L.legHub+'" target="_blank" rel="noopener">Ver toda a legislação do Censo (INEP) ›</a>'+
+     '</div></div>';
+  h+='<div class="cal-group" style="margin-top:18px">Manuais, sistema e resultados</div>';
+  h+='<div class="card"><div style="font-size:13px;line-height:2">'+
+     '<a href="'+L.orient+'" target="_blank" rel="noopener">Orientações e Manuais de Preenchimento (INEP) ›</a><br>'+
+     '<a href="'+L.cartilha+'" target="_blank" rel="noopener">Cartilha de Orientação 2026 (PDF) ›</a><br>'+
+     '<a href="'+L.censup+'" target="_blank" rel="noopener">Sistema Censup — onde a declaração é feita ›</a><br>'+
+     '<a href="'+L.result+'" target="_blank" rel="noopener">Resultados e Painel Estatístico ›</a>'+
+     '</div></div>';
+  h+='<p class="note">Confira sempre o ato oficial antes de agir. As datas foram conferidas na cartilha oficial do INEP (base legal: Portaria INEP 771/2025). O próximo cronograma (2027) entra aqui assim que o INEP publicar.</p>';
+  return h;
+}
+function renderPIEnade(){
   var all=piAgendaItems();
   var asc=function(a,b){return (a.ref||0)-(b.ref||0);};
   var desc=function(a,b){return (b.ref||0)-(a.ref||0);};
