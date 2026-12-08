@@ -485,7 +485,7 @@ var DATA = {
    {d:'20/11/2026 a 29/01/2027',s:mk(2026,11,20),e:mk(2027,1,29),t:'Análise e deliberação das dispensas pela IES (PND)',w:'Coordenador',de:'A IES analisa e delibera sobre os pedidos de dispensa dos estudantes.'},
    {d:'20/11/2026 a 29/01/2027',s:mk(2026,11,20),e:mk(2027,1,29),t:'Análise, pelo Inep, das dispensas solicitadas pela IES (PND)',w:'INEP',de:'O Inep analisa e delibera sobre os pedidos de dispensa feitos pela IES.'},
    {d:'A partir de 26/11/2026',s:mk(2026,11,26),e:null,t:'AP — Declaração de Responsabilidade da IES (2º período)',w:'Coordenador',de:'Avaliação da Prática, 2º período.'},
-   {d:'03 a 07/12/2026',s:mk(2026,12,3),e:mk(2026,12,7),t:'Manifestação sobre os insumos do Conceito Enade das Licenciaturas',w:'Procuradoria',de:'Ação do PI (Portaria Inep 599/2026): no Módulo de Manifestações do e-MEC, conferir os insumos do Conceito das Licenciaturas 2026 (nº de concluintes inscritos e de participantes com resultados válidos) e manifestar se houver erro. Etapa única e restrita; ausência de manifestação = concordância.'},
+   {d:'07 a 12/12/2026',s:mk(2026,12,7),e:mk(2026,12,12),t:'Manifestação sobre os insumos do Conceito Enade das Licenciaturas',w:'Procuradoria',de:'Ação do PI: no Módulo de Manifestações do e-MEC, conferir os insumos do Conceito das Licenciaturas 2026 (nº de concluintes inscritos e de participantes com resultados válidos) e manifestar se houver erro. Etapa única e restrita; ausência de manifestação = concordância. PRAZO PRORROGADO para 07 a 12/12 pela Retificação da Portaria Inep 599 (DOU 07/12/2026); antes era 03 a 07/12.'},
    {d:'03/12 a 14/12/2026',s:mk(2026,12,3),e:mk(2026,12,14),t:'Questionário do Coordenador de Curso',w:'Coordenador',de:'O coordenador preenche o Questionário do Coordenador no Sistema Enade. Prazo alterado para 03/12 a 14/12 na retificação de 02/12/2026 (antes 30/11 a 04/12).'},
    {d:'15/12/2026',s:mk(2026,12,15),e:mk(2026,12,15),t:'Resultado do recurso e versão final dos gabaritos das objetivas (PND)',w:'INEP / Estudante',de:'O Inep divulga o resultado dos recursos e a versão final dos gabaritos das objetivas.'},
    {d:'15/12/2026',s:mk(2026,12,15),e:mk(2026,12,15),t:'Resultado individual na PND e Boletim de Desempenho Individual',w:'INEP / Estudante',de:'O Inep divulga o resultado individual na Avaliação Teórica e o Boletim de Desempenho Individual.'},
@@ -509,7 +509,7 @@ var DATA = {
    {b:'Registrar não enquadramento, se for o caso',s:'27/04 a 18/05/2026: registrar a declaração de não enquadramento do curso. Ação exclusiva do PI.'},
    {b:'Retificar enquadramento e inscrições de concluintes',s:'19 a 27/05/2026: corrigir, com o coordenador, o enquadramento e as inscrições de concluintes.'},
    {b:'Acompanhar as ações dos inscritos até a regularização',s:'Contínuo: acompanhar, com o coordenador, tudo o que os estudantes inscritos precisam fazer, até a regularização.'},
-   {b:'Manifestação sobre os insumos do Conceito Enade (Licenciaturas)',s:'03 a 07/12/2026 (Portaria Inep 599/2026): conferir, no Módulo de Manifestações do e-MEC, os insumos do Conceito das Licenciaturas 2026 (concluintes inscritos e participantes com resultados válidos) e manifestar se houver erro. Silêncio = concordância; após a divulgação (a partir de 15/12) não muda mais.'},
+   {b:'Manifestação sobre os insumos do Conceito Enade (Licenciaturas)',s:'07 a 12/12/2026 (prazo PRORROGADO pela Retificação da Portaria Inep 599, DOU 07/12/2026; antes 03 a 07/12): conferir, no Módulo de Manifestações do e-MEC, os insumos do Conceito das Licenciaturas 2026 (concluintes inscritos e participantes com resultados válidos) e manifestar se houver erro. Silêncio = concordância; após a divulgação (a partir de 15/12) não muda mais.'},
    {b:'Acompanhar a regularidade e os resultados',s:'Conferir a regularidade geral e acompanhar a divulgação dos resultados (Boletim / Conceito Enade).'}
   ],
   coord:[
@@ -1067,18 +1067,18 @@ function comoSaiNota(c){
    '<li>O CC (Conceito de Curso) resulta da avaliação in loco: uma comissão de avaliadores designada pelo Inep visita a instituição e atribui conceitos ao curso em três dimensões — organização didático-pedagógica, perfil do corpo docente e instalações físicas. A escala vai de 1 a 5, e conceitos iguais ou superiores a 3 indicam qualidade satisfatória. <span class="ato">Portaria Normativa MEC nº 840/2018, art. 20, §§ 1º e 2º</span></li>'+
    '<li>A avaliação in loco está ligada aos processos de autorização, reconhecimento ou renovação de reconhecimento do curso, e esses pedidos são decididos considerando o relatório dela. Entre parênteses aparece o ano informado pelo e-MEC. <span class="ato">Decreto nº 9.235/2017, arts. 10 e 13; e-MEC</span></li>'+
   '</ul></div>'+
-  '<div class="nt-block nt-fontes"><div class="nt-t">Fontes oficiais <span class="ato">links conferidos em 27/10/2026</span></div><ul class="nt-ul">';
+  '<div class="nt-block nt-fontes"><div class="nt-t">Fontes oficiais <span class="ato">links conferidos em 08/12/2026</span></div><ul class="nt-ul">';
   if(!lic){ h+=
     '<li><a href="https://download.inep.gov.br/educacao_superior/enade/notas_tecnicas/2025/nota_tecnica_n_15_calculo_nota_participante_enade_bacharelado_cst_2025.pdf" target="_blank" rel="noopener">NT 15/2026 — nota do participante (bacharelado/CST)</a></li>'+
     '<li><a href="https://download.inep.gov.br/educacao_superior/enade/notas_tecnicas/2025/nota_tecnica_n_11_calculo_conceito_enade_bacharelado_cst_2025.pdf" target="_blank" rel="noopener">NT 11/2026 — Conceito Enade (bacharelado/CST)</a></li>'+
-    '<li><a href="https://www.in.gov.br/web/dou/-/edital-n-61-de-14-de-maio-de-2026-705977430" target="_blank" rel="noopener">Edital 61/2026 (DOU)</a> · <a href="https://www.in.gov.br/web/dou/-/portaria-n-523-de-29-de-setembro-de-2026-737185811" target="_blank" rel="noopener">Portaria 523/2026 (DOU)</a></li>'+
+    '<li><a href="https://mecnormas.mec.gov.br/pesquisa/detalhar/11236" target="_blank" rel="noopener">Edital 61/2026 (MEC Normas)</a> · <a href="https://mecnormas.mec.gov.br/pesquisa/detalhar/15621" target="_blank" rel="noopener">Portaria 523/2026 (MEC Normas)</a></li>'+
     '<li><a href="https://download.inep.gov.br/educacao_superior/enade/notas_tecnicas/2023/nota_tecnica_n_2_2023_cei_cggi_daes_descricao_da_metodologia_de_calculo_do_conceito_enade.pdf" target="_blank" rel="noopener">NT 2/2023 — Conceito Enade até 2023</a></li>';
   } else { h+=
     '<li><a href="https://abmes.org.br/arquivos/legislacoes/nota_tecnica_n_8_conceito_enade_para_os_cursos_de_licenciatura-2026.pdf" target="_blank" rel="noopener">NT 8/2026 — licenciaturas (cópia ABMES)</a></li>';
   }
   h+=
     '<li><a href="https://download.inep.gov.br/educacao_superior/enade/notas_tecnicas/2023/nota_tecnica_n_4_2023_cei_cggi_daes_descricao_da_metodologia_de_calculo_do_cpc.pdf" target="_blank" rel="noopener">NT 4/2023 — metodologia do CPC</a> · <a href="https://download.inep.gov.br/educacao_superior/enade/notas_tecnicas/2023/nota_tecnica_n_5_2023_cei_cggi_daes_descricao_da_metodologia_de_calculo_do_igc.pdf" target="_blank" rel="noopener">NT 5/2023 — metodologia do IGC</a></li>'+
-    '<li><a href="https://www.in.gov.br/web/dou/-/portaria-n-203-de-11-de-abril-de-2025-623762275" target="_blank" rel="noopener">Portaria 203/2025 (DOU) — últimos CPC/IGC (2023)</a></li>'+
+    '<li><a href="https://mecnormas.mec.gov.br/pesquisa/detalhar/10373" target="_blank" rel="noopener">Portaria 203/2025 (MEC Normas) — últimos CPC/IGC (2023)</a></li>'+
   '</ul></div>'+
   '<p class="note">Conteúdo baseado nas regras oficiais do Inep, conferido na análise ENADE da SETREM (27/10/2026). Em caso de dúvida, vale sempre o ato oficial.</p>';
   return h;
