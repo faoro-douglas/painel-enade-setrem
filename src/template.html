@@ -288,6 +288,23 @@
   .cc-5{color:var(--teal);background:var(--st-now-bg)}
   .nt-fontes a{word-break:break-word}
   .nt-fonte{font-size:11.5px;color:var(--teal)}
+  .nt-pos{display:block;color:var(--ink);font-weight:600;font-size:12.5px;margin-top:3px}
+  .nt-med{display:block;color:var(--muted);font-size:12.5px;margin-top:1px}
+  .nt-dl{display:inline-block;margin-top:5px;font-size:11.5px;color:var(--teal)}
+  .nt-prev{opacity:.92}
+  .nt-prev .nt-t{color:var(--muted);font-weight:600}
+  .mg-pts{color:var(--muted);font-size:12px}
+  .nt-pos-exp{font-size:12px;line-height:1.5}
+  .busca-card{padding:12px 14px}
+  .busca-inp{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font-size:15px;background:var(--surface);color:var(--ink)}
+  .busca-inp:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 2px var(--st-now-bg)}
+  .busca-out{margin-top:10px}
+  .busca-scroll{max-height:380px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+  .busca-tbl{margin:0;font-size:12.5px}
+  .busca-tbl th{position:sticky;top:0;background:var(--surface2);z-index:1}
+  .busca-tbl td{vertical-align:middle}
+  .busca-setrem{background:var(--st-now-bg)}
+  .busca-setrem td{font-weight:700}
   .nt-tbl{width:100%;border-collapse:collapse;margin:6px 0 2px;font-size:13px}
   .nt-tbl th,.nt-tbl td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
   .nt-tbl thead th{background:var(--surface2);font-weight:700;font-size:11.5px;color:var(--muted)}
@@ -665,6 +682,8 @@ var EDITAIS=/*__EDITAIS__*/;
 var ATOS=/*__ATOS__*/;
 /* conceitos ENADE por curso — dados públicos (integração com a sessão "Cálculo ENADE 2025") */
 var RESULTADOS=/*__RESULTADOS__*/;
+/* todos os cursos da área de cada curso da SETREM, por ano do histórico — para a busca por instituição (cópia direta da planilha oficial do Inep) */
+var CONCORRENTES=/*__CONCORRENTES__*/;
 
 /* abas — "Procuradoria" só entra quando destravada (código) */
 function tabList(){
@@ -901,9 +920,10 @@ function margemTbl(mg,lic,rec){
     h+='<div class="mg-howto"><b>Como funciona:</b> na licenciatura o conceito é a <b>proporção de concluintes que atingem pelo menos o nível Básico</b> na prova (PND), encaixada numa faixa — 90% ou mais = conceito 5; 75% a 90% = 4; 60% a 75% = 3; 40% a 60% = 2; abaixo de 40% = 1. Como a turma é pequena, <b>cada concluinte pesa muito</b>: por isso um único concluinte abaixo do Básico já pode mudar a faixa.</div>';
   } else {
     var nota=(Math.round(parseFloat(String(rec.continuo).replace(',','.'))*1000)/1000).toFixed(3).replace('.',',');
+    var pts=function(s){ return (mg.unidade && s && s.pontos!=null) ? ' <span class="mg-pts">· ≈ '+esc(String(s.pontos))+' '+esc(String(mg.unidade))+'</span>' : ''; };
     h+='<div class="mg-est"><span class="mg-lab">Estado atual</span>nossa nota <b class="tnum">'+nota+'</b> · conceito '+esc(String(rec.conceito))+'</div>';
-    if(mg.subir) h+='<div class="mg-row mg-u"><span class="mg-lab">Para melhorar</span>subir ao conceito '+esc(String(mg.subir.para))+': faltam <b>'+esc(String(mg.subir.nota))+'</b> na nota <span class="mg-sub">(chegar a '+(CUT[mg.subir.para]||'')+')</span></div>';
-    if(mg.cair) h+='<div class="mg-row mg-d"><span class="mg-lab">Para piorar</span>cair ao conceito '+esc(String(mg.cair.para))+': folga de <b>'+esc(String(mg.cair.nota))+'</b> na nota <span class="mg-sub">(cair abaixo de '+(CUT[parseInt(rec.conceito,10)]||'')+')</span></div>';
+    if(mg.subir) h+='<div class="mg-row mg-u"><span class="mg-lab">Para melhorar</span>subir ao conceito '+esc(String(mg.subir.para))+': faltam <b>'+esc(String(mg.subir.nota))+'</b> na nota <span class="mg-sub">(chegar a '+(CUT[mg.subir.para]||'')+')</span>'+pts(mg.subir)+'</div>';
+    if(mg.cair) h+='<div class="mg-row mg-d"><span class="mg-lab">Para piorar</span>cair ao conceito '+esc(String(mg.cair.para))+': folga de <b>'+esc(String(mg.cair.nota))+'</b> na nota <span class="mg-sub">(cair abaixo de '+(CUT[parseInt(rec.conceito,10)]||'')+')</span>'+pts(mg.cair)+'</div>';
     h+='<div class="mg-howto"><b>Como funciona:</b> no bacharelado o conceito vem da <b>nota contínua do Enade</b> (escala 0 a 5), e cada faixa tem um corte: conceito 3 começa em 1,945; 4 em 2,945; 5 em 3,945. "Faltam" é quanto a nota precisa subir para a faixa de cima; "folga" é a distância até cair para a de baixo.</div>';
   }
   h+='<p class="nt-obs">Números reais, dos resultados oficiais do Inep.</p>';
@@ -969,16 +989,76 @@ function margensPI(){
     var rec=rr&&rr.historico&&rr.historico.length?rr.historico[0]:null, mg=rec&&rec.margem;
     if(!dd||!mg) return;
     var licK=/licenc/i.test(dd.grau);
+    var prev=rr&&rr.historico&&rr.historico.length>1?rr.historico[1]:null;
+    var antes = prev ? '<span class="nt-cc cc-'+esc(String(prev.conceito))+'">'+esc(String(prev.conceito))+'</span> <span class="sub">'+esc(String(prev.ano))+'</span>' : '<span class="sub">—</span>';
     var estado = licK ? esc(String(rec.percentual||''))+' Básico+' : esc((Math.round(parseFloat(String(rec.continuo).replace(',','.'))*1000)/1000).toFixed(3).replace('.',','));
     function up(m){ if(!m) return 'é o máximo'; if(m.alunos!=null) return '+'+esc(String(m.alunos))+' aluno(s) → conceito '+esc(String(m.para)); return 'faltam '+esc(String(m.nota))+' → conceito '+esc(String(m.para)); }
     function dn(m){ if(!m) return '—'; if(m.alunos!=null) return '−'+esc(String(m.alunos))+' aluno(s) → conceito '+esc(String(m.para)); return 'folga '+esc(String(m.nota))+' → conceito '+esc(String(m.para)); }
     rows+='<tr><td class="dim">'+esc(dd.nome)+'</td>'+
           '<td class="n"><span class="nt-cc cc-'+esc(String(rec.conceito))+'">'+esc(String(rec.conceito))+'</span> <span class="sub">'+estado+'</span></td>'+
+          '<td class="n">'+antes+'</td>'+
           '<td>'+up(mg.subir)+'</td><td>'+dn(mg.cair)+'</td></tr>';
   });
   return '<div class="panel-head"><h2>Margens de conceito — todos os cursos</h2><span class="cx">visão institucional</span></div>'+
-    '<div class="card" style="padding:8px 10px"><table class="nt-tbl"><thead><tr><th>Curso</th><th class="n">Nota · conceito</th><th>Para melhorar</th><th>Para piorar</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+    '<div class="card" style="padding:8px 10px"><table class="nt-tbl"><thead><tr><th>Curso</th><th class="n">Nota · conceito</th><th class="n">Antes</th><th>Para melhorar</th><th>Para piorar</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
     '<p class="note">Números reais, dos resultados oficiais do Inep. Cada coordenador vê a margem do seu curso, com mais detalhe, na aba “Nota e Conceito”.</p>';
+}
+/* ---- busca por instituição e texto do comparativo (integração Conceito Enade 2025) ---- */
+var SETREM_IES=294;
+var TXT_POS_EXPL="A posição e a média da área não vêm prontas na planilha do Inep: são contadas a partir dela, com todos os cursos da mesma área (posição pela nota contínua publicada; empate fica na mesma posição; média dos cursos com 2 ou mais participantes, a mesma que o Inep usa no cálculo). No RS entram os cursos presenciais e a distância que a planilha do Inep registra no estado (no curso a distância, a planilha traz o município da sede).";
+function normTxt(s){return String(s==null?'':s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+function cCol(b){var m={};(b.colunas||[]).forEach(function(c,i){m[c]=i;});return m;}
+function blocosDoCurso(k){var C=(typeof CONCORRENTES!=='undefined'&&CONCORRENTES.blocos)||[];return C.filter(function(b){return b.curso===k;}).sort(function(a,b){return (b.ano||0)-(a.ano||0);});}
+function fmtNota3(v){if(v==null||v==='')return '—';var n=(typeof v==='number')?v:parseFloat(String(v).replace(',','.'));return isNaN(n)?'—':n.toFixed(3).replace('.',',');}
+function fmtPct1(v){if(v==null||v==='')return '—';var n=(typeof v==='number')?v:parseFloat(String(v).replace(',','.'));return isNaN(n)?'—':(n*100).toFixed(1).replace('.',',')+'%';}
+function fmtConc(f){var s=String(f==null?'':f).trim();return /^[1-5]$/.test(s)?('<span class="nt-cc cc-'+s+'">'+s+'</span>'):'<span class="sub">SC</span>';}
+function buscaRow(b,m,ln,lic,hasMedia,isSetrem){
+  function g(c){return (m[c]!=null)?ln[m[c]]:null;}
+  var ci=g('codigo_ies'),info=(b.ies||{})[String(ci)]||['',''];
+  var nomeCell=esc(String(info[0]))+(info[1]?' <span class="sub">('+esc(String(info[1]))+')</span>':'');
+  var val=lic?fmtPct1(g('percentual_basico_ou_acima')):fmtNota3(g('continuo'));
+  var part=g('participantes');part=(part==null||part==='')?'—':esc(String(part));
+  var cells='<td class="tnum">'+esc(String(b.ano))+'</td><td>'+nomeCell+'</td>'+
+    '<td class="sub">'+esc(String(g('municipio')||'—'))+'/'+esc(String(g('uf')||'—'))+'</td>'+
+    '<td class="sub">'+esc(String(g('modalidade')||'—'))+'</td>'+
+    '<td class="n">'+fmtConc(g('faixa'))+'</td><td class="n tnum">'+val+'</td><td class="n tnum">'+part+'</td>';
+  if(hasMedia){cells+='<td class="n tnum">'+((m.media_nota_geral!=null)?fmtNota3(g('media_nota_geral')):'—')+'</td>';}
+  return '<tr class="'+(isSetrem?'busca-setrem':'')+'">'+cells+'</tr>';
+}
+function buscaBox(k){
+  var bl=blocosDoCurso(k);if(!bl.length)return '';
+  return '<h3 class="nt-h">Compare com outra instituição</h3>'+
+    '<div class="card busca-card">'+
+    '<input type="text" id="buscaIES" class="busca-inp" placeholder="Digite o nome ou a sigla (ex.: FEMA)" oninput="rodaBusca()" autocomplete="off" spellcheck="false">'+
+    '<div id="buscaOut" class="busca-out"><p class="nt-obs">Digite ao menos 2 letras para ver as instituições desta área (em todos os anos avaliados). A linha da SETREM aparece no topo, como referência.</p></div>'+
+    '<p class="note">Os números da busca são copiados da planilha oficial do Inep, sem nenhum cálculo.</p>'+
+    '</div>';
+}
+function rodaBusca(){
+  var inp=document.getElementById('buscaIES'),out=document.getElementById('buscaOut');
+  if(!inp||!out)return;
+  var q=normTxt(inp.value.trim());
+  if(q.length<2){out.innerHTML='<p class="nt-obs">Digite ao menos 2 letras para ver as instituições desta área. A linha da SETREM aparece no topo, como referência.</p>';return;}
+  var k=curCourse,lic=/licenc/i.test(DATA[k].grau),bl=blocosDoCurso(k);
+  var hasMedia=bl.some(function(b){return (b.colunas||[]).indexOf('media_nota_geral')>=0;});
+  var grupos='',total=0;
+  bl.forEach(function(b){
+    var m=cCol(b),ies=b.ies||{},setremLn=null,matches=[];
+    (b.linhas||[]).forEach(function(ln){
+      var ci=ln[m.codigo_ies];
+      if(ci===SETREM_IES)setremLn=ln;
+      var info=ies[String(ci)]||['',''];
+      if(normTxt(info[0]).indexOf(q)>=0||normTxt(info[1]).indexOf(q)>=0)matches.push({ln:ln,ci:ci});
+    });
+    if(!matches.length)return;
+    var rowsH=setremLn?buscaRow(b,m,setremLn,lic,hasMedia,true):'';
+    matches.forEach(function(x){if(x.ci!==SETREM_IES)rowsH+=buscaRow(b,m,x.ln,lic,hasMedia,false);});
+    grupos+=rowsH;total+=matches.length;
+  });
+  if(!total){out.innerHTML='<p class="nt-obs">Nenhuma instituição encontrada nesta área para “'+esc(inp.value.trim())+'”. Tente o nome ou a sigla.</p>';return;}
+  var head='<tr><th>Ano</th><th>Instituição</th><th>Município/UF</th><th>Modalidade</th><th class="n">Conceito</th><th class="n">'+(lic?'% Básico+':'Nota')+'</th><th class="n">Part.</th>'+(hasMedia?'<th class="n">Média N.G.</th>':'')+'</tr>';
+  out.innerHTML='<div class="busca-scroll"><table class="nt-tbl busca-tbl"><thead>'+head+'</thead><tbody>'+grupos+'</tbody></table></div>'+
+    '<p class="nt-obs">'+total+' resultado(s) · SETREM destacada como referência · “SC” = curso sem conceito no ano.</p>';
 }
 function renderNota(){
   var c=DATA[curCourse], r=(typeof RESULTADOS!=='undefined'&&RESULTADOS[curCourse])||null;
@@ -990,10 +1070,14 @@ function renderNota(){
       var det = x.percentual
         ? esc(String(x.percentual))+' dos concluintes no nível Básico ou acima ('+esc(String(x.no_basico_ou_acima))+' de '+esc(String(x.participantes))+' participantes)'
         : 'nota contínua '+esc(String(x.continuo))+' · '+esc(String(x.participantes))+' participantes de '+esc(String(x.inscritos))+' inscritos';
+      var comp='';
+      if(x.posicao_area!=null){ comp+='<br><span class="nt-pos">'+esc(String(x.posicao_area))+'º de '+esc(String(x.total_area))+' no Brasil · '+esc(String(x.posicao_uf))+'º de '+esc(String(x.total_uf))+' no '+esc(String(x.uf||''))+'</span>'; }
+      if(x.media_nota_geral!=null && x.media_area!=null){ comp+='<br><span class="nt-med">média da turma '+esc(String(x.media_nota_geral))+' × média da área '+esc(String(x.media_area))+' (Nota Geral, 0 a 100)</span>'; }
+      var dl = x.fonte_link ? '<br><a class="nt-dl" href="'+esc(x.fonte_link)+'" target="_blank" rel="noopener">Para comparar com outras instituições, baixe a planilha oficial do Inep com todos os cursos do Brasil ›</a>' : '';
       return '<div class="nt-res"><span class="nt-ano tnum">'+esc(String(x.ano))+'</span>'+
         '<span class="nt-cc cc-'+esc(String(x.conceito))+'">Conceito '+esc(String(x.conceito))+'</span>'+
-        '<span class="nt-det">'+det+
-        (x.fonte?'<br><a class="nt-fonte" href="'+esc(x.fonte_link||'#')+'" target="_blank" rel="noopener">'+esc(x.fonte)+' ›</a>':'')+'</span></div>';
+        '<span class="nt-det">'+det+comp+
+        (x.fonte?'<br><a class="nt-fonte" href="'+esc(x.fonte_link||'#')+'" target="_blank" rel="noopener">'+esc(x.fonte)+' ›</a>':'')+dl+'</span></div>';
     }).join('')+'</div>';
     if(r.proximo) h+='<p class="note">'+esc(r.proximo)+'</p>';
   } else {
@@ -1006,6 +1090,11 @@ function renderNota(){
     h+='<h3 class="nt-h">Margem do conceito — o que falta para melhorar ou piorar</h3>';
     h+='<div class="nt-block"><div class="nt-t">No Conceito Enade '+esc(String(rec.ano))+'</div>'+
        margemTbl(mg,lic,rec)+'</div>';
+    if(r.historico.length>1 && r.historico[1] && r.historico[1].margem){
+      var recA=r.historico[1];
+      h+='<div class="nt-block nt-prev"><div class="nt-t">Em '+esc(String(recA.ano))+' (resultado anterior)</div>'+
+         margemTbl(recA.margem,lic,recA)+'</div>';
+    }
   }
   var cp=(r&&r.cpc)||null;
   if(cp){
@@ -1040,6 +1129,9 @@ function renderNota(){
        '</span></div></div>';
     h+='<p class="note">O IGC é da instituição, não do curso: inclui também cursos com CPC no triênio que não aparecem neste painel.'+(igc.proximo?' '+esc(igc.proximo):'')+'</p>';
   }
+  var temPos=(r&&r.historico&&r.historico.some(function(x){return x.posicao_area!=null;}));
+  if(temPos){ h+='<p class="note nt-pos-exp">'+esc(TXT_POS_EXPL)+'</p>'; }
+  h+=buscaBox(curCourse);
   h+=comoSaiNota(c);
   return h;
 }
