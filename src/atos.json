@@ -1,14 +1,5 @@
 [
  {
-  "key": "retificacao-portaria-599-2026-07-12",
-  "d": "07/12/2026",
-  "iso": "2026-12-07",
-  "titulo": "Retificação da Portaria INEP nº 599/2026: prorroga a manifestação do Conceito Enade das Licenciaturas (edição 2026)",
-  "link": "https://abmes.org.br/legislacoes/retificacao-portaria-inep-no-599-5727",
-  "fonte": "INEP",
-  "ementa": "Retifica o inciso II do art. 3º da Portaria nº 599/2026: a manifestação do PI sobre os insumos do Conceito Enade das Licenciaturas passa de 03 a 07/12 para 07 a 12/12/2026. DOU de 07/12/2026, ed. 229, Seção 1, p.100."
- },
- {
   "key": "retificacao-edital-49-2026-08-12",
   "d": "08/12/2026",
   "iso": "2026-12-08",
@@ -16,6 +7,15 @@
   "link": "https://abmes.org.br/legislacoes/retificacao-edital-inep-no-49-5731",
   "fonte": "INEP",
   "ementa": "Altera apenas o Anexo I (cronograma da avaliação teórica de MEDICINA/Enamed): divulgação de resultados 08/12 → 09/12/2026 e Conceito/Microdados de Medicina a partir de 09/12/2026 (antes 14/12). NÃO afeta Pedagogia nem os bacharelados da SETREM. DOU de 08/12/2026, ed. 230, Seção 3, p.46."
+ },
+ {
+  "key": "retificacao-portaria-599-2026-07-12",
+  "d": "07/12/2026",
+  "iso": "2026-12-07",
+  "titulo": "Retificação da Portaria INEP nº 599/2026: prorroga a manifestação do Conceito Enade das Licenciaturas (edição 2026)",
+  "link": "https://abmes.org.br/legislacoes/retificacao-portaria-inep-no-599-5727",
+  "fonte": "INEP",
+  "ementa": "Retifica o inciso II do art. 3º da Portaria nº 599/2026: a manifestação do PI sobre os insumos do Conceito Enade das Licenciaturas passa de 03 a 07/12 para 07 a 12/12/2026. DOU de 07/12/2026, ed. 229, Seção 1, p.100."
  },
  {
   "key": "retificacao-edital-49-2026-04-12",
