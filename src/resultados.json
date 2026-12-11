@@ -25,7 +25,7 @@
       "nota": "0,992",
       "pontos": "8,01"
      },
-     "rotulo": "Projeção da SETREM: cálculo nosso a partir dos dados públicos do Inep, supondo a média e o desvio da área parados.",
+     "rotulo": "Os pontos (≈) são uma estimativa feita com a planilha do Inep: quanto a média da turma na Nota Geral precisaria subir (ou poderia cair) para chegar ao corte, se as notas dos outros cursos da área ficassem iguais.",
      "unidade": "pontos na média da Nota Geral da turma (0 a 100)"
     },
     "fonte": "Inep — Conceito Enade 2025, bacharelados e tecnólogos (planilha oficial)",
@@ -96,7 +96,7 @@
       "nota": "0,394",
       "pontos": "2,76"
      },
-     "rotulo": "Projeção da SETREM: cálculo nosso a partir dos dados públicos do Inep, supondo a média e o desvio da área parados.",
+     "rotulo": "Os pontos (≈) são uma estimativa feita com a planilha do Inep: quanto a média da turma na Nota Geral precisaria subir (ou poderia cair) para chegar ao corte, se as notas dos outros cursos da área ficassem iguais.",
      "unidade": "pontos na média da Nota Geral da turma (0 a 100)"
     },
     "fonte": "Inep — Conceito Enade 2025, bacharelados e tecnólogos (planilha oficial)",
@@ -171,7 +171,7 @@
       "nota": "0,841",
       "pontos": "5,95"
      },
-     "rotulo": "Projeção da SETREM: cálculo nosso a partir dos dados públicos do Inep, supondo a média e o desvio da área parados.",
+     "rotulo": "Os pontos (≈) são uma estimativa feita com a planilha do Inep: quanto a média da turma na Nota Geral precisaria subir (ou poderia cair) para chegar ao corte, se as notas dos outros cursos da área ficassem iguais.",
      "unidade": "pontos na média da Nota Geral da turma (0 a 100)"
     },
     "fonte": "Inep — Conceito Enade 2025, bacharelados e tecnólogos (planilha oficial)",

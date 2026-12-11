@@ -926,7 +926,8 @@ function margemTbl(mg,lic,rec){
     if(mg.cair) h+='<div class="mg-row mg-d"><span class="mg-lab">Para piorar</span>cair ao conceito '+esc(String(mg.cair.para))+': folga de <b>'+esc(String(mg.cair.nota))+'</b> na nota <span class="mg-sub">(cair abaixo de '+(CUT[parseInt(rec.conceito,10)]||'')+')</span>'+pts(mg.cair)+'</div>';
     h+='<div class="mg-howto"><b>Como funciona:</b> no bacharelado o conceito vem da <b>nota contínua do Enade</b> (escala 0 a 5), e cada faixa tem um corte: conceito 3 começa em 1,945; 4 em 2,945; 5 em 3,945. "Faltam" é quanto a nota precisa subir para a faixa de cima; "folga" é a distância até cair para a de baixo.</div>';
   }
-  h+='<p class="nt-obs">Números reais, dos resultados oficiais do Inep.</p>';
+  var temPts=!lic && mg.unidade && ((mg.subir&&mg.subir.pontos!=null)||(mg.cair&&mg.cair.pontos!=null));
+  h+='<p class="nt-obs">Números reais, dos resultados oficiais do Inep.'+(temPts?' '+esc(TXT_PONTOS_EST):'')+'</p>';
   return h;
 }
 function eadsTab(){
@@ -1006,6 +1007,7 @@ function margensPI(){
 /* ---- busca por instituição e texto do comparativo (integração Conceito Enade 2025) ---- */
 var SETREM_IES=294;
 var TXT_POS_EXPL="A posição e a média da área não vêm prontas na planilha do Inep: são contadas a partir dela, com todos os cursos da mesma área (posição pela nota contínua publicada; empate fica na mesma posição; média dos cursos com 2 ou mais participantes, a mesma que o Inep usa no cálculo). No RS entram os cursos presenciais e a distância que a planilha do Inep registra no estado (no curso a distância, a planilha traz o município da sede).";
+var TXT_PONTOS_EST="Os pontos (≈) são uma estimativa feita com a planilha do Inep: quanto a média da turma na Nota Geral precisaria subir (ou poderia cair) para chegar ao corte, se as notas dos outros cursos da área ficassem iguais.";
 function normTxt(s){return String(s==null?'':s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
 function cCol(b){var m={};(b.colunas||[]).forEach(function(c,i){m[c]=i;});return m;}
 function blocosDoCurso(k){var C=(typeof CONCORRENTES!=='undefined'&&CONCORRENTES.blocos)||[];return C.filter(function(b){return b.curso===k;}).sort(function(a,b){return (b.ano||0)-(a.ano||0);});}
@@ -1093,7 +1095,7 @@ function renderNota(){
     if(r.historico.length>1 && r.historico[1] && r.historico[1].margem){
       var recA=r.historico[1];
       h+='<div class="nt-block nt-prev"><div class="nt-t">Em '+esc(String(recA.ano))+' (resultado anterior)</div>'+
-         margemTbl(recA.margem,lic,recA)+'</div>';
+         margemTbl(recA.margem,lic,recA).replace('<span class="mg-lab">Estado atual</span>','<span class="mg-lab">Em '+esc(String(recA.ano))+'</span>')+'</div>';
     }
   }
   var cp=(r&&r.cpc)||null;
