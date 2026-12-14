@@ -1,0 +1,68 @@
+{
+ "consulta": "14/12/2026",
+ "cursos": {
+  "adm": [
+   {
+    "ano": 2022,
+    "arquivo": "relatorios/administracao_2022.pdf",
+    "paginas": 46,
+    "mb": 4.0,
+    "sintese": "https://download.inep.gov.br/educacao_superior/enade/relatorio_sintese/2022/relatorio_sintese_administracao.pdf"
+   }
+  ],
+  "dir": [
+   {
+    "ano": 2022,
+    "arquivo": "relatorios/direito_2022.pdf",
+    "paginas": 46,
+    "mb": 3.9,
+    "sintese": "https://download.inep.gov.br/educacao_superior/enade/relatorio_sintese/2022/relatorio_sintese_direito.pdf"
+   }
+  ],
+  "psi": [
+   {
+    "ano": 2022,
+    "arquivo": "relatorios/psicologia_2022.pdf",
+    "paginas": 46,
+    "mb": 3.9,
+    "sintese": "https://download.inep.gov.br/educacao_superior/enade/relatorio_sintese/2022/relatorio_sintese_psicologia.pdf"
+   }
+  ],
+  "agro": [
+   {
+    "ano": 2023,
+    "arquivo": "relatorios/agronomia_2023.pdf",
+    "paginas": 45,
+    "mb": 4.2,
+    "sintese": "https://download.inep.gov.br/educacao_superior/enade/relatorio_sintese/2023/agronomia.pdf"
+   }
+  ],
+  "enf": [
+   {
+    "ano": 2023,
+    "arquivo": "relatorios/enfermagem_2023.pdf",
+    "paginas": 45,
+    "mb": 4.2,
+    "sintese": "https://download.inep.gov.br/educacao_superior/enade/relatorio_sintese/2023/enfermagem.pdf"
+   }
+  ],
+  "comp": [
+   {
+    "ano": 2023,
+    "arquivo": "relatorios/engenharia_de_computacao_2023.pdf",
+    "paginas": 45,
+    "mb": 4.7,
+    "sintese": "https://download.inep.gov.br/educacao_superior/enade/relatorio_sintese/2023/engenharia_de_computacao.pdf"
+   }
+  ],
+  "ped": [
+   {
+    "ano": 2021,
+    "arquivo": "relatorios/pedagogia_2021.pdf",
+    "paginas": 30,
+    "mb": 2.2,
+    "sintese": "https://download.inep.gov.br/educacao_superior/enade/relatorio_sintese/2021/Enade_2021_Relatorios_Sintese_Area_Pedagogia.pdf"
+   }
+  ]
+ }
+}

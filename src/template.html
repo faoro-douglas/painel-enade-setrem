@@ -406,6 +406,64 @@
     .tp-img.grande img.estreita{width:560px;max-width:none}
   }
 /* prova-turma: fim */
+/* questionarios: início */
+  /* aba Provas e gabaritos › Questionários */
+  :root{--qs-turma:#12263a;--qs-rs:#c9972f;--qs-sul:#0e7c7c;--qs-br:#8794a4}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--qs-turma:#e7eef5;--qs-rs:#e0aa3a;--qs-sul:#16caca;--qs-br:#677583}}
+  :root[data-theme="dark"]{--qs-turma:#e7eef5;--qs-rs:#e0aa3a;--qs-sul:#16caca;--qs-br:#677583}
+  .qs-partes{margin:0 0 12px}
+  .qs-lk{appearance:none;border:0;background:none;padding:0;margin:0;font:inherit;font-weight:600;color:var(--teal);
+    text-decoration:underline;text-underline-offset:2px;cursor:pointer;text-align:left}
+  .qs-leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink)}
+  .qs-leg span{display:inline-flex;align-items:center;gap:6px}
+  .qs-leg i{width:14px;height:9px;border-radius:2px}
+  .qs-l{display:flex;align-items:center;gap:8px;height:16px;font-size:12.5px;line-height:16px;font-variant-numeric:lining-nums tabular-nums}
+  .qs-nm{flex:0 0 38px;font-size:12px;color:var(--muted)}
+  .qs-tr{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:6px;border-left:1px solid var(--line)}
+  .qs-tr i{flex:0 0 auto;height:9px;border-radius:0 4px 4px 0;width:calc((100% - 106px)*var(--p))}
+  .qs-4 .qs-tr i{width:calc((100% - 58px)*var(--p))}
+  .qs-par{white-space:nowrap}
+  .qs-v{white-space:nowrap;color:var(--ink)}
+  .qs-v small{font-size:11.5px;color:var(--muted);font-weight:400}
+  .qs-l.turma .qs-v{font-weight:700}
+  .qs-l.turma i,.qs-leg .turma{background:var(--qs-turma)}
+  .qs-l.rs i,.qs-leg .rs{background:var(--qs-rs)}
+  .qs-l.sul i,.qs-leg .sul{background:var(--qs-sul)}
+  .qs-l.br i,.qs-leg .br{background:var(--qs-br)}
+  .qs-so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .qs-lista{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+  .qs-q+.qs-q{border-top:1px solid var(--line)}
+  .qs-q summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:26px minmax(0,1fr) minmax(0,400px);gap:4px 14px;
+    align-items:center;padding:10px 14px}
+  .qs-q summary::-webkit-details-marker{display:none}
+  .qs-q summary:hover{background:var(--surface2)}
+  .qs-n{font-family:var(--font-d);font-weight:700;color:var(--accent);align-self:start;font-variant-numeric:lining-nums}
+  .qs-t{font-size:14px;line-height:1.4;overflow-wrap:break-word;min-width:0}
+  .qs-mais{display:block;font-size:12.5px;color:var(--teal);font-weight:600;margin-top:2px}
+  .qs-mais::before{content:"Ver todas as respostas ▾"}
+  .qs-q[open] .qs-mais::before{content:"Fechar ▴"}
+  .qs-tudo{padding:4px 14px 14px;border-top:1px dashed var(--line);margin:0 14px}
+  .qs-q[open] summary{background:var(--surface2)}
+  .qs-ops{columns:2 340px;column-gap:32px;margin-top:12px}
+  .qs-o{break-inside:avoid;display:grid;grid-template-columns:minmax(0,36%) minmax(0,1fr);gap:0 12px;align-items:center;padding:0 0 10px}
+  .qs-on{font-size:13px;line-height:1.3;text-align:right}
+  .qs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:12px}
+  .qs-card{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:12px 14px 6px;min-width:0}
+  .qs-card h4{font-family:var(--font-b);font-size:14.5px;line-height:1.4;margin:0 0 8px;font-weight:600}
+  .qs-cards,.qs-lista{margin-top:12px}
+  .qs-card h4 .qs-n{margin-right:8px}
+  .qs-card .qs-ops{columns:auto;margin-top:10px}
+  .qs-card .note{margin:0 0 8px}
+  .qs-cards.larga{grid-template-columns:minmax(0,1fr)}
+  @media (max-width:760px){
+    .qs-q summary{grid-template-columns:24px minmax(0,1fr);padding:10px 12px}
+    .qs-q summary .qs-4{grid-column:1/-1}
+    .qs-tudo{padding:4px 0 12px;margin:0 12px}
+    .qs-o{display:block}
+    .qs-on{text-align:left;margin-bottom:2px;font-weight:600}
+  }
+  @media print{.qs-q,.qs-card{break-inside:avoid}.qs-l i,.qs-leg i{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/* questionarios: fim */
 </style>
 
 <header class="top">
@@ -759,6 +817,8 @@ var RESULTADOS=/*__RESULTADOS__*/;
 /* todos os cursos da área de cada curso da SETREM, por ano do histórico — para a busca por instituição (cópia direta da planilha oficial do Inep) */
 var CONCORRENTES=/*__CONCORRENTES__*/;
 var PROVA_TURMA=/*__PROVA_TURMA__*/;
+var QUESTIONARIOS=/*__QUESTIONARIOS__*/;
+var RELATORIOS=/*__RELATORIOS__*/;
 
 /* abas — "Procuradoria" só entra quando destravada (código) */
 function tabList(){
@@ -1342,7 +1402,7 @@ function renderMain(){
       '<p class="note">Clique em um componente para ver, na tela, o perfil, as competências com suas habilidades e os objetos de conhecimento — conteúdo reproduzido exatamente conforme a portaria oficial.</p>';
     }
   } else if(curTab==='pg'){
-    h=tpBotoes()+(pgSub==='turma'&&tpDados()?tpTela():renderProvas());
+    h=tpBotoes()+(pgSub==='turma'&&tpDados()?tpTela():pgSub==='quest'&&qsDados()?qsTela():pgSub==='rel'&&rlDados()?rlTela():renderProvas());
   } else if(curTab==='editais'){
     var eds=EDITAIS[curCourse]||[];
     if(!eds.length){ h='<div class="panel-head"><h2>Editais</h2><span class="cx">'+esc(cx)+'</span></div>'+waitBox('O edital do ENADE/PND da próxima avaliação de '+c.nome+' ainda não foi publicado. Aparecerá aqui, com resumo e link oficial do DOU, quando sair.'); }
@@ -1473,9 +1533,14 @@ function tpAcertou(k,n){return k?'<b>'+k+' de '+n+'</b> alunos da turma '+(k===1
 function tpCadernos(p){return 'havia '+p.cadernos+' cadernos diferentes, e cada aluno recebeu um só, com '+p.por_caderno+' das '+p.questoes+' questões objetivas.';}
 function tpNaoConta(q){return q.classe==='fora da nota'||q.classe==='anulada';}
 function tpBotoes(){
-  if(!tpAnos(curCourse).length) return '';
-  var b=function(id,txt){return '<button type="button" aria-pressed="'+(pgSub===id?'true':'false')+'" onclick="pgSub=\''+id+'\';renderMain();window.scrollTo(0,0);">'+txt+'</button>';};
-  return '<div class="cal-filter tp-troca">'+b('oficial','Provas e gabaritos')+b('turma','Nossa turma na prova')+'</div>';
+  var tem=[['oficial','Provas e gabaritos']];
+  if(tpAnos(curCourse).length) tem.push(['turma','Nossa turma na prova']);
+  if(typeof qsDados==='function'&&qsDados()) tem.push(['quest','Questionários']);
+  if(typeof rlDados==='function'&&rlDados()) tem.push(['rel','Relatório do Inep']);
+  if(tem.length===1) return '';
+  var atual=tem.some(function(x){return x[0]===pgSub;})?pgSub:'oficial';
+  return '<div class="cal-filter tp-troca">'+tem.map(function(x){
+    return '<button type="button" aria-pressed="'+(atual===x[0]?'true':'false')+'" onclick="pgSub=\''+x[0]+'\';renderMain();window.scrollTo(0,0);">'+x[1]+'</button>';}).join('')+'</div>';
 }
 function tpTela(){
   var d=tpDados(), p=d.prova, anos=tpAnos(curCourse), valem={};
@@ -1660,6 +1725,117 @@ function tpVai(p){var d=tpDados(), k=tpQ+p; if(d&&tpQ>=0&&k>=0&&k<d.questoes.len
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-tq]'); if(b) tpAbre(b.getAttribute('data-tq'));});
 document.addEventListener('keydown',function(e){var j=document.getElementById('tp-jan'); if(!j||!j.open) return; if(e.key==='ArrowLeft') tpVai(-1); if(e.key==='ArrowRight') tpVai(1);});
 /* prova-turma: fim */
+/* questionarios: início */
+/* ---------- Provas e gabaritos › Questionários ----------
+   Dados: QUESTIONARIOS[curso][ano], gerado dos microdados do Inep (pasta ENADE 2025, questionarios_painel.py).
+   O botão só aparece nos cursos que têm dados. O ano é o mesmo escolhido em "Nossa turma na prova" (tpAno). */
+var qsParte='curso', qsComp='presenciais', qsAbertas={};
+var QS_QUEM=[['turma','Turma'],['rs','RS'],['sul','Sul'],['br','Brasil']];
+function qsAnos(){var x=(typeof QUESTIONARIOS!=='undefined'&&QUESTIONARIOS[curCourse])||null;return x?Object.keys(x).sort().reverse():[];}
+function qsDados(){var a=qsAnos();return a.length?QUESTIONARIOS[curCourse][a.indexOf(tpAno)>=0?tpAno:a[0]]:null;}
+function qsUma(n){return n==null?'—':n.toFixed(1).replace('.',',');}
+function qsPct(n){return n==null?'—':qsUma(n)+'%';}
+function qsAlunos(n){return n+(n===1?' aluno':' alunos');}
+function qsChave(d,n){return curCourse+d.ano+'-'+n;}
+function qsBarra(i,parte,valor,extra,nome){  // uma barra: i = 0 turma, 1 RS, 2 Sul, 3 Brasil; parte de 0 a 1
+  return '<span class="qs-l '+QS_QUEM[i][0]+'"><span class="'+(nome?'qs-nm':'qs-so')+'">'+QS_QUEM[i][1]+'</span><span class="qs-tr"><i style="--p:'+parte+'"></i><span class="qs-v">'+valor+(extra?' <small>'+extra+'</small>':'')+'</span></span></span>';
+}
+function qsResumo(x,g){  // as quatro barras da lista: quantos concordam, ou a média das notas de 0 a 10
+  var v=[x.turma.r].concat(x[g].r), nota=x.tipo==='nota';
+  return v.map(function(n,i){return nota?qsBarra(i,n/10,qsUma(n),'',true):qsBarra(i,n/100,qsPct(n),'',true);}).join('');
+}
+function qsOpcoes(x,g,nomes){  // todas as respostas, com as quatro barras em cada uma
+  var ordem=nomes.map(function(n,i){return i;});
+  if(x.tipo!=='letra') ordem.reverse();
+  return '<div class="qs-ops">'+ordem.map(function(o){
+    return '<div class="qs-o"><div class="qs-on">'+esc(nomes[o])+'</div><div>'+[x.turma.p[o],x[g].p[0][o],x[g].p[1][o],x[g].p[2][o]].map(function(p,i){
+      return qsBarra(i,p/100,qsPct(p),i||!x.turma.k[o]?'':qsAlunos(x.turma.k[o]));}).join('')+'</div></div>';}).join('')+'</div>';
+}
+function qsLegenda(){return '<div class="qs-leg">'+QS_QUEM.map(function(q){return '<span><i class="'+q[0]+'"></i>'+q[1]+'</span>';}).join('')+'</div>';}
+function qsCards(lista,g,larga){
+  return '<div class="qs-cards'+(larga?' larga':'')+'">'+lista.map(function(x){
+    return '<div class="qs-card" data-qs="'+x.n+'"><h4><span class="qs-n">'+x.n+'</span>'+esc(x.texto)+'</h4>'+qsLegenda()+qsOpcoes(x,g,x.opcoes)+(x.nota?'<p class="note">'+esc(x.nota)+'</p>':'')+'</div>';}).join('')+'</div>';
+}
+function qsBase(x,g){  // de quantas pessoas são as porcentagens e, na escala, quem ficou fora da conta
+  var n=x[g].n, f=x[g].fora, quem=qsAlunos(x.turma.n)+' da turma, '+tpMil(n[0])+' do RS, '+tpMil(n[1])+' do Sul e '+tpMil(n[2])+' do Brasil.';
+  if(x.tipo==='nota') return 'Responderam a esta pergunta: '+quem;
+  return 'As porcentagens são de quem marcou uma destas seis respostas: '+quem+' Ficou fora da conta quem marcou “não sei responder” ou “não se aplica”: '+
+    (x.turma.fora?qsAlunos(x.turma.fora):'ninguém')+' da turma, '+qsPct(f[0])+' do RS, '+qsPct(f[1])+' do Sul e '+qsPct(f[2])+' do Brasil.';
+}
+function qsLista(d,lista,g){
+  return '<div class="qs-lista">'+lista.map(function(x){
+    var nomes=x.tipo==='nota'?x.turma.p.map(function(p,i){return 'Nota '+i;}):d.escala;
+    return '<details class="qs-q" data-qs="'+x.n+'"'+(qsAbertas[qsChave(d,x.n)]?' open':'')+'><summary><span class="qs-n">'+x.n+'</span><span class="qs-t">'+esc(x.texto)+'<span class="qs-mais"></span></span><span class="qs-4">'+qsResumo(x,g)+'</span></summary>'+
+      '<div class="qs-tudo">'+qsLegenda()+qsOpcoes(x,g,nomes)+'<p class="note" style="margin:0">'+qsBase(x,g)+'</p></div></details>';}).join('')+'</div>';
+}
+function qsTodas(abre){document.querySelectorAll('.qs-q').forEach(function(q){q.open=abre;});}
+function qsTroca(g){qsComp=g; renderMain(); var b=document.getElementById('qs-comp'); if(b) b.focus({preventScroll:true});}
+function qsTela(){
+  var d=qsDados(), anos=qsAnos(), p=d.partes.filter(function(x){return x.id===qsParte;})[0], r=p.responderam, g=r[qsComp]?qsComp:'presenciais', n=r[g], curso=esc(d.curso);
+  var quantas=function(x){return x.blocos.reduce(function(a,b){return a+b.perguntas.length;},0);};
+  var h='<div class="panel-head"><h2>Questionários</h2><span class="cx">'+curso+' · '+esc(d.exame)+'</span></div>';
+  if(anos.length>1) h+='<div class="cal-filter tp-anos">'+anos.map(function(a){
+    return '<button type="button" aria-pressed="'+(String(d.ano)===a?'true':'false')+'" onclick="tpAno=\''+a+'\';renderMain();">'+a+'</button>';}).join('')+'</div>';
+  h+='<p class="tp-como">O que a turma respondeu nos dois questionários do Enade, ao lado dos alunos do RS, da região Sul e do Brasil, no mesmo formato dos gráficos do Relatório de Curso do Inep.</p>';
+  h+='<div class="cal-filter qs-partes">'+d.partes.map(function(x){
+    return '<button type="button" aria-pressed="'+(x.id===p.id?'true':'false')+'" onclick="qsParte=\''+x.id+'\';renderMain();">'+(x.id==='curso'?'Sobre o curso':'Sobre a prova')+' ('+quantas(x)+' perguntas)</button>';}).join('')+'</div>';
+
+  h+='<p class="tp-porque"><b>Quem respondeu?</b> '+(p.id==='curso'?
+      (r.turma===d.inscritos?'Os '+d.inscritos:r.turma+' dos '+d.inscritos)+' alunos da turma inscritos no Enade'+(d.inscritos>d.fizeram?', e não só os '+d.fizeram+' que fizeram a prova':'')+'. O Questionário do Estudante é preenchido pela internet, antes da prova.':
+      (r.turma===d.fizeram?'Os '+d.fizeram:r.turma+' dos '+d.fizeram)+' alunos da turma que fizeram a prova. São as '+quantas(p)+' perguntas do fim do caderno, respondidas no dia.')+
+    ' Com '+r.turma+' alunos, cada um pesa cerca de '+Math.round(100/r.turma)+'% no resultado: uma resposta a mais ou a menos já muda bastante a porcentagem da turma. Se a diferença para os outros for menor que isso, ela não chega à resposta de um aluno.</p>';
+  h+='<p class="tp-como">'+(g==='presenciais'?'A comparação é com os alunos dos cursos presenciais de '+curso+', como o nosso, que também responderam: ':'A comparação agora é com os alunos de todos os cursos de '+curso+', presenciais e a distância, que também responderam: ')+
+    tpMil(n[0])+' do RS, '+tpMil(n[1])+' do Sul e '+tpMil(n[2])+' do Brasil.'+(g==='todos'?' Curso a distância conta no estado em que está registrado no Inep: quem estuda num polo do RS de uma instituição do Paraná conta no Paraná.':'')+
+    (r.todos?' <button type="button" class="qs-lk" id="qs-comp" onclick="qsTroca(\''+(g==='todos'?'presenciais':'todos')+'\')">'+(g==='todos'?'Voltar só aos presenciais':'Incluir os cursos a distância')+'</button>':'')+'</p>';
+
+  if(p.id==='curso') h+='<p class="tp-como">As barras mostram quantos marcaram “concordo” ou “concordo totalmente”; quem marcou “concordo parcialmente” não entra nelas. <b>Clique numa pergunta para ver todas as respostas.</b> <span class="qs-par"><button type="button" class="qs-lk" onclick="qsTodas(true)">Abrir todas</button> · <button type="button" class="qs-lk" onclick="qsTodas(false)">Fechar todas</button></span></p>';
+  p.blocos.forEach(function(b){
+    var tipo=b.perguntas[0].tipo;
+    if(tipo==='nota') h+='<h3 class="tp-h">De 0 a 10, quanto recomendaria a um amigo ou colega</h3><p class="note" style="margin:0 0 8px">Aqui as barras mostram a média das notas.</p>';
+    else if(b.titulo) h+='<h3 class="tp-h" style="margin-bottom:8px">'+esc(b.titulo)+'</h3>';
+    h+=tipo==='letra'?qsCards(b.perguntas,g,p.id==='curso'):qsLista(d,b.perguntas,g);
+  });
+
+  var f=d.fora, outro=(p.id==='curso'?['contou só quem fez a prova']:[]).concat(r.todos?['juntou os cursos presenciais e a distância']:[]);
+  h+='<details class="tp-ler"><summary>Como ler estes números</summary><ul>'+
+    '<li><b>De onde vêm:</b> dos microdados do Inep, que trazem, sem nome, as respostas dos concluintes inscritos no Enade em todo o país. As porcentagens daqui são calculadas com essas respostas.</li>'+
+    '<li><b>Porcentagem:</b> '+(p.id==='curso'?'nas frases de concordo ou discordo, é sobre quem marcou uma das seis respostas, como nos gráficos do Relatório de Curso. Quem marcou “não sei responder” ou “não se aplica” fica fora da conta, e ao abrir a pergunta aparece quantos foram.':'é sobre quem respondeu à pergunta.')+' Por causa do arredondamento, a soma das respostas pode não dar exatamente 100%.</li>'+
+    '<li><b>RS, Sul e Brasil:</b> são porcentagens de alunos, e não médias de cursos. A nossa turma também está dentro deles.</li>'+
+    (outro.length?'<li><b>Relatório de Curso do Inep:</b> o de 2023 '+outro.join(' e ')+'. Por isso, quando sair o de '+d.ano+', alguns números podem ser diferentes dos daqui.</li>':'')+
+    (p.id==='curso'?'<li><b>O que ficou de fora:</b> as perguntas '+f.perfil[0]+' a '+f.perfil[1]+' são sobre o perfil do aluno (estado civil, cor ou raça, renda, família, trabalho, entre outras) e não aparecem aqui, para não expor ninguém numa turma pequena.'+
+      (f.polo.length?' '+(f.polo.length>1?'As perguntas '+f.polo.join(' e ')+' são':'A '+f.polo[0]+' é')+' sobre polos de educação a distância e não se '+(f.polo.length>1?'aplicam':'aplica')+' a cursos presenciais.':'')+
+      f.repetida.map(function(x){return ' A '+x[0]+' saiu no questionário do Inep com o mesmo texto da '+x[1]+', mas as respostas indicam que era outra pergunta.';}).join('')+
+      f.sem_dados.map(function(x){return ' A '+x+' não veio nos microdados.';}).join('')+
+      (f.sem_zero.length?' As perguntas '+f.sem_zero.join(' e ')+' (de 0 a 10, quanto recomendaria o curso e a instituição) também não aparecem: no arquivo do Inep, ninguém no país inteiro está com nota zero, sinal de que essas notas podem ter sido gravadas com erro.':'')+'</li>':'')+
+    '</ul></details>'+
+    '<p class="note">Fonte: <a href="'+esc(d.fonte)+'" target="_blank" rel="noopener">microdados do '+esc(d.exame)+'</a>, do Inep ('+(p.id==='curso'?'Questionário do Estudante':'Questionário de Percepção da Prova')+').</p>';
+  return h;
+}
+document.addEventListener('toggle',function(e){var q=e.target, d; if(q.classList&&q.classList.contains('qs-q')&&(d=qsDados())) qsAbertas[qsChave(d,q.getAttribute('data-qs'))]=q.open;},true);
+/* questionarios: fim */
+/* relatorios: início */
+/* ---------- Provas e gabaritos › Relatório do Inep ----------
+   Dados: RELATORIOS.cursos[curso], do mais novo para o mais antigo (pasta ENADE 2025, relatorios_painel.py).
+   Os PDFs ficam em relatorios/, como saíram da página pública do Inep; sem o PDF, o botão leva a essa página. */
+var RL_INEP='https://enade.inep.gov.br/enade/#!/relatorioCursos';
+function rlDados(){var x=(typeof RELATORIOS!=='undefined'&&RELATORIOS.cursos[curCourse])||[];return x.length?x:null;}
+function rlTela(){
+  var L=rlDados(), u=L[0], nome=esc(DATA[curCourse].nome), res=(typeof RESULTADOS!=='undefined'&&RESULTADOS[curCourse])||{}, b=' target="_blank" rel="noopener"';
+  var faltam=(res.historico||[]).map(function(x){return x.ano;}).filter(function(a){return a>u.ano;}).sort();
+  var passos=function(ano){return 'escolha '+ano+', a UF (RS), o município (Três de Maio) e a instituição (Faculdade Três de Maio) e clique em Pesquisar. Não precisa de senha.';};
+  var h='<div class="panel-head"><h2>Relatório do Inep</h2><span class="cx">'+nome+' · Enade '+u.ano+'</span></div>'+
+    '<p class="tp-como">Depois do Enade, o Inep publica um relatório só do nosso curso: as notas, o desempenho em cada questão e as respostas dos questionários, ao lado do RS, da região Sul e do Brasil.</p>'+
+    '<div class="card pg-card"><div class="pg-ed-top"><b>Último publicado: Enade '+u.ano+'</b><span class="pg-mod" style="display:inline-block">Relatório de Curso</span></div>'+
+    (u.arquivo?'<p class="pg-how">São '+u.paginas+' páginas, em PDF de '+tpDec(u.mb.toFixed(1))+' MB. É o arquivo do Inep, sem nenhuma alteração.</p><a class="pg-btn" href="'+esc(u.arquivo)+'"'+b+'>Abrir o relatório ›</a>':
+      '<p class="pg-how">O PDF fica na página pública do Inep. Lá, '+passos('o ano <b>'+u.ano+'</b>')+'</p><a class="pg-btn" href="'+RL_INEP+'"'+b+'>Abrir a página do Inep ›</a>')+'</div>';
+  if(faltam.length) h+='<p class="note"><b>'+(faltam.length>1?'Os relatórios do Enade '+faltam.join(' e ')+' ainda não saíram':'O relatório do Enade '+faltam[0]+' ainda não saiu')+'</b> (consulta à página do Inep em '+esc(RELATORIOS.consulta)+'). Quando o Inep publicar, entra aqui.</p>';
+  if(faltam.length&&typeof qsDados==='function'&&qsDados()) h+='<p class="note"><b>Para comparar com a parte “Questionários”:</b> o questionário mudou de uma edição para a outra. Compare pelo texto da pergunta, e não pelo número.</p>';
+  if(L.length>1) h+='<div class="pg-links">Edições anteriores: '+L.slice(1).map(function(x){return '<a href="'+esc(x.arquivo)+'"'+b+'>Enade '+x.ano+'</a>';}).join(' · ')+'</div>';
+  h+='<div class="pg-links"><a href="'+esc(u.sintese)+'"'+b+'>Relatório da área no Brasil, Enade '+u.ano+' (Inep, PDF grande)</a> · <a href="'+RL_INEP+'"'+b+'>Relatórios de outros anos (Inep)</a></div>';
+  if(u.arquivo) h+='<p class="note">Para ver outros anos na página do Inep, '+passos('o ano')+'</p>';
+  return h;
+}
+/* relatorios: fim */
 /* ---------- modal ---------- */
 function showModal(h){
   document.getElementById('modal-body').innerHTML=h;

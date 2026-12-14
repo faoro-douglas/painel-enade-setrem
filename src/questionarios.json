@@ -1,0 +1,4747 @@
+{
+ "adm": {
+  "2025": {
+   "curso": "Administração",
+   "ano": 2025,
+   "exame": "Enade 2025",
+   "inscritos": 19,
+   "fizeram": 19,
+   "escala": [
+    "Discordo totalmente",
+    "Discordo",
+    "Discordo parcialmente",
+    "Concordo parcialmente",
+    "Concordo",
+    "Concordo totalmente"
+   ],
+   "fora": {
+    "perfil": [1, 17],
+    "polo": [40, 41],
+    "repetida": [],
+    "sem_dados": [],
+    "sem_zero": [43, 44]
+   },
+   "fonte": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade",
+   "partes": [
+    {
+     "id": "curso",
+     "responderam": {
+      "turma": 19,
+      "presenciais": [1880, 6047, 35930],
+      "todos": [3048, 32933, 82516]
+     },
+     "blocos": [
+      {
+       "titulo": null,
+       "perguntas": [
+        {
+         "n": 18,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes participarem de programas, projetos ou atividades de extensão universitária.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 1, 2, 15],
+          "p": [0.0, 0.0, 5.3, 5.3, 10.5, 78.9],
+          "rk": 17,
+          "r": 89.5,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1796, 5825, 34091],
+          "p": [
+           [0.7, 2.6, 7.1, 12.6, 17.3, 59.7],
+           [0.8, 2.5, 7.2, 11.6, 16.2, 61.8],
+           [2.3, 3.5, 8.4, 11.7, 15.6, 58.5]
+          ],
+          "r": [76.9, 77.9, 74.1],
+          "fora": [4.5, 3.7, 5.1]
+         },
+         "todos": {
+          "n": [2760, 27206, 71681],
+          "p": [
+           [2.1, 2.8, 8.6, 13.2, 18.2, 55.1],
+           [5.2, 4.4, 9.8, 12.9, 18.0, 49.8],
+           [4.3, 4.1, 9.3, 12.2, 16.3, 53.7]
+          ],
+          "r": [73.3, 67.7, 70.1],
+          "fora": [9.4, 17.4, 13.1]
+         }
+        },
+        {
+         "n": 19,
+         "tipo": "escala",
+         "texto": "As atividades realizadas durante seu trabalho de conclusão de curso contribuíram para qualificar sua formação profissional.",
+         "turma": {
+          "n": 18,
+          "k": [1, 0, 1, 0, 3, 13],
+          "p": [5.6, 0.0, 5.6, 0.0, 16.7, 72.2],
+          "rk": 16,
+          "r": 88.9,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [1572, 5446, 32220],
+          "p": [
+           [2.0, 2.1, 5.9, 10.6, 22.5, 56.9],
+           [1.8, 2.4, 6.4, 11.9, 19.8, 57.6],
+           [2.0, 2.7, 7.1, 13.1, 20.0, 55.0]
+          ],
+          "r": [79.4, 77.4, 75.1],
+          "fora": [16.4, 9.9, 10.3]
+         },
+         "todos": {
+          "n": [2520, 28959, 72423],
+          "p": [
+           [1.7, 2.3, 6.8, 11.5, 23.6, 54.1],
+           [1.7, 2.1, 6.7, 12.5, 21.4, 55.6],
+           [1.9, 2.4, 6.9, 12.7, 20.5, 55.7]
+          ],
+          "r": [77.7, 76.9, 76.2],
+          "fora": [17.3, 12.1, 12.2]
+         }
+        },
+        {
+         "n": 20,
+         "tipo": "escala",
+         "texto": "As relações professor-aluno ao longo do curso foram positivas, estimulando os estudantes a estudar e aprender.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 1, 8, 9],
+          "p": [0.0, 0.0, 5.3, 5.3, 42.1, 47.4],
+          "rk": 17,
+          "r": 89.5,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1869, 6017, 35692],
+          "p": [
+           [0.4, 1.9, 7.3, 14.0, 26.1, 50.2],
+           [0.6, 2.2, 7.5, 15.4, 24.8, 49.5],
+           [1.0, 2.7, 8.6, 16.3, 23.9, 47.6]
+          ],
+          "r": [76.4, 74.3, 71.5],
+          "fora": [0.6, 0.5, 0.7]
+         },
+         "todos": {
+          "n": [3008, 31431, 79532],
+          "p": [
+           [0.9, 2.5, 8.9, 15.2, 25.2, 47.4],
+           [2.4, 3.7, 9.4, 15.0, 22.1, 47.4],
+           [2.1, 3.5, 9.3, 15.4, 22.0, 47.6]
+          ],
+          "r": [72.6, 69.5, 69.7],
+          "fora": [1.3, 4.6, 3.6]
+         }
+        },
+        {
+         "n": 21,
+         "tipo": "escala",
+         "texto": "Os professores apresentaram e discutiram os planos de ensino/curso das disciplinas com os estudantes.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 2, 3, 13],
+          "p": [0.0, 0.0, 5.3, 10.5, 15.8, 68.4],
+          "rk": 16,
+          "r": 84.2,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1871, 6013, 35658],
+          "p": [
+           [0.3, 1.6, 2.6, 9.5, 20.3, 65.7],
+           [0.5, 1.3, 3.9, 9.1, 18.6, 66.6],
+           [0.9, 1.8, 5.3, 11.3, 20.1, 60.6]
+          ],
+          "r": [86.0, 85.2, 80.7],
+          "fora": [0.5, 0.6, 0.8]
+         },
+         "todos": {
+          "n": [2979, 30726, 78427],
+          "p": [
+           [0.9, 2.4, 5.5, 12.2, 21.7, 57.3],
+           [2.8, 3.6, 8.5, 14.3, 22.1, 48.7],
+           [2.4, 3.1, 7.7, 13.4, 20.9, 52.5]
+          ],
+          "r": [79.0, 70.9, 73.4],
+          "fora": [2.3, 6.7, 5.0]
+         }
+        },
+        {
+         "n": 22,
+         "tipo": "escala",
+         "texto": "As referências bibliográficas indicadas pelos professores contribuíram para seus estudos e aprendizagens.",
+         "turma": {
+          "n": 19,
+          "k": [1, 0, 0, 3, 5, 10],
+          "p": [5.3, 0.0, 0.0, 15.8, 26.3, 52.6],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1841, 5910, 35057],
+          "p": [
+           [1.0, 2.1, 6.8, 14.3, 21.8, 54.0],
+           [1.1, 2.9, 6.6, 14.3, 20.9, 54.1],
+           [1.1, 2.7, 7.4, 14.1, 22.1, 52.6]
+          ],
+          "r": [75.8, 75.0, 74.7],
+          "fora": [2.1, 2.3, 2.4]
+         },
+         "todos": {
+          "n": [2959, 31429, 79260],
+          "p": [
+           [1.0, 2.3, 7.8, 15.4, 23.0, 50.5],
+           [1.3, 2.4, 7.7, 14.6, 23.8, 50.1],
+           [1.3, 2.5, 7.6, 14.2, 22.8, 51.5]
+          ],
+          "r": [73.5, 73.9, 74.3],
+          "fora": [2.9, 4.6, 3.9]
+         }
+        },
+        {
+         "n": 23,
+         "tipo": "escala",
+         "texto": "As avaliações da aprendizagem realizadas durante o curso foram compatíveis com os conteúdos ou temas trabalhados pelos professores.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 2, 7, 9],
+          "p": [0.0, 0.0, 5.3, 10.5, 36.8, 47.4],
+          "rk": 16,
+          "r": 84.2,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1866, 6006, 35622],
+          "p": [
+           [0.2, 0.8, 2.9, 13.7, 26.4, 56.1],
+           [0.2, 0.8, 3.9, 12.9, 26.3, 55.8],
+           [0.5, 1.1, 5.0, 13.4, 25.9, 54.1]
+          ],
+          "r": [82.4, 82.1, 80.0],
+          "fora": [0.7, 0.7, 0.9]
+         },
+         "todos": {
+          "n": [3013, 32308, 81200],
+          "p": [
+           [0.3, 0.9, 4.5, 13.4, 27.3, 53.5],
+           [0.6, 1.2, 4.8, 11.4, 25.1, 57.0],
+           [0.6, 1.3, 5.1, 12.2, 24.8, 56.1]
+          ],
+          "r": [80.8, 82.1, 80.9],
+          "fora": [1.1, 1.9, 1.6]
+         }
+        },
+        {
+         "n": 24,
+         "tipo": "escala",
+         "texto": "Os professores demonstraram domínio dos conteúdos abordados nas disciplinas.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 2, 2, 7, 8],
+          "p": [0.0, 0.0, 10.5, 10.5, 36.8, 42.1],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1873, 6020, 35736],
+          "p": [
+           [0.2, 1.3, 3.6, 9.9, 24.2, 60.8],
+           [0.3, 1.0, 4.3, 11.8, 25.5, 57.0],
+           [0.5, 1.2, 4.5, 11.8, 25.4, 56.7]
+          ],
+          "r": [85.0, 82.5, 82.0],
+          "fora": [0.4, 0.4, 0.5]
+         },
+         "todos": {
+          "n": [3012, 32299, 81035],
+          "p": [
+           [0.3, 1.3, 3.8, 10.0, 26.2, 58.5],
+           [0.8, 1.4, 4.7, 10.7, 24.1, 58.4],
+           [0.7, 1.3, 4.7, 11.1, 24.2, 58.0]
+          ],
+          "r": [84.7, 82.5, 82.2],
+          "fora": [1.2, 1.9, 1.8]
+         }
+        },
+        {
+         "n": 25,
+         "tipo": "escala",
+         "texto": "Os professores utilizaram estratégias e instrumentos de avaliação diversificados (provas, seminários, trabalhos em grupo, portfólio, autoavaliação etc.)",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 0, 4, 14],
+          "p": [0.0, 0.0, 5.3, 0.0, 21.1, 73.7],
+          "rk": 18,
+          "r": 94.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1874, 6025, 35753],
+          "p": [
+           [0.2, 0.9, 2.9, 6.8, 18.6, 70.5],
+           [0.3, 0.8, 3.2, 7.2, 17.1, 71.5],
+           [0.5, 1.1, 3.4, 7.8, 17.3, 69.8]
+          ],
+          "r": [89.2, 88.6, 87.1],
+          "fora": [0.3, 0.4, 0.5]
+         },
+         "todos": {
+          "n": [2995, 31048, 78910],
+          "p": [
+           [0.8, 1.4, 4.8, 9.4, 20.3, 63.2],
+           [2.0, 2.9, 7.1, 12.6, 21.5, 53.9],
+           [1.6, 2.3, 5.8, 10.8, 19.6, 59.8]
+          ],
+          "r": [83.6, 75.4, 79.4],
+          "fora": [1.7, 5.7, 4.4]
+         }
+        },
+        {
+         "n": 26,
+         "tipo": "escala",
+         "texto": "Os professores ofereceram devolutivas das avaliações (comentários, explicações, sugestões para melhoria) que auxiliaram os estudantes a avançar em suas aprendizagens.",
+         "turma": {
+          "n": 19,
+          "k": [0, 1, 0, 3, 6, 9],
+          "p": [0.0, 5.3, 0.0, 15.8, 31.6, 47.4],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1873, 6021, 35669],
+          "p": [
+           [0.6, 2.8, 5.6, 15.4, 22.4, 53.1],
+           [0.8, 2.1, 5.9, 13.5, 21.7, 56.1],
+           [1.3, 2.5, 6.9, 14.1, 21.9, 53.3]
+          ],
+          "r": [75.5, 77.8, 75.2],
+          "fora": [0.4, 0.4, 0.7]
+         },
+         "todos": {
+          "n": [3017, 31220, 79203],
+          "p": [
+           [1.2, 3.2, 6.6, 14.6, 23.3, 51.1],
+           [3.6, 3.8, 8.3, 14.1, 22.1, 48.0],
+           [2.9, 3.5, 8.0, 13.9, 21.5, 50.3]
+          ],
+          "r": [74.4, 70.1, 71.8],
+          "fora": [1.0, 5.2, 4.0]
+         }
+        },
+        {
+         "n": 27,
+         "tipo": "escala",
+         "texto": "Os professores estimularam a participação ativa dos estudantes durante as aulas (por meio de atividades em grupo, discussões, seminários etc.) não se limitando às aulas expositivas.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 3, 5, 10],
+          "p": [0.0, 0.0, 5.3, 15.8, 26.3, 52.6],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1871, 6012, 35668],
+          "p": [
+           [0.3, 0.5, 2.8, 10.6, 23.9, 61.9],
+           [0.3, 0.6, 3.1, 10.3, 22.6, 63.1],
+           [0.5, 1.0, 3.9, 10.9, 22.8, 60.9]
+          ],
+          "r": [85.8, 85.7, 83.7],
+          "fora": [0.5, 0.6, 0.7]
+         },
+         "todos": {
+          "n": [2933, 28798, 75054],
+          "p": [
+           [0.8, 1.3, 5.1, 12.3, 24.4, 56.1],
+           [3.4, 3.3, 7.2, 14.1, 22.3, 49.6],
+           [2.4, 2.5, 6.1, 12.8, 22.0, 54.2]
+          ],
+          "r": [80.5, 71.9, 76.2],
+          "fora": [3.8, 12.6, 9.0]
+         }
+        },
+        {
+         "n": 28,
+         "tipo": "escala",
+         "texto": "O curso disponibilizou quantidade suficiente de professores ou tutores para auxiliar os estudantes nas disciplinas a distância.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 4, 0, 4, 11],
+          "p": [0.0, 0.0, 21.1, 0.0, 21.1, 57.9],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1641, 4971, 29620],
+          "p": [
+           [1.7, 1.5, 5.1, 10.7, 19.5, 61.4],
+           [1.5, 2.1, 5.6, 10.6, 18.3, 61.9],
+           [2.4, 2.9, 6.3, 12.0, 19.1, 57.2]
+          ],
+          "r": [80.9, 80.2, 76.4],
+          "fora": [12.7, 17.8, 17.6]
+         },
+         "todos": {
+          "n": [2777, 30620, 73935],
+          "p": [
+           [1.8, 2.0, 6.1, 10.8, 21.7, 57.6],
+           [2.5, 2.9, 6.7, 11.9, 21.1, 55.0],
+           [2.6, 3.0, 6.7, 12.1, 20.1, 55.6]
+          ],
+          "r": [79.3, 76.0, 75.7],
+          "fora": [8.9, 7.0, 10.4]
+         }
+        },
+        {
+         "n": 29,
+         "tipo": "escala",
+         "texto": "Nas disciplinas a distância, houve interação ao vivo (presencial ou síncrona, mediada por tecnologia) entre os estudantes e o professor.",
+         "turma": {
+          "n": 18,
+          "k": [0, 1, 1, 1, 2, 13],
+          "p": [0.0, 5.6, 5.6, 5.6, 11.1, 72.2],
+          "rk": 15,
+          "r": 83.3,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [1609, 4624, 27393],
+          "p": [
+           [1.7, 2.2, 4.7, 10.8, 21.5, 59.2],
+           [4.3, 3.4, 5.5, 10.8, 19.2, 56.8],
+           [4.8, 3.6, 6.3, 11.2, 18.5, 55.5]
+          ],
+          "r": [80.7, 76.0, 74.0],
+          "fora": [14.4, 23.5, 23.8]
+         },
+         "todos": {
+          "n": [2743, 29719, 70594],
+          "p": [
+           [2.4, 2.3, 5.4, 10.8, 20.9, 58.3],
+           [4.6, 3.4, 6.3, 11.1, 19.9, 54.7],
+           [5.8, 3.7, 6.6, 11.1, 18.6, 54.2]
+          ],
+          "r": [79.1, 74.6, 72.8],
+          "fora": [10.0, 9.8, 14.4]
+         }
+        },
+        {
+         "n": 30,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes superarem dificuldades relacionadas ao processo de formação.",
+         "turma": {
+          "n": 19,
+          "k": [0, 1, 3, 2, 6, 7],
+          "p": [0.0, 5.3, 15.8, 10.5, 31.6, 36.8],
+          "rk": 13,
+          "r": 68.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1728, 5566, 32915],
+          "p": [
+           [1.6, 2.5, 6.7, 13.9, 23.8, 51.4],
+           [1.9, 2.9, 7.6, 13.8, 22.6, 51.2],
+           [3.0, 4.1, 8.8, 16.3, 21.6, 46.3]
+          ],
+          "r": [75.3, 73.8, 67.9],
+          "fora": [8.1, 8.0, 8.4]
+         },
+         "todos": {
+          "n": [2793, 29514, 74322],
+          "p": [
+           [2.3, 2.7, 7.2, 15.7, 25.2, 46.9],
+           [3.9, 3.6, 8.6, 15.5, 24.3, 44.1],
+           [3.9, 4.1, 8.9, 15.7, 22.3, 45.0]
+          ],
+          "r": [72.1, 68.4, 67.3],
+          "fora": [8.4, 10.4, 9.9]
+         }
+        },
+        {
+         "n": 31,
+         "tipo": "escala",
+         "texto": "A coordenação do curso esteve disponível para orientação acadêmica dos estudantes.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 2, 2, 14],
+          "p": [0.0, 0.0, 5.3, 10.5, 10.5, 73.7],
+          "rk": 16,
+          "r": 84.2,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1848, 5959, 35342],
+          "p": [
+           [1.1, 2.3, 4.4, 9.7, 19.2, 63.2],
+           [1.7, 2.5, 5.6, 9.7, 18.8, 61.7],
+           [2.7, 3.9, 6.9, 11.4, 18.6, 56.4]
+          ],
+          "r": [82.4, 80.5, 75.0],
+          "fora": [1.7, 1.5, 1.6]
+         },
+         "todos": {
+          "n": [2968, 31707, 79968],
+          "p": [
+           [2.0, 2.5, 5.8, 10.9, 21.2, 57.6],
+           [3.1, 3.6, 7.1, 11.9, 20.8, 53.4],
+           [3.2, 4.0, 7.2, 12.0, 19.4, 54.1]
+          ],
+          "r": [78.8, 74.2, 73.5],
+          "fora": [2.6, 3.7, 3.1]
+         }
+        },
+        {
+         "n": 32,
+         "tipo": "escala",
+         "texto": "O curso favoreceu a articulação do conhecimento teórico com atividades práticas.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 2, 1, 5, 11],
+          "p": [0.0, 0.0, 10.5, 5.3, 26.3, 57.9],
+          "rk": 16,
+          "r": 84.2,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1860, 5986, 35322],
+          "p": [
+           [1.6, 2.4, 5.5, 14.4, 23.3, 52.8],
+           [1.4, 2.4, 6.5, 12.9, 23.1, 53.8],
+           [2.0, 3.3, 7.5, 14.6, 22.9, 49.8]
+          ],
+          "r": [76.1, 76.9, 72.6],
+          "fora": [1.1, 1.0, 1.7]
+         },
+         "todos": {
+          "n": [2961, 30204, 77458],
+          "p": [
+           [1.9, 2.6, 6.6, 15.2, 25.0, 48.8],
+           [3.2, 3.5, 7.7, 14.6, 24.2, 46.9],
+           [2.9, 3.5, 7.7, 14.6, 23.0, 48.2]
+          ],
+          "r": [73.8, 71.1, 71.2],
+          "fora": [2.9, 8.3, 6.1]
+         }
+        },
+        {
+         "n": 33,
+         "tipo": "escala",
+         "texto": "O curso propiciou acesso a conhecimentos atualizados e/ou contemporâneos em sua área de formação.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 0, 4, 3, 12],
+          "p": [0.0, 0.0, 0.0, 21.1, 15.8, 63.2],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1863, 6004, 35461],
+          "p": [
+           [0.6, 1.8, 4.3, 10.3, 24.2, 58.7],
+           [0.7, 1.5, 4.5, 11.2, 23.2, 58.9],
+           [1.0, 2.0, 5.2, 12.3, 23.8, 55.7]
+          ],
+          "r": [82.9, 82.1, 79.4],
+          "fora": [0.9, 0.7, 1.3]
+         },
+         "todos": {
+          "n": [2999, 31807, 80173],
+          "p": [
+           [0.7, 1.9, 5.0, 11.4, 26.1, 54.9],
+           [1.0, 1.9, 5.6, 12.0, 24.8, 54.7],
+           [1.1, 2.0, 5.6, 12.4, 23.8, 55.1]
+          ],
+          "r": [81.0, 79.5, 78.9],
+          "fora": [1.6, 3.4, 2.8]
+         }
+        },
+        {
+         "n": 34,
+         "tipo": "escala",
+         "texto": "As disciplinas cursadas contribuíram para sua formação como profissional.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 1, 2, 15],
+          "p": [0.0, 0.0, 5.3, 5.3, 10.5, 78.9],
+          "rk": 17,
+          "r": 89.5,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1861, 6003, 35598],
+          "p": [
+           [0.6, 1.6, 3.4, 9.6, 22.9, 61.9],
+           [0.5, 1.4, 3.4, 9.8, 21.5, 63.4],
+           [0.5, 1.4, 3.9, 10.0, 22.2, 61.9]
+          ],
+          "r": [84.8, 84.8, 84.1],
+          "fora": [1.0, 0.7, 0.9]
+         },
+         "todos": {
+          "n": [3012, 32360, 81230],
+          "p": [
+           [0.6, 1.5, 4.0, 9.6, 24.1, 60.3],
+           [0.6, 1.1, 3.6, 9.1, 21.8, 63.8],
+           [0.6, 1.2, 3.8, 9.5, 21.6, 63.4]
+          ],
+          "r": [84.4, 85.6, 85.0],
+          "fora": [1.2, 1.7, 1.6]
+         }
+        },
+        {
+         "n": 35,
+         "tipo": "escala",
+         "texto": "As metodologias de ensino utilizadas no curso desafiaram você a se posicionar mais criticamente diante do conhecimento.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 2, 7, 9],
+          "p": [0.0, 0.0, 5.3, 10.5, 36.8, 47.4],
+          "rk": 16,
+          "r": 84.2,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1864, 5994, 35484],
+          "p": [
+           [1.1, 2.1, 4.0, 12.4, 23.9, 56.4],
+           [0.8, 1.9, 4.9, 11.7, 23.6, 57.1],
+           [1.0, 2.0, 5.3, 12.2, 24.0, 55.5]
+          ],
+          "r": [80.4, 80.7, 79.4],
+          "fora": [0.9, 0.9, 1.2]
+         },
+         "todos": {
+          "n": [3006, 31953, 80489],
+          "p": [
+           [1.1, 1.9, 5.3, 12.7, 25.8, 53.2],
+           [1.1, 1.8, 5.4, 12.3, 25.4, 54.0],
+           [1.2, 1.9, 5.4, 12.3, 24.4, 54.8]
+          ],
+          "r": [79.0, 79.4, 79.2],
+          "fora": [1.4, 3.0, 2.4]
+         }
+        },
+        {
+         "n": 36,
+         "tipo": "escala",
+         "texto": "Os estudantes participaram de avaliações periódicas das condições de formação (disciplinas, atuação dos professores, infraestrutura).",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 1, 1, 1, 16],
+          "p": [0.0, 0.0, 5.3, 5.3, 5.3, 84.2],
+          "rk": 17,
+          "r": 89.5,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1821, 5873, 34530],
+          "p": [
+           [1.0, 1.5, 3.7, 10.3, 21.2, 62.3],
+           [1.5, 2.1, 5.1, 10.0, 19.5, 61.9],
+           [2.0, 2.3, 5.6, 11.3, 20.4, 58.4]
+          ],
+          "r": [83.5, 81.4, 78.8],
+          "fora": [3.1, 2.9, 3.9]
+         },
+         "todos": {
+          "n": [2889, 29645, 75820],
+          "p": [
+           [1.3, 1.9, 4.3, 11.2, 23.2, 58.1],
+           [2.0, 2.3, 5.8, 12.3, 23.7, 54.0],
+           [2.2, 2.3, 5.7, 12.0, 22.0, 55.8]
+          ],
+          "r": [81.3, 77.7, 77.8],
+          "fora": [5.2, 10.0, 8.1]
+         }
+        },
+        {
+         "n": 37,
+         "tipo": "escala",
+         "texto": "O Ambiente Virtual de Aprendizagem - AVA (Moodle, Google Classroom etc.) apresentou materiais, recursos e tecnologias apropriados para o desenvolvimento das disciplinas.",
+         "turma": {
+          "n": 17,
+          "k": [0, 0, 0, 1, 6, 10],
+          "p": [0.0, 0.0, 0.0, 5.9, 35.3, 58.8],
+          "rk": 16,
+          "r": 94.1,
+          "fora": 2
+         },
+         "presenciais": {
+          "n": [1826, 5791, 33800],
+          "p": [
+           [0.7, 1.3, 3.3, 9.8, 22.6, 62.4],
+           [1.0, 1.6, 4.5, 9.9, 21.8, 61.1],
+           [1.5, 2.1, 5.4, 11.5, 21.9, 57.5]
+          ],
+          "r": [85.0, 83.0, 79.4],
+          "fora": [2.9, 4.2, 5.9]
+         },
+         "todos": {
+          "n": [2961, 31926, 78991],
+          "p": [
+           [0.7, 1.5, 4.2, 10.4, 23.3, 59.9],
+           [0.8, 1.3, 4.1, 9.3, 21.4, 63.1],
+           [1.2, 1.7, 4.8, 10.4, 21.2, 60.8]
+          ],
+          "r": [83.2, 84.5, 81.9],
+          "fora": [2.9, 3.1, 4.3]
+         }
+        },
+        {
+         "n": 38,
+         "tipo": "escala",
+         "texto": "O curso proporcionou condições de acesso adequado às bibliografias indicadas nas disciplinas, de forma física ou virtual.",
+         "turma": {
+          "n": 18,
+          "k": [0, 0, 1, 0, 4, 13],
+          "p": [0.0, 0.0, 5.6, 0.0, 22.2, 72.2],
+          "rk": 17,
+          "r": 94.4,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [1859, 5958, 35099],
+          "p": [
+           [0.4, 1.2, 3.1, 8.5, 22.0, 64.8],
+           [0.6, 1.2, 3.5, 9.8, 21.3, 63.6],
+           [0.8, 1.7, 5.0, 11.3, 22.2, 59.0]
+          ],
+          "r": [86.8, 84.9, 81.2],
+          "fora": [1.1, 1.5, 2.3]
+         },
+         "todos": {
+          "n": [3002, 31830, 79853],
+          "p": [
+           [0.5, 1.3, 4.1, 9.8, 23.5, 60.9],
+           [0.7, 1.4, 4.5, 10.5, 23.0, 59.9],
+           [0.8, 1.5, 4.9, 11.0, 22.4, 59.3]
+          ],
+          "r": [84.4, 82.9, 81.7],
+          "fora": [1.5, 3.3, 3.2]
+         }
+        },
+        {
+         "n": 39,
+         "tipo": "escala",
+         "texto": "As salas de aula apresentaram tamanho, mobiliário e recursos tecnológicos adequados.",
+         "turma": {
+          "n": 18,
+          "k": [0, 1, 1, 2, 4, 10],
+          "p": [0.0, 5.6, 5.6, 11.1, 22.2, 55.6],
+          "rk": 14,
+          "r": 77.8,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [1870, 6015, 35584],
+          "p": [
+           [1.3, 3.9, 6.2, 13.1, 23.2, 52.2],
+           [2.3, 4.6, 7.4, 13.0, 20.9, 51.8],
+           [2.9, 4.2, 7.7, 13.9, 20.7, 50.7]
+          ],
+          "r": [75.5, 72.7, 71.4],
+          "fora": [0.5, 0.5, 1.0]
+         },
+         "todos": {
+          "n": [2691, 25048, 67783],
+          "p": [
+           [1.1, 3.3, 6.0, 12.4, 23.3, 53.9],
+           [2.1, 2.9, 6.3, 12.2, 22.4, 54.1],
+           [2.5, 3.2, 6.8, 12.8, 21.1, 53.5]
+          ],
+          "r": [77.2, 76.5, 74.6],
+          "fora": [11.7, 23.9, 17.8]
+         }
+        },
+        {
+         "n": 42,
+         "tipo": "escala",
+         "texto": "Os ambientes e equipamentos destinados às aulas práticas foram adequados ao curso e à quantidade de estudantes.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 3, 1, 1, 14],
+          "p": [0.0, 0.0, 15.8, 5.3, 5.3, 73.7],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [1698, 5609, 33350],
+          "p": [
+           [1.0, 2.4, 5.1, 10.4, 22.3, 58.8],
+           [1.4, 2.9, 6.0, 11.4, 20.8, 57.4],
+           [2.5, 3.1, 6.8, 12.7, 20.7, 54.3]
+          ],
+          "r": [81.2, 78.2, 74.9],
+          "fora": [9.7, 7.2, 7.2]
+         },
+         "todos": {
+          "n": [2498, 23092, 63613],
+          "p": [
+           [1.2, 2.2, 5.3, 10.2, 22.9, 58.2],
+           [2.7, 2.6, 6.1, 11.5, 21.9, 55.2],
+           [2.8, 2.8, 6.3, 12.0, 20.8, 55.3]
+          ],
+          "r": [81.2, 77.0, 76.1],
+          "fora": [18.0, 29.9, 22.9]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prova",
+     "blocos": [
+      {
+       "titulo": null,
+       "perguntas": [
+        {
+         "n": 1,
+         "tipo": "letra",
+         "texto": "Qual foi o tempo gasto por você para concluir a prova?",
+         "turma": {
+          "n": 19,
+          "k": [1, 8, 9, 1, 0],
+          "p": [5.3, 42.1, 47.4, 5.3, 0.0]
+         },
+         "opcoes": [
+          "Menos de uma hora",
+          "Entre uma e duas horas",
+          "Entre duas e três horas",
+          "Entre três e quatro horas",
+          "Quatro horas, e não consegui terminar"
+         ],
+         "presenciais": {
+          "n": [1690, 5510, 32139],
+          "p": [
+           [1.5, 20.1, 49.8, 27.0, 1.5],
+           [1.5, 19.4, 45.7, 31.6, 1.8],
+           [1.4, 16.4, 43.5, 36.0, 2.7]
+          ]
+         },
+         "todos": {
+          "n": [2643, 26358, 67861],
+          "p": [
+           [1.6, 19.5, 50.7, 26.5, 1.7],
+           [1.5, 15.9, 45.9, 34.5, 2.2],
+           [1.4, 15.7, 44.7, 35.6, 2.6]
+          ]
+         }
+        },
+        {
+         "n": 2,
+         "tipo": "letra",
+         "texto": "Em relação ao tempo total de aplicação, você considera que a prova foi:",
+         "turma": {
+          "n": 19,
+          "k": [3, 2, 13, 0, 1],
+          "p": [15.8, 10.5, 68.4, 0.0, 5.3]
+         },
+         "opcoes": [
+          "Muito longa",
+          "Longa",
+          "Adequada",
+          "Curta",
+          "Muito curta"
+         ],
+         "presenciais": {
+          "n": [1692, 5520, 32205],
+          "p": [
+           [17.6, 25.7, 53.8, 2.7, 0.3],
+           [16.2, 25.3, 55.8, 2.4, 0.3],
+           [14.6, 22.4, 59.6, 2.8, 0.6]
+          ]
+         },
+         "todos": {
+          "n": [2649, 26452, 68061],
+          "p": [
+           [17.6, 25.4, 54.3, 2.3, 0.4],
+           [15.7, 22.0, 59.5, 2.4, 0.5],
+           [15.2, 21.7, 60.0, 2.6, 0.6]
+          ]
+         }
+        },
+        {
+         "n": 3,
+         "tipo": "letra",
+         "texto": "As informações/instruções fornecidas para a resolução das questões foram suficientes para resolvê-las?",
+         "turma": {
+          "n": 19,
+          "k": [0, 9, 6, 2, 2],
+          "p": [0.0, 47.4, 31.6, 10.5, 10.5]
+         },
+         "opcoes": [
+          "Sim, até excessivas",
+          "Sim, em todas elas",
+          "Sim, na maioria delas",
+          "Sim, somente em algumas",
+          "Não, em nenhuma delas"
+         ],
+         "presenciais": {
+          "n": [1692, 5521, 32198],
+          "p": [
+           [11.2, 37.4, 43.6, 7.2, 0.7],
+           [9.9, 39.2, 43.2, 7.0, 0.7],
+           [9.6, 38.8, 43.2, 7.7, 0.7]
+          ]
+         },
+         "todos": {
+          "n": [2648, 26431, 68024],
+          "p": [
+           [11.0, 37.0, 43.5, 7.9, 0.6],
+           [9.1, 35.6, 43.4, 11.1, 0.8],
+           [9.2, 36.7, 43.2, 10.0, 0.8]
+          ]
+         }
+        },
+        {
+         "n": 4,
+         "tipo": "letra",
+         "texto": "Você se deparou com alguma dificuldade ao responder à prova? Qual?",
+         "turma": {
+          "n": 19,
+          "k": [4, 8, 0, 3, 4],
+          "p": [21.1, 42.1, 0.0, 15.8, 21.1]
+         },
+         "opcoes": [
+          "Desconhecimento do conteúdo",
+          "Forma diferente de abordagem do conteúdo",
+          "Espaço insuficiente para responder às questões",
+          "Falta de motivação para fazer a prova",
+          "Não tive qualquer tipo de dificuldade para responder à prova"
+         ],
+         "presenciais": {
+          "n": [1689, 5514, 32164],
+          "p": [
+           [12.1, 35.2, 1.8, 17.9, 32.9],
+           [13.1, 34.8, 1.6, 16.7, 33.8],
+           [12.5, 35.1, 2.1, 16.7, 33.6]
+          ]
+         },
+         "todos": {
+          "n": [2644, 26415, 67956],
+          "p": [
+           [13.0, 35.4, 1.6, 15.7, 34.4],
+           [14.8, 40.0, 1.6, 12.1, 31.4],
+           [13.9, 38.1, 1.9, 13.6, 32.5]
+          ]
+         }
+        },
+        {
+         "n": 5,
+         "tipo": "letra",
+         "texto": "Considerando apenas as questões objetivas da prova, você percebeu que:",
+         "turma": {
+          "n": 19,
+          "k": [0, 1, 2, 14, 2],
+          "p": [0.0, 5.3, 10.5, 73.7, 10.5]
+         },
+         "opcoes": [
+          "Não estudou ainda a maioria desses conteúdos",
+          "Estudou alguns desses conteúdos, mas não os aprendeu",
+          "Estudou a maioria desses conteúdos, mas não os aprendeu",
+          "Estudou e aprendeu muitos desses conteúdos",
+          "Estudou e aprendeu todos esses conteúdos"
+         ],
+         "presenciais": {
+          "n": [1688, 5515, 32165],
+          "p": [
+           [2.4, 6.4, 12.7, 64.6, 13.9],
+           [2.3, 6.9, 13.0, 65.7, 12.1],
+           [2.7, 8.3, 12.4, 64.8, 11.8]
+          ]
+         },
+         "todos": {
+          "n": [2643, 26404, 67943],
+          "p": [
+           [3.1, 9.0, 13.0, 62.6, 12.2],
+           [5.6, 14.4, 15.3, 56.9, 7.7],
+           [4.7, 12.5, 14.1, 59.7, 9.0]
+          ]
+         }
+        },
+        {
+         "n": 6,
+         "tipo": "letra",
+         "texto": "Qual o grau de dificuldade das questões de Formação Geral?",
+         "turma": {
+          "n": 19,
+          "k": [0, 2, 13, 3, 1],
+          "p": [0.0, 10.5, 68.4, 15.8, 5.3]
+         },
+         "opcoes": [
+          "Muito fácil",
+          "Fácil",
+          "Médio",
+          "Difícil",
+          "Muito difícil"
+         ],
+         "presenciais": {
+          "n": [1690, 5520, 32195],
+          "p": [
+           [3.6, 16.2, 61.2, 17.2, 1.8],
+           [2.9, 15.0, 62.3, 17.9, 1.9],
+           [3.0, 15.5, 64.5, 15.5, 1.4]
+          ]
+         },
+         "todos": {
+          "n": [2646, 26434, 68024],
+          "p": [
+           [2.7, 13.5, 62.2, 19.7, 1.9],
+           [1.5, 8.1, 64.0, 24.2, 2.2],
+           [2.1, 11.0, 64.9, 20.1, 1.8]
+          ]
+         }
+        },
+        {
+         "n": 7,
+         "tipo": "letra",
+         "texto": "Os enunciados das questões de Formação Geral estavam compreensíveis e objetivos?",
+         "turma": {
+          "n": 19,
+          "k": [3, 13, 0, 2, 1],
+          "p": [15.8, 68.4, 0.0, 10.5, 5.3]
+         },
+         "opcoes": [
+          "Sim, todos",
+          "Sim, a maioria",
+          "Apenas cerca da metade",
+          "Poucos",
+          "Não, nenhum"
+         ],
+         "presenciais": {
+          "n": [1691, 5512, 32171],
+          "p": [
+           [27.9, 56.0, 9.0, 5.9, 1.2],
+           [26.4, 56.6, 9.8, 6.1, 1.1],
+           [29.5, 53.5, 10.5, 5.7, 0.8]
+          ]
+         },
+         "todos": {
+          "n": [2648, 26429, 67992],
+          "p": [
+           [28.1, 55.2, 9.3, 6.3, 1.1],
+           [26.8, 53.0, 11.8, 7.5, 0.9],
+           [28.2, 52.6, 11.5, 6.9, 0.8]
+          ]
+         }
+        },
+        {
+         "n": 8,
+         "tipo": "letra",
+         "texto": "Qual o grau de dificuldade das questões do Componente Específico?",
+         "turma": {
+          "n": 19,
+          "k": [0, 3, 11, 3, 2],
+          "p": [0.0, 15.8, 57.9, 15.8, 10.5]
+         },
+         "opcoes": [
+          "Muito fácil",
+          "Fácil",
+          "Médio",
+          "Difícil",
+          "Muito difícil"
+         ],
+         "presenciais": {
+          "n": [1693, 5519, 32199],
+          "p": [
+           [1.4, 8.5, 64.0, 24.1, 2.1],
+           [1.0, 8.0, 65.5, 23.7, 1.8],
+           [1.2, 8.2, 67.0, 22.0, 1.7]
+          ]
+         },
+         "todos": {
+          "n": [2650, 26443, 68038],
+          "p": [
+           [1.1, 6.8, 62.3, 27.4, 2.4],
+           [0.7, 4.4, 62.2, 30.0, 2.7],
+           [0.9, 5.8, 64.6, 26.4, 2.3]
+          ]
+         }
+        },
+        {
+         "n": 9,
+         "tipo": "letra",
+         "texto": "Os enunciados das questões do Componente Específico estavam compreensíveis e objetivos?",
+         "turma": {
+          "n": 19,
+          "k": [3, 14, 1, 0, 1],
+          "p": [15.8, 73.7, 5.3, 0.0, 5.3]
+         },
+         "opcoes": [
+          "Sim, todos",
+          "Sim, a maioria",
+          "Apenas cerca da metade",
+          "Poucos",
+          "Não, nenhum"
+         ],
+         "presenciais": {
+          "n": [1692, 5519, 32202],
+          "p": [
+           [23.7, 58.7, 11.4, 5.3, 0.9],
+           [23.4, 59.8, 10.7, 5.2, 0.8],
+           [24.8, 56.9, 11.8, 5.7, 0.7]
+          ]
+         },
+         "todos": {
+          "n": [2647, 26442, 68041],
+          "p": [
+           [23.2, 57.8, 11.7, 6.4, 0.9],
+           [21.8, 55.7, 13.6, 8.0, 0.9],
+           [23.1, 55.6, 13.3, 7.2, 0.8]
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "responderam": {
+      "turma": 19,
+      "presenciais": [1693, 5526, 32236],
+      "todos": [2650, 26484, 68132]
+     }
+    }
+   ]
+  }
+ },
+ "dir": {
+  "2025": {
+   "curso": "Direito",
+   "ano": 2025,
+   "exame": "Enade 2025",
+   "inscritos": 19,
+   "fizeram": 17,
+   "escala": [
+    "Discordo totalmente",
+    "Discordo",
+    "Discordo parcialmente",
+    "Concordo parcialmente",
+    "Concordo",
+    "Concordo totalmente"
+   ],
+   "fora": {
+    "perfil": [1, 17],
+    "polo": [40, 41],
+    "repetida": [],
+    "sem_dados": [],
+    "sem_zero": [43, 44]
+   },
+   "fonte": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade",
+   "partes": [
+    {
+     "id": "curso",
+     "responderam": {
+      "turma": 19,
+      "presenciais": [4518, 13108, 81661]
+     },
+     "blocos": [
+      {
+       "titulo": null,
+       "perguntas": [
+        {
+         "n": 18,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes participarem de programas, projetos ou atividades de extensão universitária.",
+         "turma": {
+          "n": 18,
+          "k": [1, 0, 2, 1, 4, 10],
+          "p": [5.6, 0.0, 11.1, 5.6, 22.2, 55.6],
+          "rk": 14,
+          "r": 77.8,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [4231, 12396, 76094],
+          "p": [
+           [2.3, 2.8, 8.2, 10.1, 14.2, 62.4],
+           [2.2, 3.1, 7.5, 9.7, 13.5, 64.0],
+           [3.8, 4.1, 8.9, 10.8, 13.7, 58.8]
+          ],
+          "r": [76.6, 77.5, 72.5],
+          "fora": [6.4, 5.4, 6.8]
+         }
+        },
+        {
+         "n": 19,
+         "tipo": "escala",
+         "texto": "As atividades realizadas durante seu trabalho de conclusão de curso contribuíram para qualificar sua formação profissional.",
+         "turma": {
+          "n": 18,
+          "k": [3, 0, 3, 0, 4, 8],
+          "p": [16.7, 0.0, 16.7, 0.0, 22.2, 44.4],
+          "rk": 12,
+          "r": 66.7,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [4142, 12267, 75792],
+          "p": [
+           [2.2, 3.1, 6.4, 10.3, 16.0, 62.0],
+           [2.8, 2.9, 7.0, 10.7, 16.2, 60.3],
+           [3.2, 3.5, 8.2, 12.0, 16.5, 56.7]
+          ],
+          "r": [78.0, 76.5, 73.2],
+          "fora": [8.3, 6.4, 7.2]
+         }
+        },
+        {
+         "n": 20,
+         "tipo": "escala",
+         "texto": "As relações professor-aluno ao longo do curso foram positivas, estimulando os estudantes a estudar e aprender.",
+         "turma": {
+          "n": 19,
+          "k": [0, 2, 2, 2, 5, 8],
+          "p": [0.0, 10.5, 10.5, 10.5, 26.3, 42.1],
+          "rk": 13,
+          "r": 68.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4481, 12985, 80768],
+          "p": [
+           [1.1, 2.1, 6.7, 12.4, 20.2, 57.5],
+           [1.4, 2.6, 7.9, 13.3, 19.6, 55.3],
+           [1.7, 3.0, 8.6, 13.9, 19.5, 53.4]
+          ],
+          "r": [77.7, 74.9, 72.9],
+          "fora": [0.8, 0.9, 1.1]
+         }
+        },
+        {
+         "n": 21,
+         "tipo": "escala",
+         "texto": "Os professores apresentaram e discutiram os planos de ensino/curso das disciplinas com os estudantes.",
+         "turma": {
+          "n": 19,
+          "k": [0, 1, 1, 0, 3, 14],
+          "p": [0.0, 5.3, 5.3, 0.0, 15.8, 73.7],
+          "rk": 17,
+          "r": 89.5,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4466, 12953, 80545],
+          "p": [
+           [1.2, 2.1, 4.9, 9.0, 17.0, 65.9],
+           [1.4, 2.3, 5.9, 9.3, 16.4, 64.7],
+           [2.0, 3.0, 7.0, 11.3, 17.3, 59.4]
+          ],
+          "r": [82.9, 81.1, 76.7],
+          "fora": [1.1, 1.2, 1.4]
+         }
+        },
+        {
+         "n": 22,
+         "tipo": "escala",
+         "texto": "As referências bibliográficas indicadas pelos professores contribuíram para seus estudos e aprendizagens.",
+         "turma": {
+          "n": 18,
+          "k": [0, 2, 1, 0, 4, 11],
+          "p": [0.0, 11.1, 5.6, 0.0, 22.2, 61.1],
+          "rk": 15,
+          "r": 83.3,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [4406, 12775, 79838],
+          "p": [
+           [1.2, 2.2, 5.6, 10.3, 18.7, 62.1],
+           [1.3, 2.2, 5.6, 10.1, 18.5, 62.4],
+           [1.4, 2.4, 6.3, 11.4, 18.8, 59.7]
+          ],
+          "r": [80.7, 80.9, 78.4],
+          "fora": [2.5, 2.5, 2.2]
+         }
+        },
+        {
+         "n": 23,
+         "tipo": "escala",
+         "texto": "As avaliações da aprendizagem realizadas durante o curso foram compatíveis com os conteúdos ou temas trabalhados pelos professores.",
+         "turma": {
+          "n": 19,
+          "k": [0, 1, 2, 4, 2, 10],
+          "p": [0.0, 5.3, 10.5, 21.1, 10.5, 52.6],
+          "rk": 12,
+          "r": 63.2,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4463, 12957, 80714],
+          "p": [
+           [0.6, 1.2, 5.0, 11.0, 22.9, 59.2],
+           [0.8, 1.7, 5.7, 11.8, 22.3, 57.7],
+           [1.1, 1.9, 6.3, 12.8, 22.5, 55.4]
+          ],
+          "r": [82.1, 80.0, 77.9],
+          "fora": [1.2, 1.2, 1.2]
+         }
+        },
+        {
+         "n": 24,
+         "tipo": "escala",
+         "texto": "Os professores demonstraram domínio dos conteúdos abordados nas disciplinas.",
+         "turma": {
+          "n": 19,
+          "k": [0, 1, 1, 2, 7, 8],
+          "p": [0.0, 5.3, 5.3, 10.5, 36.8, 42.1],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4484, 12999, 80940],
+          "p": [
+           [0.4, 1.0, 3.3, 9.1, 22.1, 64.0],
+           [0.5, 1.3, 4.3, 9.8, 22.7, 61.4],
+           [0.6, 1.3, 4.7, 10.3, 22.0, 61.0]
+          ],
+          "r": [86.2, 84.1, 83.1],
+          "fora": [0.8, 0.8, 0.9]
+         }
+        },
+        {
+         "n": 25,
+         "tipo": "escala",
+         "texto": "Os professores utilizaram estratégias e instrumentos de avaliação diversificados (provas, seminários, trabalhos em grupo, portfólio, autoavaliação etc.)",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 2, 2, 4, 11],
+          "p": [0.0, 0.0, 10.5, 10.5, 21.1, 57.9],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4486, 12997, 80871],
+          "p": [
+           [1.0, 1.9, 5.6, 9.5, 14.7, 67.3],
+           [1.2, 2.1, 5.1, 9.9, 15.7, 66.0],
+           [1.5, 2.4, 5.7, 9.9, 16.8, 63.8]
+          ],
+          "r": [82.0, 81.7, 80.5],
+          "fora": [0.7, 0.8, 1.0]
+         }
+        },
+        {
+         "n": 26,
+         "tipo": "escala",
+         "texto": "Os professores ofereceram devolutivas das avaliações (comentários, explicações, sugestões para melhoria) que auxiliaram os estudantes a avançar em suas aprendizagens.",
+         "turma": {
+          "n": 19,
+          "k": [0, 2, 3, 1, 4, 9],
+          "p": [0.0, 10.5, 15.8, 5.3, 21.1, 47.4],
+          "rk": 13,
+          "r": 68.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4477, 12988, 80806],
+          "p": [
+           [1.5, 3.0, 6.6, 11.9, 18.9, 58.1],
+           [1.2, 2.6, 6.0, 11.0, 17.8, 61.3],
+           [2.2, 3.4, 7.3, 12.3, 18.4, 56.4]
+          ],
+          "r": [77.0, 79.1, 74.8],
+          "fora": [0.9, 0.9, 1.0]
+         }
+        },
+        {
+         "n": 27,
+         "tipo": "escala",
+         "texto": "Os professores estimularam a participação ativa dos estudantes durante as aulas (por meio de atividades em grupo, discussões, seminários etc.) não se limitando às aulas expositivas.",
+         "turma": {
+          "n": 19,
+          "k": [0, 2, 2, 0, 4, 11],
+          "p": [0.0, 10.5, 10.5, 0.0, 21.1, 57.9],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4470, 12963, 80667],
+          "p": [
+           [1.2, 2.2, 5.2, 11.2, 19.5, 60.7],
+           [1.2, 2.2, 5.6, 11.7, 19.0, 60.3],
+           [1.6, 2.5, 6.4, 12.4, 19.5, 57.6]
+          ],
+          "r": [80.2, 79.3, 77.2],
+          "fora": [1.1, 1.1, 1.2]
+         }
+        },
+        {
+         "n": 28,
+         "tipo": "escala",
+         "texto": "O curso disponibilizou quantidade suficiente de professores ou tutores para auxiliar os estudantes nas disciplinas a distância.",
+         "turma": {
+          "n": 19,
+          "k": [1, 1, 2, 0, 5, 10],
+          "p": [5.3, 5.3, 10.5, 0.0, 26.3, 52.6],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4109, 11111, 69909],
+          "p": [
+           [2.2, 2.6, 4.3, 8.8, 16.4, 65.7],
+           [3.0, 2.9, 5.6, 9.4, 15.4, 63.7],
+           [3.9, 3.5, 6.8, 10.7, 16.6, 58.6]
+          ],
+          "r": [82.1, 79.1, 75.1],
+          "fora": [9.1, 15.2, 14.4]
+         }
+        },
+        {
+         "n": 29,
+         "tipo": "escala",
+         "texto": "Nas disciplinas a distância, houve interação ao vivo (presencial ou síncrona, mediada por tecnologia) entre os estudantes e o professor.",
+         "turma": {
+          "n": 19,
+          "k": [1, 2, 1, 1, 5, 9],
+          "p": [5.3, 10.5, 5.3, 5.3, 26.3, 47.4],
+          "rk": 14,
+          "r": 73.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4095, 10742, 67240],
+          "p": [
+           [2.2, 2.6, 4.9, 8.7, 16.8, 64.7],
+           [4.0, 3.1, 5.4, 9.3, 15.4, 62.8],
+           [5.4, 3.7, 6.6, 10.4, 15.8, 58.1]
+          ],
+          "r": [81.5, 78.2, 73.9],
+          "fora": [9.4, 18.1, 17.7]
+         }
+        },
+        {
+         "n": 30,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes superarem dificuldades relacionadas ao processo de formação.",
+         "turma": {
+          "n": 18,
+          "k": [1, 1, 2, 2, 5, 7],
+          "p": [5.6, 5.6, 11.1, 11.1, 27.8, 38.9],
+          "rk": 12,
+          "r": 66.7,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [4175, 12099, 75496],
+          "p": [
+           [3.0, 3.9, 7.1, 13.1, 18.3, 54.6],
+           [4.1, 4.5, 7.9, 12.8, 17.6, 53.2],
+           [5.2, 5.0, 9.1, 14.3, 17.9, 48.5]
+          ],
+          "r": [72.9, 70.8, 66.4],
+          "fora": [7.6, 7.7, 7.5]
+         }
+        },
+        {
+         "n": 31,
+         "tipo": "escala",
+         "texto": "A coordenação do curso esteve disponível para orientação acadêmica dos estudantes.",
+         "turma": {
+          "n": 19,
+          "k": [1, 1, 1, 1, 4, 11],
+          "p": [5.3, 5.3, 5.3, 5.3, 21.1, 57.9],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4438, 12896, 80183],
+          "p": [
+           [3.3, 3.9, 6.2, 9.1, 14.6, 62.9],
+           [3.7, 4.4, 6.7, 9.3, 14.7, 61.2],
+           [4.5, 5.0, 7.6, 10.7, 15.4, 56.9]
+          ],
+          "r": [77.5, 75.9, 72.3],
+          "fora": [1.8, 1.6, 1.8]
+         }
+        },
+        {
+         "n": 32,
+         "tipo": "escala",
+         "texto": "O curso favoreceu a articulação do conhecimento teórico com atividades práticas.",
+         "turma": {
+          "n": 19,
+          "k": [1, 1, 2, 1, 7, 7],
+          "p": [5.3, 5.3, 10.5, 5.3, 36.8, 36.8],
+          "rk": 14,
+          "r": 73.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4452, 12925, 80335],
+          "p": [
+           [1.4, 2.7, 6.0, 10.0, 19.6, 60.4],
+           [1.6, 3.0, 6.6, 10.9, 18.9, 59.0],
+           [2.6, 3.9, 7.8, 12.8, 18.8, 54.0]
+          ],
+          "r": [80.0, 77.9, 72.8],
+          "fora": [1.5, 1.4, 1.6]
+         }
+        },
+        {
+         "n": 33,
+         "tipo": "escala",
+         "texto": "O curso propiciou acesso a conhecimentos atualizados e/ou contemporâneos em sua área de formação.",
+         "turma": {
+          "n": 19,
+          "k": [0, 1, 0, 4, 6, 8],
+          "p": [0.0, 5.3, 0.0, 21.1, 31.6, 42.1],
+          "rk": 14,
+          "r": 73.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4467, 12949, 80437],
+          "p": [
+           [0.6, 1.5, 3.6, 7.9, 18.8, 67.5],
+           [0.8, 1.5, 4.2, 8.3, 19.0, 66.2],
+           [1.2, 1.9, 5.2, 10.1, 19.8, 61.8]
+          ],
+          "r": [86.3, 85.2, 81.6],
+          "fora": [1.1, 1.2, 1.5]
+         }
+        },
+        {
+         "n": 34,
+         "tipo": "escala",
+         "texto": "As disciplinas cursadas contribuíram para sua formação como profissional.",
+         "turma": {
+          "n": 19,
+          "k": [0, 0, 3, 4, 4, 8],
+          "p": [0.0, 0.0, 15.8, 21.1, 21.1, 42.1],
+          "rk": 12,
+          "r": 63.2,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4461, 12926, 80355],
+          "p": [
+           [0.2, 0.8, 3.0, 7.3, 18.7, 69.9],
+           [0.5, 1.0, 3.3, 7.9, 18.2, 69.2],
+           [0.7, 1.3, 4.0, 9.0, 18.9, 66.1]
+          ],
+          "r": [88.6, 87.4, 85.0],
+          "fora": [1.3, 1.4, 1.6]
+         }
+        },
+        {
+         "n": 35,
+         "tipo": "escala",
+         "texto": "As metodologias de ensino utilizadas no curso desafiaram você a se posicionar mais criticamente diante do conhecimento.",
+         "turma": {
+          "n": 19,
+          "k": [1, 0, 2, 2, 5, 9],
+          "p": [5.3, 0.0, 10.5, 10.5, 26.3, 47.4],
+          "rk": 14,
+          "r": 73.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4457, 12912, 80365],
+          "p": [
+           [1.3, 2.1, 4.3, 10.1, 20.7, 61.5],
+           [1.6, 2.2, 4.8, 10.3, 19.4, 61.7],
+           [1.8, 2.4, 5.6, 11.2, 20.0, 58.9]
+          ],
+          "r": [82.2, 81.1, 78.9],
+          "fora": [1.4, 1.5, 1.6]
+         }
+        },
+        {
+         "n": 36,
+         "tipo": "escala",
+         "texto": "Os estudantes participaram de avaliações periódicas das condições de formação (disciplinas, atuação dos professores, infraestrutura).",
+         "turma": {
+          "n": 19,
+          "k": [0, 1, 1, 0, 5, 12],
+          "p": [0.0, 5.3, 5.3, 0.0, 26.3, 63.2],
+          "rk": 17,
+          "r": 89.5,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4383, 12709, 78837],
+          "p": [
+           [1.2, 1.6, 4.0, 8.1, 17.0, 68.0],
+           [2.1, 2.0, 4.3, 8.5, 16.3, 66.8],
+           [2.8, 2.4, 5.3, 9.9, 17.2, 62.4]
+          ],
+          "r": [85.0, 83.1, 79.6],
+          "fora": [3.0, 3.0, 3.5]
+         }
+        },
+        {
+         "n": 37,
+         "tipo": "escala",
+         "texto": "O Ambiente Virtual de Aprendizagem - AVA (Moodle, Google Classroom etc.) apresentou materiais, recursos e tecnologias apropriados para o desenvolvimento das disciplinas.",
+         "turma": {
+          "n": 18,
+          "k": [1, 2, 1, 0, 3, 11],
+          "p": [5.6, 11.1, 5.6, 0.0, 16.7, 61.1],
+          "rk": 14,
+          "r": 77.8,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [4392, 12517, 76865],
+          "p": [
+           [1.0, 2.0, 3.8, 8.4, 18.4, 66.4],
+           [1.6, 2.4, 4.8, 9.3, 18.0, 63.9],
+           [2.6, 3.0, 6.1, 10.9, 18.5, 59.0]
+          ],
+          "r": [84.8, 81.9, 77.5],
+          "fora": [2.8, 4.5, 5.9]
+         }
+        },
+        {
+         "n": 38,
+         "tipo": "escala",
+         "texto": "O curso proporcionou condições de acesso adequado às bibliografias indicadas nas disciplinas, de forma física ou virtual.",
+         "turma": {
+          "n": 19,
+          "k": [0, 2, 1, 1, 5, 10],
+          "p": [0.0, 10.5, 5.3, 5.3, 26.3, 52.6],
+          "rk": 15,
+          "r": 78.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4442, 12884, 79986],
+          "p": [
+           [0.9, 2.0, 4.2, 8.9, 17.9, 66.1],
+           [1.3, 2.1, 4.6, 9.1, 17.8, 65.1],
+           [2.0, 2.7, 5.9, 10.7, 18.1, 60.6]
+          ],
+          "r": [84.0, 82.8, 78.7],
+          "fora": [1.7, 1.7, 2.0]
+         }
+        },
+        {
+         "n": 39,
+         "tipo": "escala",
+         "texto": "As salas de aula apresentaram tamanho, mobiliário e recursos tecnológicos adequados.",
+         "turma": {
+          "n": 19,
+          "k": [1, 0, 2, 3, 4, 9],
+          "p": [5.3, 0.0, 10.5, 15.8, 21.1, 47.4],
+          "rk": 13,
+          "r": 68.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [4469, 12964, 80533],
+          "p": [
+           [2.0, 2.8, 5.0, 10.8, 18.4, 60.9],
+           [2.6, 3.3, 6.2, 11.1, 17.9, 59.0],
+           [3.3, 3.6, 6.9, 11.5, 18.1, 56.7]
+          ],
+          "r": [79.3, 76.9, 74.8],
+          "fora": [1.1, 1.1, 1.4]
+         }
+        },
+        {
+         "n": 42,
+         "tipo": "escala",
+         "texto": "Os ambientes e equipamentos destinados às aulas práticas foram adequados ao curso e à quantidade de estudantes.",
+         "turma": {
+          "n": 18,
+          "k": [1, 1, 1, 2, 6, 7],
+          "p": [5.6, 5.6, 5.6, 11.1, 33.3, 38.9],
+          "rk": 13,
+          "r": 72.2,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [4227, 12252, 75298],
+          "p": [
+           [1.7, 1.8, 3.9, 8.7, 17.5, 66.4],
+           [2.2, 2.2, 4.5, 9.4, 17.1, 64.7],
+           [2.9, 2.8, 5.6, 10.4, 17.7, 60.6]
+          ],
+          "r": [83.9, 81.8, 78.3],
+          "fora": [6.4, 6.5, 7.8]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prova",
+     "blocos": [
+      {
+       "titulo": null,
+       "perguntas": [
+        {
+         "n": 1,
+         "tipo": "letra",
+         "texto": "Qual foi o tempo gasto por você para concluir a prova?",
+         "turma": {
+          "n": 16,
+          "k": [0, 0, 11, 5, 0],
+          "p": [0.0, 0.0, 68.8, 31.3, 0.0]
+         },
+         "opcoes": [
+          "Menos de uma hora",
+          "Entre uma e duas horas",
+          "Entre duas e três horas",
+          "Entre três e quatro horas",
+          "Quatro horas, e não consegui terminar"
+         ],
+         "presenciais": {
+          "n": [3832, 11587, 71949],
+          "p": [
+           [2.2, 32.8, 46.1, 18.0, 1.0],
+           [2.5, 31.3, 43.8, 21.6, 0.8],
+           [2.2, 25.6, 43.9, 26.9, 1.4]
+          ]
+         }
+        },
+        {
+         "n": 2,
+         "tipo": "letra",
+         "texto": "Em relação ao tempo total de aplicação, você considera que a prova foi:",
+         "turma": {
+          "n": 16,
+          "k": [1, 4, 11, 0, 0],
+          "p": [6.3, 25.0, 68.8, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Muito longa",
+          "Longa",
+          "Adequada",
+          "Curta",
+          "Muito curta"
+         ],
+         "presenciais": {
+          "n": [3842, 11613, 72045],
+          "p": [
+           [14.5, 20.5, 61.8, 2.5, 0.6],
+           [15.4, 20.1, 60.9, 2.9, 0.8],
+           [14.5, 18.8, 62.9, 3.0, 0.8]
+          ]
+         }
+        },
+        {
+         "n": 3,
+         "tipo": "letra",
+         "texto": "As informações/instruções fornecidas para a resolução das questões foram suficientes para resolvê-las?",
+         "turma": {
+          "n": 16,
+          "k": [1, 8, 5, 2, 0],
+          "p": [6.3, 50.0, 31.3, 12.5, 0.0]
+         },
+         "opcoes": [
+          "Sim, até excessivas",
+          "Sim, em todas elas",
+          "Sim, na maioria delas",
+          "Sim, somente em algumas",
+          "Não, em nenhuma delas"
+         ],
+         "presenciais": {
+          "n": [3837, 11600, 71980],
+          "p": [
+           [7.2, 43.2, 41.6, 7.0, 0.9],
+           [7.3, 42.6, 41.9, 7.3, 0.9],
+           [7.2, 41.1, 41.7, 9.0, 1.0]
+          ]
+         }
+        },
+        {
+         "n": 4,
+         "tipo": "letra",
+         "texto": "Você se deparou com alguma dificuldade ao responder à prova? Qual?",
+         "turma": {
+          "n": 16,
+          "k": [1, 5, 0, 3, 7],
+          "p": [6.3, 31.3, 0.0, 18.8, 43.8]
+         },
+         "opcoes": [
+          "Desconhecimento do conteúdo",
+          "Forma diferente de abordagem do conteúdo",
+          "Espaço insuficiente para responder às questões",
+          "Falta de motivação para fazer a prova",
+          "Não tive qualquer tipo de dificuldade para responder à prova"
+         ],
+         "presenciais": {
+          "n": [3830, 11587, 71924],
+          "p": [
+           [16.2, 30.4, 1.0, 14.6, 37.8],
+           [16.0, 29.6, 1.1, 14.2, 39.1],
+           [15.7, 30.4, 1.4, 15.0, 37.6]
+          ]
+         }
+        },
+        {
+         "n": 5,
+         "tipo": "letra",
+         "texto": "Considerando apenas as questões objetivas da prova, você percebeu que:",
+         "turma": {
+          "n": 16,
+          "k": [0, 3, 1, 10, 2],
+          "p": [0.0, 18.8, 6.3, 62.5, 12.5]
+         },
+         "opcoes": [
+          "Não estudou ainda a maioria desses conteúdos",
+          "Estudou alguns desses conteúdos, mas não os aprendeu",
+          "Estudou a maioria desses conteúdos, mas não os aprendeu",
+          "Estudou e aprendeu muitos desses conteúdos",
+          "Estudou e aprendeu todos esses conteúdos"
+         ],
+         "presenciais": {
+          "n": [3832, 11589, 71937],
+          "p": [
+           [2.7, 7.3, 14.3, 61.5, 14.2],
+           [2.4, 7.0, 13.9, 62.5, 14.2],
+           [2.9, 7.8, 14.0, 63.5, 11.7]
+          ]
+         }
+        },
+        {
+         "n": 6,
+         "tipo": "letra",
+         "texto": "Qual o grau de dificuldade das questões de Formação Geral?",
+         "turma": {
+          "n": 16,
+          "k": [0, 1, 10, 5, 0],
+          "p": [0.0, 6.3, 62.5, 31.3, 0.0]
+         },
+         "opcoes": [
+          "Muito fácil",
+          "Fácil",
+          "Médio",
+          "Difícil",
+          "Muito difícil"
+         ],
+         "presenciais": {
+          "n": [3837, 11604, 71998],
+          "p": [
+           [4.0, 17.4, 59.0, 17.9, 1.8],
+           [4.2, 17.4, 60.3, 16.6, 1.6],
+           [4.3, 17.3, 62.1, 14.6, 1.7]
+          ]
+         }
+        },
+        {
+         "n": 7,
+         "tipo": "letra",
+         "texto": "Os enunciados das questões de Formação Geral estavam compreensíveis e objetivos?",
+         "turma": {
+          "n": 16,
+          "k": [6, 6, 1, 2, 1],
+          "p": [37.5, 37.5, 6.3, 12.5, 6.3]
+         },
+         "opcoes": [
+          "Sim, todos",
+          "Sim, a maioria",
+          "Apenas cerca da metade",
+          "Poucos",
+          "Não, nenhum"
+         ],
+         "presenciais": {
+          "n": [3837, 11601, 71989],
+          "p": [
+           [33.0, 50.4, 8.6, 7.0, 1.0],
+           [32.0, 50.5, 9.8, 6.6, 1.2],
+           [33.2, 49.2, 10.1, 6.3, 1.1]
+          ]
+         }
+        },
+        {
+         "n": 8,
+         "tipo": "letra",
+         "texto": "Qual o grau de dificuldade das questões do Componente Específico?",
+         "turma": {
+          "n": 16,
+          "k": [0, 0, 11, 5, 0],
+          "p": [0.0, 0.0, 68.8, 31.3, 0.0]
+         },
+         "opcoes": [
+          "Muito fácil",
+          "Fácil",
+          "Médio",
+          "Difícil",
+          "Muito difícil"
+         ],
+         "presenciais": {
+          "n": [3839, 11609, 72025],
+          "p": [
+           [1.1, 6.7, 63.3, 26.8, 2.1],
+           [1.3, 7.1, 65.2, 24.4, 1.9],
+           [1.4, 7.7, 67.6, 21.4, 2.0]
+          ]
+         }
+        },
+        {
+         "n": 9,
+         "tipo": "letra",
+         "texto": "Os enunciados das questões do Componente Específico estavam compreensíveis e objetivos?",
+         "turma": {
+          "n": 16,
+          "k": [7, 7, 0, 2, 0],
+          "p": [43.8, 43.8, 0.0, 12.5, 0.0]
+         },
+         "opcoes": [
+          "Sim, todos",
+          "Sim, a maioria",
+          "Apenas cerca da metade",
+          "Poucos",
+          "Não, nenhum"
+         ],
+         "presenciais": {
+          "n": [3839, 11607, 72026],
+          "p": [
+           [29.4, 55.8, 9.7, 4.6, 0.5],
+           [28.4, 56.6, 9.7, 4.5, 0.8],
+           [29.2, 54.6, 10.3, 5.0, 0.9]
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "responderam": {
+      "turma": 16,
+      "presenciais": [3843, 11619, 72124]
+     }
+    }
+   ]
+  }
+ },
+ "psi": {
+  "2025": {
+   "curso": "Psicologia",
+   "ano": 2025,
+   "exame": "Enade 2025",
+   "inscritos": 13,
+   "fizeram": 13,
+   "escala": [
+    "Discordo totalmente",
+    "Discordo",
+    "Discordo parcialmente",
+    "Concordo parcialmente",
+    "Concordo",
+    "Concordo totalmente"
+   ],
+   "fora": {
+    "perfil": [1, 17],
+    "polo": [40, 41],
+    "repetida": [],
+    "sem_dados": [],
+    "sem_zero": [43, 44]
+   },
+   "fonte": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade",
+   "partes": [
+    {
+     "id": "curso",
+     "responderam": {
+      "turma": 13,
+      "presenciais": [2628, 7655, 47513]
+     },
+     "blocos": [
+      {
+       "titulo": null,
+       "perguntas": [
+        {
+         "n": 18,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes participarem de programas, projetos ou atividades de extensão universitária.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 2, 1, 4, 6],
+          "p": [0.0, 0.0, 15.4, 7.7, 30.8, 46.2],
+          "rk": 10,
+          "r": 76.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2498, 7346, 44833],
+          "p": [
+           [3.0, 4.4, 9.1, 11.2, 18.3, 54.0],
+           [2.7, 4.0, 9.3, 11.7, 17.2, 55.1],
+           [4.2, 5.2, 10.7, 13.0, 16.5, 50.4]
+          ],
+          "r": [72.3, 72.4, 66.9],
+          "fora": [4.9, 4.0, 5.6]
+         }
+        },
+        {
+         "n": 19,
+         "tipo": "escala",
+         "texto": "As atividades realizadas durante seu trabalho de conclusão de curso contribuíram para qualificar sua formação profissional.",
+         "turma": {
+          "n": 12,
+          "k": [0, 0, 0, 3, 1, 8],
+          "p": [0.0, 0.0, 0.0, 25.0, 8.3, 66.7],
+          "rk": 9,
+          "r": 75.0,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [2236, 6800, 42521],
+          "p": [
+           [1.1, 1.3, 3.2, 8.4, 18.5, 67.6],
+           [1.2, 1.9, 5.1, 9.7, 19.1, 62.9],
+           [1.7, 2.3, 6.3, 11.7, 20.1, 57.9]
+          ],
+          "r": [86.0, 82.0, 78.0],
+          "fora": [14.9, 11.2, 10.5]
+         }
+        },
+        {
+         "n": 20,
+         "tipo": "escala",
+         "texto": "As relações professor-aluno ao longo do curso foram positivas, estimulando os estudantes a estudar e aprender.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 3, 3, 7],
+          "p": [0.0, 0.0, 0.0, 23.1, 23.1, 53.8],
+          "rk": 10,
+          "r": 76.9,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2618, 7620, 47281],
+          "p": [
+           [0.4, 1.2, 4.3, 10.6, 24.5, 59.0],
+           [0.9, 1.9, 7.0, 14.5, 25.2, 50.5],
+           [0.9, 2.3, 8.1, 16.4, 25.5, 46.8]
+          ],
+          "r": [83.5, 75.7, 72.3],
+          "fora": [0.4, 0.5, 0.5]
+         }
+        },
+        {
+         "n": 21,
+         "tipo": "escala",
+         "texto": "Os professores apresentaram e discutiram os planos de ensino/curso das disciplinas com os estudantes.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 1, 2, 10],
+          "p": [0.0, 0.0, 0.0, 7.7, 15.4, 76.9],
+          "rk": 12,
+          "r": 92.3,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2618, 7618, 47200],
+          "p": [
+           [0.5, 1.4, 2.7, 7.7, 16.5, 71.2],
+           [0.7, 1.7, 4.0, 9.1, 18.3, 66.1],
+           [1.1, 2.0, 5.4, 10.8, 20.5, 60.1]
+          ],
+          "r": [87.7, 84.4, 80.6],
+          "fora": [0.4, 0.5, 0.7]
+         }
+        },
+        {
+         "n": 22,
+         "tipo": "escala",
+         "texto": "As referências bibliográficas indicadas pelos professores contribuíram para seus estudos e aprendizagens.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 0, 5, 8],
+          "p": [0.0, 0.0, 0.0, 0.0, 38.5, 61.5],
+          "rk": 13,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2607, 7603, 47217],
+          "p": [
+           [0.3, 1.2, 2.1, 6.9, 18.9, 70.6],
+           [0.3, 0.9, 3.1, 8.4, 20.6, 66.8],
+           [0.4, 1.1, 3.6, 9.2, 21.5, 64.2]
+          ],
+          "r": [89.6, 87.3, 85.7],
+          "fora": [0.8, 0.7, 0.6]
+         }
+        },
+        {
+         "n": 23,
+         "tipo": "escala",
+         "texto": "As avaliações da aprendizagem realizadas durante o curso foram compatíveis com os conteúdos ou temas trabalhados pelos professores.",
+         "turma": {
+          "n": 13,
+          "k": [1, 0, 0, 0, 5, 7],
+          "p": [7.7, 0.0, 0.0, 0.0, 38.5, 53.8],
+          "rk": 12,
+          "r": 92.3,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2609, 7613, 47209],
+          "p": [
+           [0.1, 0.7, 2.5, 8.2, 25.9, 62.6],
+           [0.4, 1.0, 4.1, 11.6, 26.5, 56.4],
+           [0.6, 1.4, 5.1, 13.1, 27.2, 52.5]
+          ],
+          "r": [88.5, 82.9, 79.7],
+          "fora": [0.7, 0.5, 0.6]
+         }
+        },
+        {
+         "n": 24,
+         "tipo": "escala",
+         "texto": "Os professores demonstraram domínio dos conteúdos abordados nas disciplinas.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 1, 3, 4, 5],
+          "p": [0.0, 0.0, 7.7, 23.1, 30.8, 38.5],
+          "rk": 9,
+          "r": 69.2,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2618, 7630, 47316],
+          "p": [
+           [0.3, 0.6, 3.0, 9.0, 24.0, 63.1],
+           [0.3, 1.3, 4.9, 11.9, 26.7, 54.9],
+           [0.4, 1.3, 5.0, 13.2, 27.4, 52.6]
+          ],
+          "r": [87.1, 81.6, 80.0],
+          "fora": [0.4, 0.3, 0.4]
+         }
+        },
+        {
+         "n": 25,
+         "tipo": "escala",
+         "texto": "Os professores utilizaram estratégias e instrumentos de avaliação diversificados (provas, seminários, trabalhos em grupo, portfólio, autoavaliação etc.)",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 0, 4, 9],
+          "p": [0.0, 0.0, 0.0, 0.0, 30.8, 69.2],
+          "rk": 13,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2622, 7637, 47366],
+          "p": [
+           [0.2, 0.5, 1.6, 4.8, 14.3, 78.6],
+           [0.4, 0.9, 2.7, 6.7, 16.3, 72.9],
+           [0.6, 1.2, 3.5, 7.9, 17.6, 69.3]
+          ],
+          "r": [92.9, 89.2, 86.9],
+          "fora": [0.2, 0.2, 0.3]
+         }
+        },
+        {
+         "n": 26,
+         "tipo": "escala",
+         "texto": "Os professores ofereceram devolutivas das avaliações (comentários, explicações, sugestões para melhoria) que auxiliaram os estudantes a avançar em suas aprendizagens.",
+         "turma": {
+          "n": 13,
+          "k": [1, 0, 1, 4, 4, 3],
+          "p": [7.7, 0.0, 7.7, 30.8, 30.8, 23.1],
+          "rk": 7,
+          "r": 53.8,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2619, 7632, 47297],
+          "p": [
+           [0.8, 2.0, 5.8, 12.4, 24.7, 54.2],
+           [1.1, 3.0, 6.7, 13.4, 23.0, 52.9],
+           [1.6, 3.4, 7.5, 14.0, 22.5, 51.0]
+          ],
+          "r": [78.9, 75.8, 73.5],
+          "fora": [0.3, 0.3, 0.5]
+         }
+        },
+        {
+         "n": 27,
+         "tipo": "escala",
+         "texto": "Os professores estimularam a participação ativa dos estudantes durante as aulas (por meio de atividades em grupo, discussões, seminários etc.) não se limitando às aulas expositivas.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 1, 0, 3, 9],
+          "p": [0.0, 0.0, 7.7, 0.0, 23.1, 69.2],
+          "rk": 12,
+          "r": 92.3,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2622, 7619, 47255],
+          "p": [
+           [0.3, 0.5, 1.9, 5.8, 20.7, 70.9],
+           [0.3, 0.9, 3.1, 9.2, 22.3, 64.2],
+           [0.6, 1.1, 4.1, 10.9, 22.6, 60.7]
+          ],
+          "r": [91.5, 86.5, 83.3],
+          "fora": [0.2, 0.5, 0.5]
+         }
+        },
+        {
+         "n": 28,
+         "tipo": "escala",
+         "texto": "O curso disponibilizou quantidade suficiente de professores ou tutores para auxiliar os estudantes nas disciplinas a distância.",
+         "turma": {
+          "n": 11,
+          "k": [1, 0, 2, 0, 3, 5],
+          "p": [9.1, 0.0, 18.2, 0.0, 27.3, 45.5],
+          "rk": 8,
+          "r": 72.7,
+          "fora": 2
+         },
+         "presenciais": {
+          "n": [2343, 6458, 40261],
+          "p": [
+           [2.0, 2.6, 5.8, 11.7, 19.1, 58.7],
+           [3.5, 4.2, 7.7, 12.2, 18.8, 53.5],
+           [4.4, 4.8, 9.2, 13.7, 20.1, 47.8]
+          ],
+          "r": [77.8, 72.4, 67.9],
+          "fora": [10.8, 15.6, 15.3]
+         }
+        },
+        {
+         "n": 29,
+         "tipo": "escala",
+         "texto": "Nas disciplinas a distância, houve interação ao vivo (presencial ou síncrona, mediada por tecnologia) entre os estudantes e o professor.",
+         "turma": {
+          "n": 11,
+          "k": [0, 1, 1, 2, 4, 3],
+          "p": [0.0, 9.1, 9.1, 18.2, 36.4, 27.3],
+          "rk": 7,
+          "r": 63.6,
+          "fora": 2
+         },
+         "presenciais": {
+          "n": [2362, 6346, 39234],
+          "p": [
+           [4.7, 3.3, 5.2, 10.5, 17.0, 59.4],
+           [6.9, 4.4, 6.7, 10.8, 17.5, 53.7],
+           [7.5, 5.2, 7.8, 11.9, 17.8, 49.8]
+          ],
+          "r": [76.4, 71.2, 67.6],
+          "fora": [10.1, 17.1, 17.4]
+         }
+        },
+        {
+         "n": 30,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes superarem dificuldades relacionadas ao processo de formação.",
+         "turma": {
+          "n": 12,
+          "k": [1, 0, 1, 1, 4, 5],
+          "p": [8.3, 0.0, 8.3, 8.3, 33.3, 41.7],
+          "rk": 9,
+          "r": 75.0,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [2430, 7123, 43995],
+          "p": [
+           [3.0, 3.7, 7.5, 14.2, 21.5, 50.0],
+           [3.8, 5.0, 10.1, 15.6, 20.9, 44.7],
+           [5.3, 6.1, 11.1, 17.4, 21.3, 38.8]
+          ],
+          "r": [71.4, 65.6, 60.1],
+          "fora": [7.5, 6.9, 7.4]
+         }
+        },
+        {
+         "n": 31,
+         "tipo": "escala",
+         "texto": "A coordenação do curso esteve disponível para orientação acadêmica dos estudantes.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 1, 3, 9],
+          "p": [0.0, 0.0, 0.0, 7.7, 23.1, 69.2],
+          "rk": 12,
+          "r": 92.3,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2606, 7575, 46906],
+          "p": [
+           [1.5, 2.4, 4.2, 8.7, 17.5, 65.7],
+           [3.0, 4.3, 6.8, 10.8, 17.9, 57.2],
+           [4.5, 5.7, 8.4, 12.7, 18.4, 50.2]
+          ],
+          "r": [83.2, 75.0, 68.6],
+          "fora": [0.8, 1.0, 1.3]
+         }
+        },
+        {
+         "n": 32,
+         "tipo": "escala",
+         "texto": "O curso favoreceu a articulação do conhecimento teórico com atividades práticas.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 0, 6, 7],
+          "p": [0.0, 0.0, 0.0, 0.0, 46.2, 53.8],
+          "rk": 13,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2613, 7613, 47182],
+          "p": [
+           [0.6, 1.5, 3.3, 9.7, 22.3, 62.5],
+           [1.0, 2.3, 5.4, 11.3, 22.5, 57.5],
+           [1.3, 2.9, 6.6, 13.2, 23.1, 52.8]
+          ],
+          "r": [84.8, 80.0, 76.0],
+          "fora": [0.6, 0.5, 0.7]
+         }
+        },
+        {
+         "n": 33,
+         "tipo": "escala",
+         "texto": "O curso propiciou acesso a conhecimentos atualizados e/ou contemporâneos em sua área de formação.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 1, 5, 7],
+          "p": [0.0, 0.0, 0.0, 7.7, 38.5, 53.8],
+          "rk": 12,
+          "r": 92.3,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2611, 7601, 47115],
+          "p": [
+           [0.8, 1.2, 3.2, 7.5, 21.6, 65.7],
+           [0.9, 1.6, 4.2, 9.7, 23.1, 60.4],
+           [1.1, 2.0, 5.0, 11.7, 24.2, 56.0]
+          ],
+          "r": [87.4, 83.6, 80.3],
+          "fora": [0.6, 0.7, 0.8]
+         }
+        },
+        {
+         "n": 34,
+         "tipo": "escala",
+         "texto": "As disciplinas cursadas contribuíram para sua formação como profissional.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 1, 2, 10],
+          "p": [0.0, 0.0, 0.0, 7.7, 15.4, 76.9],
+          "rk": 12,
+          "r": 92.3,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2621, 7620, 47195],
+          "p": [
+           [0.3, 0.8, 2.0, 6.0, 18.9, 72.0],
+           [0.4, 1.1, 2.8, 8.4, 20.8, 66.5],
+           [0.4, 1.1, 3.5, 9.1, 22.4, 63.6]
+          ],
+          "r": [91.0, 87.3, 85.9],
+          "fora": [0.3, 0.5, 0.7]
+         }
+        },
+        {
+         "n": 35,
+         "tipo": "escala",
+         "texto": "As metodologias de ensino utilizadas no curso desafiaram você a se posicionar mais criticamente diante do conhecimento.",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 1, 3, 9],
+          "p": [0.0, 0.0, 0.0, 7.7, 23.1, 69.2],
+          "rk": 12,
+          "r": 92.3,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2612, 7600, 47090],
+          "p": [
+           [0.7, 1.3, 2.9, 7.2, 21.5, 66.4],
+           [1.0, 1.5, 3.8, 9.2, 21.7, 62.8],
+           [1.1, 1.8, 4.5, 10.3, 23.0, 59.4]
+          ],
+          "r": [87.9, 84.5, 82.4],
+          "fora": [0.6, 0.7, 0.9]
+         }
+        },
+        {
+         "n": 36,
+         "tipo": "escala",
+         "texto": "Os estudantes participaram de avaliações periódicas das condições de formação (disciplinas, atuação dos professores, infraestrutura).",
+         "turma": {
+          "n": 13,
+          "k": [0, 0, 0, 1, 3, 9],
+          "p": [0.0, 0.0, 0.0, 7.7, 23.1, 69.2],
+          "rk": 12,
+          "r": 92.3,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [2557, 7435, 45865],
+          "p": [
+           [0.9, 1.8, 3.2, 7.8, 18.8, 67.5],
+           [1.5, 2.4, 4.6, 9.6, 19.3, 62.5],
+           [2.5, 2.6, 5.4, 10.6, 20.2, 58.7]
+          ],
+          "r": [86.4, 81.8, 78.9],
+          "fora": [2.7, 2.9, 3.5]
+         }
+        },
+        {
+         "n": 37,
+         "tipo": "escala",
+         "texto": "O Ambiente Virtual de Aprendizagem - AVA (Moodle, Google Classroom etc.) apresentou materiais, recursos e tecnologias apropriados para o desenvolvimento das disciplinas.",
+         "turma": {
+          "n": 12,
+          "k": [0, 0, 2, 1, 2, 7],
+          "p": [0.0, 0.0, 16.7, 8.3, 16.7, 58.3],
+          "rk": 9,
+          "r": 75.0,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [2568, 7425, 45255],
+          "p": [
+           [1.0, 2.3, 4.2, 8.6, 21.2, 62.7],
+           [1.8, 2.6, 5.4, 11.0, 22.5, 56.8],
+           [2.5, 3.2, 7.0, 13.0, 22.5, 51.8]
+          ],
+          "r": [84.0, 79.3, 74.3],
+          "fora": [2.3, 3.0, 4.8]
+         }
+        },
+        {
+         "n": 38,
+         "tipo": "escala",
+         "texto": "O curso proporcionou condições de acesso adequado às bibliografias indicadas nas disciplinas, de forma física ou virtual.",
+         "turma": {
+          "n": 12,
+          "k": [0, 0, 0, 1, 2, 9],
+          "p": [0.0, 0.0, 0.0, 8.3, 16.7, 75.0],
+          "rk": 11,
+          "r": 91.7,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [2602, 7566, 46848],
+          "p": [
+           [0.5, 1.3, 3.0, 6.5, 20.6, 68.1],
+           [0.6, 1.5, 3.8, 8.9, 21.8, 63.4],
+           [1.0, 1.9, 5.0, 11.2, 22.4, 58.5]
+          ],
+          "r": [88.7, 85.2, 81.0],
+          "fora": [1.0, 1.2, 1.4]
+         }
+        },
+        {
+         "n": 39,
+         "tipo": "escala",
+         "texto": "As salas de aula apresentaram tamanho, mobiliário e recursos tecnológicos adequados.",
+         "turma": {
+          "n": 12,
+          "k": [2, 1, 0, 3, 4, 2],
+          "p": [16.7, 8.3, 0.0, 25.0, 33.3, 16.7],
+          "rk": 6,
+          "r": 50.0,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [2615, 7614, 47164],
+          "p": [
+           [1.7, 2.9, 5.2, 11.9, 21.3, 56.9],
+           [3.4, 4.6, 7.3, 13.6, 21.6, 49.4],
+           [4.0, 5.1, 8.8, 14.7, 21.9, 45.5]
+          ],
+          "r": [78.2, 71.1, 67.4],
+          "fora": [0.5, 0.5, 0.7]
+         }
+        },
+        {
+         "n": 42,
+         "tipo": "escala",
+         "texto": "Os ambientes e equipamentos destinados às aulas práticas foram adequados ao curso e à quantidade de estudantes.",
+         "turma": {
+          "n": 12,
+          "k": [0, 1, 0, 3, 3, 5],
+          "p": [0.0, 8.3, 0.0, 25.0, 25.0, 41.7],
+          "rk": 8,
+          "r": 66.7,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [2501, 7321, 45506],
+          "p": [
+           [1.4, 2.1, 4.2, 9.2, 21.3, 61.8],
+           [2.4, 3.4, 6.0, 11.1, 22.4, 54.8],
+           [3.1, 3.9, 7.3, 13.5, 22.3, 49.9]
+          ],
+          "r": [83.1, 77.2, 72.2],
+          "fora": [4.8, 4.4, 4.2]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prova",
+     "blocos": [
+      {
+       "titulo": null,
+       "perguntas": [
+        {
+         "n": 1,
+         "tipo": "letra",
+         "texto": "Qual foi o tempo gasto por você para concluir a prova?",
+         "turma": {
+          "n": 12,
+          "k": [1, 2, 2, 7, 0],
+          "p": [8.3, 16.7, 16.7, 58.3, 0.0]
+         },
+         "opcoes": [
+          "Menos de uma hora",
+          "Entre uma e duas horas",
+          "Entre duas e três horas",
+          "Entre três e quatro horas",
+          "Quatro horas, e não consegui terminar"
+         ],
+         "presenciais": {
+          "n": [2423, 7073, 43367],
+          "p": [
+           [1.2, 20.3, 45.6, 31.4, 1.5],
+           [1.0, 20.7, 44.5, 32.4, 1.5],
+           [1.1, 17.7, 42.3, 36.9, 2.0]
+          ]
+         }
+        },
+        {
+         "n": 2,
+         "tipo": "letra",
+         "texto": "Em relação ao tempo total de aplicação, você considera que a prova foi:",
+         "turma": {
+          "n": 12,
+          "k": [3, 0, 7, 2, 0],
+          "p": [25.0, 0.0, 58.3, 16.7, 0.0]
+         },
+         "opcoes": [
+          "Muito longa",
+          "Longa",
+          "Adequada",
+          "Curta",
+          "Muito curta"
+         ],
+         "presenciais": {
+          "n": [2430, 7094, 43483],
+          "p": [
+           [12.2, 24.3, 61.2, 2.1, 0.2],
+           [11.4, 23.4, 63.0, 2.1, 0.2],
+           [12.3, 21.7, 63.0, 2.6, 0.4]
+          ]
+         }
+        },
+        {
+         "n": 3,
+         "tipo": "letra",
+         "texto": "As informações/instruções fornecidas para a resolução das questões foram suficientes para resolvê-las?",
+         "turma": {
+          "n": 12,
+          "k": [1, 4, 6, 1, 0],
+          "p": [8.3, 33.3, 50.0, 8.3, 0.0]
+         },
+         "opcoes": [
+          "Sim, até excessivas",
+          "Sim, em todas elas",
+          "Sim, na maioria delas",
+          "Sim, somente em algumas",
+          "Não, em nenhuma delas"
+         ],
+         "presenciais": {
+          "n": [2434, 7092, 43448],
+          "p": [
+           [7.6, 47.0, 41.7, 3.2, 0.5],
+           [6.6, 49.5, 39.7, 3.6, 0.6],
+           [6.2, 47.4, 41.2, 4.7, 0.6]
+          ]
+         }
+        },
+        {
+         "n": 4,
+         "tipo": "letra",
+         "texto": "Você se deparou com alguma dificuldade ao responder à prova? Qual?",
+         "turma": {
+          "n": 12,
+          "k": [2, 2, 1, 3, 4],
+          "p": [16.7, 16.7, 8.3, 25.0, 33.3]
+         },
+         "opcoes": [
+          "Desconhecimento do conteúdo",
+          "Forma diferente de abordagem do conteúdo",
+          "Espaço insuficiente para responder às questões",
+          "Falta de motivação para fazer a prova",
+          "Não tive qualquer tipo de dificuldade para responder à prova"
+         ],
+         "presenciais": {
+          "n": [2425, 7076, 43403],
+          "p": [
+           [9.3, 23.5, 0.6, 13.2, 53.4],
+           [10.1, 22.7, 0.8, 14.5, 51.8],
+           [10.0, 24.5, 1.1, 14.6, 49.7]
+          ]
+         }
+        },
+        {
+         "n": 5,
+         "tipo": "letra",
+         "texto": "Considerando apenas as questões objetivas da prova, você percebeu que:",
+         "turma": {
+          "n": 12,
+          "k": [0, 0, 0, 10, 2],
+          "p": [0.0, 0.0, 0.0, 83.3, 16.7]
+         },
+         "opcoes": [
+          "Não estudou ainda a maioria desses conteúdos",
+          "Estudou alguns desses conteúdos, mas não os aprendeu",
+          "Estudou a maioria desses conteúdos, mas não os aprendeu",
+          "Estudou e aprendeu muitos desses conteúdos",
+          "Estudou e aprendeu todos esses conteúdos"
+         ],
+         "presenciais": {
+          "n": [2430, 7087, 43400],
+          "p": [
+           [1.4, 3.7, 4.5, 66.5, 23.9],
+           [1.7, 3.9, 5.0, 67.0, 22.4],
+           [1.9, 3.9, 5.3, 69.0, 19.9]
+          ]
+         }
+        },
+        {
+         "n": 6,
+         "tipo": "letra",
+         "texto": "Qual o grau de dificuldade das questões de Formação Geral?",
+         "turma": {
+          "n": 12,
+          "k": [0, 1, 9, 2, 0],
+          "p": [0.0, 8.3, 75.0, 16.7, 0.0]
+         },
+         "opcoes": [
+          "Muito fácil",
+          "Fácil",
+          "Médio",
+          "Difícil",
+          "Muito difícil"
+         ],
+         "presenciais": {
+          "n": [2432, 7093, 43450],
+          "p": [
+           [3.5, 22.0, 60.5, 13.0, 0.9],
+           [3.3, 21.3, 62.4, 12.1, 0.9],
+           [3.2, 20.6, 64.1, 11.2, 0.9]
+          ]
+         }
+        },
+        {
+         "n": 7,
+         "tipo": "letra",
+         "texto": "Os enunciados das questões de Formação Geral estavam compreensíveis e objetivos?",
+         "turma": {
+          "n": 12,
+          "k": [2, 10, 0, 0, 0],
+          "p": [16.7, 83.3, 0.0, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Sim, todos",
+          "Sim, a maioria",
+          "Apenas cerca da metade",
+          "Poucos",
+          "Não, nenhum"
+         ],
+         "presenciais": {
+          "n": [2432, 7091, 43450],
+          "p": [
+           [34.3, 55.3, 6.8, 3.3, 0.3],
+           [34.0, 54.8, 7.4, 3.3, 0.4],
+           [33.2, 54.0, 8.6, 3.8, 0.4]
+          ]
+         }
+        },
+        {
+         "n": 8,
+         "tipo": "letra",
+         "texto": "Qual o grau de dificuldade das questões do Componente Específico?",
+         "turma": {
+          "n": 12,
+          "k": [0, 0, 9, 3, 0],
+          "p": [0.0, 0.0, 75.0, 25.0, 0.0]
+         },
+         "opcoes": [
+          "Muito fácil",
+          "Fácil",
+          "Médio",
+          "Difícil",
+          "Muito difícil"
+         ],
+         "presenciais": {
+          "n": [2434, 7097, 43458],
+          "p": [
+           [2.5, 24.2, 61.8, 10.9, 0.6],
+           [2.6, 22.6, 64.3, 10.0, 0.5],
+           [2.4, 21.5, 66.4, 9.2, 0.6]
+          ]
+         }
+        },
+        {
+         "n": 9,
+         "tipo": "letra",
+         "texto": "Os enunciados das questões do Componente Específico estavam compreensíveis e objetivos?",
+         "turma": {
+          "n": 12,
+          "k": [4, 7, 1, 0, 0],
+          "p": [33.3, 58.3, 8.3, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Sim, todos",
+          "Sim, a maioria",
+          "Apenas cerca da metade",
+          "Poucos",
+          "Não, nenhum"
+         ],
+         "presenciais": {
+          "n": [2434, 7096, 43468],
+          "p": [
+           [36.2, 57.0, 4.6, 1.8, 0.3],
+           [35.3, 57.2, 5.0, 2.2, 0.3],
+           [34.0, 57.0, 6.2, 2.5, 0.3]
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "responderam": {
+      "turma": 12,
+      "presenciais": [2436, 7105, 43533]
+     }
+    }
+   ]
+  }
+ },
+ "ped": {
+  "2025": {
+   "curso": "Pedagogia",
+   "ano": 2025,
+   "exame": "Enade das Licenciaturas 2025",
+   "inscritos": 7,
+   "fizeram": 7,
+   "escala": [
+    "Discordo totalmente",
+    "Discordo",
+    "Discordo parcialmente",
+    "Concordo parcialmente",
+    "Concordo",
+    "Concordo totalmente"
+   ],
+   "fora": {
+    "perfil": [1, 17],
+    "polo": [43],
+    "repetida": [
+     [44, 45]
+    ],
+    "sem_dados": [67],
+    "sem_zero": []
+   },
+   "fonte": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade-das-licenciaturas",
+   "partes": [
+    {
+     "id": "curso",
+     "responderam": {
+      "turma": 7,
+      "presenciais": [866, 3274, 26180],
+      "todos": [2028, 45090, 118156]
+     },
+     "blocos": [
+      {
+       "titulo": null,
+       "perguntas": [
+        {
+         "n": 20,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes participarem de programas, projetos ou atividades de extensão universitária.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [831, 3155, 24410],
+          "p": [
+           [0.6, 1.3, 5.4, 8.1, 14.4, 70.2],
+           [1.0, 1.7, 5.9, 9.2, 15.4, 66.9],
+           [2.4, 2.6, 7.6, 10.8, 16.3, 60.3]
+          ],
+          "r": [84.6, 82.3, 76.6],
+          "fora": [4.0, 3.6, 6.8]
+         },
+         "todos": {
+          "n": [1756, 34604, 94199],
+          "p": [
+           [2.8, 2.7, 7.6, 9.9, 14.6, 62.4],
+           [7.0, 4.2, 8.5, 11.1, 17.1, 52.0],
+           [6.6, 4.0, 8.4, 11.1, 16.7, 53.2]
+          ],
+          "r": [77.0, 69.2, 69.9],
+          "fora": [13.4, 23.3, 20.3]
+         }
+        },
+        {
+         "n": 21,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes participarem de projetos de iniciação científica e/ou de atividades que estimularam a investigação acadêmica.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [823, 3144, 24296],
+          "p": [
+           [1.0, 2.6, 6.0, 10.6, 16.9, 63.1],
+           [1.5, 2.7, 7.0, 11.4, 17.0, 60.5],
+           [3.3, 3.6, 8.2, 12.2, 17.7, 55.0]
+          ],
+          "r": [80.0, 77.4, 72.7],
+          "fora": [5.0, 4.0, 7.2]
+         },
+         "todos": {
+          "n": [1762, 34654, 93047],
+          "p": [
+           [4.1, 4.0, 7.9, 11.6, 17.1, 55.2],
+           [7.9, 5.1, 9.0, 11.6, 18.3, 48.0],
+           [7.9, 5.1, 9.2, 12.1, 17.9, 47.9]
+          ],
+          "r": [72.3, 66.3, 65.8],
+          "fora": [13.1, 23.1, 21.2]
+         }
+        },
+        {
+         "n": 22,
+         "tipo": "escala",
+         "texto": "As atividades realizadas durante seu trabalho de conclusão de curso contribuíram para qualificar sua formação profissional.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 2, 5],
+          "p": [0.0, 0.0, 0.0, 0.0, 28.6, 71.4],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [764, 2987, 24020],
+          "p": [
+           [0.3, 0.4, 2.0, 5.8, 13.2, 78.4],
+           [0.5, 0.7, 3.0, 7.0, 16.2, 72.6],
+           [0.7, 1.1, 3.3, 7.9, 17.1, 69.9]
+          ],
+          "r": [91.6, 88.9, 87.0],
+          "fora": [11.8, 8.8, 8.3]
+         },
+         "todos": {
+          "n": [1813, 40961, 107317],
+          "p": [
+           [0.7, 0.8, 2.8, 6.2, 15.1, 74.5],
+           [1.2, 1.4, 3.8, 7.3, 16.7, 69.6],
+           [1.2, 1.4, 3.7, 7.8, 17.1, 68.9]
+          ],
+          "r": [89.6, 86.3, 86.0],
+          "fora": [10.6, 9.2, 9.2]
+         }
+        },
+        {
+         "n": 23,
+         "tipo": "escala",
+         "texto": "As relações professor-aluno ao longo do curso foram positivas, estimulando os estudantes a estudar e aprender.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 2, 4],
+          "p": [0.0, 0.0, 0.0, 14.3, 28.6, 57.1],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [858, 3246, 25901],
+          "p": [
+           [0.5, 1.4, 5.5, 12.8, 22.1, 57.7],
+           [0.5, 1.4, 7.3, 14.5, 23.4, 52.9],
+           [0.8, 1.4, 6.6, 14.1, 22.9, 54.2]
+          ],
+          "r": [79.8, 76.2, 77.1],
+          "fora": [0.9, 0.9, 1.1]
+         },
+         "todos": {
+          "n": [1980, 42915, 112800],
+          "p": [
+           [1.1, 1.7, 6.0, 11.6, 20.3, 59.3],
+           [2.3, 2.8, 6.8, 11.0, 19.0, 58.1],
+           [2.3, 2.8, 7.2, 12.2, 19.8, 55.8]
+          ],
+          "r": [79.6, 77.1, 75.5],
+          "fora": [2.4, 4.8, 4.5]
+         }
+        },
+        {
+         "n": 24,
+         "tipo": "escala",
+         "texto": "Os professores apresentaram e discutiram os planos de ensino/curso das disciplinas com os estudantes.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [854, 3244, 25839],
+          "p": [
+           [0.5, 1.5, 3.2, 9.6, 20.4, 64.9],
+           [0.6, 1.0, 3.8, 8.5, 20.3, 65.8],
+           [0.8, 1.2, 4.3, 10.1, 20.5, 63.1]
+          ],
+          "r": [85.2, 86.1, 83.5],
+          "fora": [1.4, 0.9, 1.3]
+         },
+         "todos": {
+          "n": [1948, 41768, 109923],
+          "p": [
+           [1.3, 2.0, 4.9, 10.1, 20.2, 61.6],
+           [2.9, 3.0, 6.8, 11.3, 20.5, 55.6],
+           [3.0, 3.0, 7.0, 11.8, 20.4, 54.7]
+          ],
+          "r": [81.8, 76.1, 75.2],
+          "fora": [3.9, 7.4, 7.0]
+         }
+        },
+        {
+         "n": 25,
+         "tipo": "escala",
+         "texto": "As referências bibliográficas indicadas pelos professores contribuíram para seus estudos e aprendizagens.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [856, 3245, 25847],
+          "p": [
+           [0.5, 0.4, 1.8, 7.0, 19.5, 70.9],
+           [0.3, 0.5, 2.2, 7.6, 21.7, 67.7],
+           [0.4, 0.8, 2.8, 8.2, 20.5, 67.4]
+          ],
+          "r": [90.4, 89.3, 87.9],
+          "fora": [1.2, 0.9, 1.3]
+         },
+         "todos": {
+          "n": [1979, 43202, 113537],
+          "p": [
+           [0.5, 0.8, 3.4, 8.4, 19.9, 67.1],
+           [1.0, 1.6, 4.7, 9.5, 20.9, 62.3],
+           [0.9, 1.5, 4.7, 9.8, 21.1, 61.9]
+          ],
+          "r": [87.0, 83.2, 83.0],
+          "fora": [2.4, 4.2, 3.9]
+         }
+        },
+        {
+         "n": 26,
+         "tipo": "escala",
+         "texto": "As avaliações da aprendizagem realizadas durante o curso foram compatíveis com os conteúdos ou temas trabalhados pelos professores.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 2, 4],
+          "p": [0.0, 0.0, 0.0, 14.3, 28.6, 57.1],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [855, 3240, 25887],
+          "p": [
+           [0.4, 0.4, 2.8, 8.5, 21.9, 66.1],
+           [0.2, 0.4, 2.6, 9.3, 24.4, 63.0],
+           [0.4, 0.7, 3.0, 9.9, 24.2, 61.7]
+          ],
+          "r": [88.0, 87.5, 86.0],
+          "fora": [1.3, 1.0, 1.1]
+         },
+         "todos": {
+          "n": [1993, 43852, 115232],
+          "p": [
+           [0.4, 0.6, 3.0, 8.2, 21.3, 66.4],
+           [0.7, 1.1, 3.8, 8.2, 20.8, 65.5],
+           [0.7, 1.1, 3.7, 8.9, 21.6, 63.9]
+          ],
+          "r": [87.8, 86.2, 85.5],
+          "fora": [1.7, 2.7, 2.5]
+         }
+        },
+        {
+         "n": 27,
+         "tipo": "escala",
+         "texto": "Os professores demonstraram domínio dos conteúdos abordados nas disciplinas.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 3, 4],
+          "p": [0.0, 0.0, 0.0, 0.0, 42.9, 57.1],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [862, 3253, 25940],
+          "p": [
+           [0.3, 0.5, 2.4, 8.5, 24.8, 63.5],
+           [0.2, 0.4, 3.4, 9.6, 26.5, 59.9],
+           [0.4, 0.7, 3.0, 9.3, 24.2, 62.4]
+          ],
+          "r": [88.3, 86.3, 86.6],
+          "fora": [0.5, 0.6, 0.9]
+         },
+         "todos": {
+          "n": [2002, 43762, 114521],
+          "p": [
+           [0.3, 0.6, 2.5, 7.8, 21.1, 67.6],
+           [0.8, 1.1, 3.4, 8.0, 20.5, 66.2],
+           [0.7, 1.1, 3.4, 8.6, 21.6, 64.7]
+          ],
+          "r": [88.7, 86.7, 86.2],
+          "fora": [1.3, 2.9, 3.1]
+         }
+        },
+        {
+         "n": 28,
+         "tipo": "escala",
+         "texto": "Os professores utilizaram estratégias e instrumentos de avaliação diversificados (provas, seminários, trabalhos em grupo, portfólio, autoavaliação etc.)",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 3, 4],
+          "p": [0.0, 0.0, 0.0, 0.0, 42.9, 57.1],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [863, 3256, 25968],
+          "p": [
+           [0.2, 0.1, 1.3, 4.6, 14.1, 79.6],
+           [0.2, 0.3, 2.1, 4.6, 14.6, 78.2],
+           [0.3, 0.5, 1.9, 5.2, 14.5, 77.5]
+          ],
+          "r": [93.7, 92.8, 92.0],
+          "fora": [0.3, 0.5, 0.8]
+         },
+         "todos": {
+          "n": [1982, 42368, 110703],
+          "p": [
+           [0.6, 0.7, 3.0, 6.9, 17.1, 71.7],
+           [1.9, 2.1, 5.1, 9.8, 19.9, 61.2],
+           [1.9, 2.0, 4.9, 9.3, 19.0, 62.9]
+          ],
+          "r": [88.8, 81.1, 81.9],
+          "fora": [2.3, 6.0, 6.3]
+         }
+        },
+        {
+         "n": 29,
+         "tipo": "escala",
+         "texto": "Os professores ofereceram devolutivas das avaliações (comentários, explicações, sugestões para melhoria) que auxiliaram os estudantes a avançar em suas aprendizagens.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 2, 0, 5],
+          "p": [0.0, 0.0, 0.0, 28.6, 0.0, 71.4],
+          "rk": 5,
+          "r": 71.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [863, 3255, 25904],
+          "p": [
+           [1.4, 1.5, 5.8, 11.0, 20.6, 59.7],
+           [1.0, 2.0, 6.9, 12.4, 21.8, 55.8],
+           [1.2, 2.2, 6.1, 13.0, 21.9, 55.5]
+          ],
+          "r": [80.3, 77.7, 77.4],
+          "fora": [0.3, 0.6, 1.1]
+         },
+         "todos": {
+          "n": [1985, 42592, 111653],
+          "p": [
+           [1.4, 1.7, 5.7, 10.6, 19.9, 60.7],
+           [3.2, 2.8, 6.3, 11.0, 20.2, 56.5],
+           [3.1, 3.0, 6.6, 11.6, 20.7, 55.0]
+          ],
+          "r": [80.6, 76.8, 75.7],
+          "fora": [2.1, 5.5, 5.5]
+         }
+        },
+        {
+         "n": 30,
+         "tipo": "escala",
+         "texto": "Os professores estimularam a participação ativa dos estudantes durante as aulas (por meio de atividades em grupo, discussões, seminários etc.) não se limitando às aulas expositivas.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 2, 0, 5],
+          "p": [0.0, 0.0, 0.0, 28.6, 0.0, 71.4],
+          "rk": 5,
+          "r": 71.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [862, 3256, 25938],
+          "p": [
+           [0.3, 0.3, 1.9, 8.1, 18.6, 70.8],
+           [0.2, 0.4, 2.9, 8.5, 20.2, 67.7],
+           [0.3, 0.7, 2.7, 8.0, 20.0, 68.3]
+          ],
+          "r": [89.3, 87.9, 88.3],
+          "fora": [0.5, 0.5, 0.9]
+         },
+         "todos": {
+          "n": [1944, 40413, 105724],
+          "p": [
+           [1.1, 1.0, 4.2, 9.4, 18.6, 65.8],
+           [3.1, 3.0, 6.5, 11.5, 20.9, 54.9],
+           [3.1, 2.8, 6.3, 11.3, 20.7, 55.9]
+          ],
+          "r": [84.4, 75.8, 76.6],
+          "fora": [4.1, 10.4, 10.5]
+         }
+        },
+        {
+         "n": 31,
+         "tipo": "escala",
+         "texto": "O curso disponibilizou quantidade suficiente de professores ou tutores para auxiliar os estudantes nas disciplinas a distância.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 2, 0, 5],
+          "p": [0.0, 0.0, 0.0, 28.6, 0.0, 71.4],
+          "rk": 5,
+          "r": 71.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [663, 2151, 18553],
+          "p": [
+           [2.1, 1.2, 4.5, 11.3, 18.1, 62.7],
+           [1.9, 2.5, 6.1, 10.6, 20.2, 58.6],
+           [3.2, 3.3, 7.1, 12.2, 19.9, 54.3]
+          ],
+          "r": [80.8, 78.8, 74.2],
+          "fora": [23.4, 34.3, 29.1]
+         },
+         "todos": {
+          "n": [1795, 41683, 105705],
+          "p": [
+           [2.4, 1.6, 5.2, 10.3, 18.7, 61.8],
+           [3.0, 3.0, 6.1, 10.3, 20.1, 57.6],
+           [3.4, 3.2, 6.7, 10.9, 19.9, 55.9]
+          ],
+          "r": [80.6, 77.7, 75.8],
+          "fora": [11.5, 7.5, 10.5]
+         }
+        },
+        {
+         "n": 32,
+         "tipo": "escala",
+         "texto": "Nas disciplinas a distância, houve interação ao vivo (presencial ou síncrona, mediada por tecnologia) entre os estudantes e o professor.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 1, 5],
+          "p": [0.0, 0.0, 0.0, 14.3, 14.3, 71.4],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [658, 2019, 17507],
+          "p": [
+           [1.1, 1.7, 3.6, 8.5, 19.9, 65.2],
+           [2.9, 2.1, 5.3, 10.5, 20.3, 58.9],
+           [4.3, 3.1, 6.1, 11.4, 20.0, 55.1]
+          ],
+          "r": [85.1, 79.2, 75.1],
+          "fora": [24.0, 38.3, 33.1]
+         },
+         "todos": {
+          "n": [1782, 40658, 102486],
+          "p": [
+           [1.1, 2.2, 4.1, 7.1, 18.1, 67.3],
+           [3.7, 2.8, 5.3, 9.2, 19.1, 59.9],
+           [5.3, 3.2, 6.0, 9.9, 18.8, 56.8]
+          ],
+          "r": [85.5, 79.1, 75.6],
+          "fora": [12.1, 9.8, 13.3]
+         }
+        },
+        {
+         "n": 33,
+         "tipo": "escala",
+         "texto": "Foram oferecidas oportunidades para os estudantes superarem dificuldades relacionadas ao processo de formação.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 3, 4],
+          "p": [0.0, 0.0, 0.0, 0.0, 42.9, 57.1],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [822, 3094, 24469],
+          "p": [
+           [1.7, 1.9, 6.1, 14.1, 22.0, 54.1],
+           [1.6, 2.6, 7.6, 15.5, 22.6, 50.2],
+           [2.9, 3.3, 8.6, 16.8, 22.4, 46.0]
+          ],
+          "r": [76.2, 72.8, 68.4],
+          "fora": [5.1, 5.5, 6.5]
+         },
+         "todos": {
+          "n": [1904, 41192, 107765],
+          "p": [
+           [1.8, 2.5, 6.3, 12.0, 22.2, 55.3],
+           [3.8, 3.2, 7.1, 12.5, 22.4, 51.0],
+           [4.4, 3.7, 8.0, 13.7, 22.1, 48.1]
+          ],
+          "r": [77.5, 73.4, 70.2],
+          "fora": [6.1, 8.6, 8.8]
+         }
+        },
+        {
+         "n": 34,
+         "tipo": "escala",
+         "texto": "A coordenação do curso esteve disponível para orientação acadêmica dos estudantes.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 1, 1, 2, 3],
+          "p": [0.0, 0.0, 14.3, 14.3, 28.6, 42.9],
+          "rk": 5,
+          "r": 71.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [858, 3239, 25694],
+          "p": [
+           [1.2, 2.7, 4.8, 11.0, 16.8, 63.6],
+           [1.7, 2.5, 6.3, 11.6, 18.7, 59.3],
+           [2.6, 3.4, 6.8, 11.8, 19.1, 56.4]
+          ],
+          "r": [80.4, 78.0, 75.5],
+          "fora": [0.9, 1.1, 1.9]
+         },
+         "todos": {
+          "n": [1987, 43241, 113674],
+          "p": [
+           [2.0, 2.6, 5.1, 10.4, 16.6, 63.3],
+           [3.4, 3.5, 6.5, 10.4, 19.6, 56.6],
+           [3.8, 3.9, 7.2, 11.0, 19.4, 54.8]
+          ],
+          "r": [79.9, 76.2, 74.1],
+          "fora": [2.0, 4.1, 3.8]
+         }
+        },
+        {
+         "n": 35,
+         "tipo": "escala",
+         "texto": "O curso favoreceu a articulação do conhecimento teórico com atividades práticas.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 2, 4],
+          "p": [0.0, 0.0, 0.0, 14.3, 28.6, 57.1],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [859, 3247, 25799],
+          "p": [
+           [0.8, 0.9, 2.8, 10.6, 19.6, 65.3],
+           [0.4, 1.0, 3.3, 10.4, 20.8, 64.1],
+           [0.7, 1.5, 4.5, 11.1, 21.9, 60.3]
+          ],
+          "r": [84.9, 84.8, 82.2],
+          "fora": [0.8, 0.8, 1.5]
+         },
+         "todos": {
+          "n": [1980, 42994, 112726],
+          "p": [
+           [0.8, 1.5, 3.3, 10.1, 20.0, 64.3],
+           [1.6, 2.0, 5.2, 10.4, 21.6, 59.3],
+           [1.7, 2.1, 5.5, 11.1, 21.7, 57.9]
+          ],
+          "r": [84.3, 80.9, 79.6],
+          "fora": [2.4, 4.6, 4.6]
+         }
+        },
+        {
+         "n": 36,
+         "tipo": "escala",
+         "texto": "O curso propiciou acesso a conhecimentos atualizados e/ou contemporâneos em sua área de formação.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 2, 4],
+          "p": [0.0, 0.0, 0.0, 14.3, 28.6, 57.1],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [860, 3237, 25743],
+          "p": [
+           [0.1, 0.3, 2.2, 6.7, 21.4, 69.2],
+           [0.1, 0.7, 2.4, 8.6, 21.1, 67.2],
+           [0.4, 0.9, 3.4, 9.4, 22.1, 63.9]
+          ],
+          "r": [90.6, 88.2, 86.0],
+          "fora": [0.7, 1.1, 1.7]
+         },
+         "todos": {
+          "n": [1990, 43371, 113774],
+          "p": [
+           [0.3, 0.6, 3.3, 7.7, 20.4, 67.8],
+           [0.9, 1.4, 4.2, 9.2, 21.9, 62.4],
+           [0.9, 1.4, 4.4, 9.8, 22.3, 61.2]
+          ],
+          "r": [88.2, 84.3, 83.5],
+          "fora": [1.9, 3.8, 3.7]
+         }
+        },
+        {
+         "n": 37,
+         "tipo": "escala",
+         "texto": "As disciplinas cursadas contribuíram para sua formação como profissional.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 1, 5],
+          "p": [0.0, 0.0, 0.0, 14.3, 14.3, 71.4],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [862, 3247, 25923],
+          "p": [
+           [0.1, 0.2, 1.9, 6.8, 17.6, 73.3],
+           [0.2, 0.4, 1.5, 6.5, 18.1, 73.4],
+           [0.2, 0.5, 2.0, 6.3, 18.3, 72.7]
+          ],
+          "r": [91.0, 91.4, 90.9],
+          "fora": [0.5, 0.8, 1.0]
+         },
+         "todos": {
+          "n": [2005, 44113, 115916],
+          "p": [
+           [0.1, 0.5, 2.3, 6.8, 16.7, 73.5],
+           [0.5, 0.9, 2.7, 6.4, 17.9, 71.7],
+           [0.4, 0.8, 2.7, 6.7, 18.3, 71.1]
+          ],
+          "r": [90.2, 89.5, 89.4],
+          "fora": [1.1, 2.2, 1.9]
+         }
+        },
+        {
+         "n": 38,
+         "tipo": "escala",
+         "texto": "As metodologias de ensino utilizadas no curso desafiaram você a se posicionar mais criticamente diante do conhecimento.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 1, 5],
+          "p": [0.0, 0.0, 0.0, 14.3, 14.3, 71.4],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [857, 3237, 25864],
+          "p": [
+           [0.4, 0.5, 2.1, 7.4, 19.3, 70.5],
+           [0.3, 0.5, 2.1, 7.1, 19.9, 70.1],
+           [0.4, 0.6, 2.5, 7.3, 19.8, 69.4]
+          ],
+          "r": [89.7, 90.0, 89.2],
+          "fora": [1.0, 1.1, 1.2]
+         },
+         "todos": {
+          "n": [1994, 43665, 114734],
+          "p": [
+           [0.4, 0.5, 3.2, 7.3, 19.2, 69.5],
+           [0.9, 1.2, 3.7, 8.5, 21.6, 64.0],
+           [0.8, 1.1, 3.7, 8.8, 21.4, 64.1]
+          ],
+          "r": [88.7, 85.7, 85.5],
+          "fora": [1.7, 3.2, 2.9]
+         }
+        },
+        {
+         "n": 39,
+         "tipo": "escala",
+         "texto": "Os estudantes participaram de avaliações periódicas das condições de formação (disciplinas, atuação dos professores, infraestrutura).",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [825, 3061, 24316],
+          "p": [
+           [1.0, 1.3, 4.1, 10.1, 19.4, 64.1],
+           [2.0, 2.2, 4.9, 11.6, 20.7, 58.7],
+           [2.5, 2.4, 5.7, 11.9, 21.6, 55.9]
+          ],
+          "r": [83.5, 79.4, 77.5],
+          "fora": [4.7, 6.5, 7.1]
+         },
+         "todos": {
+          "n": [1904, 40287, 105345],
+          "p": [
+           [1.3, 1.3, 4.4, 9.3, 19.2, 64.5],
+           [1.7, 1.9, 4.8, 10.1, 23.0, 58.6],
+           [2.1, 2.1, 5.3, 11.0, 22.7, 56.7]
+          ],
+          "r": [83.7, 81.6, 79.4],
+          "fora": [6.1, 10.6, 10.8]
+         }
+        },
+        {
+         "n": 40,
+         "tipo": "escala",
+         "texto": "O Ambiente Virtual de Aprendizagem - AVA (Moodle, Google Classroom etc.) apresentou materiais, recursos e tecnologias apropriados para o desenvolvimento das disciplinas.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 2, 5],
+          "p": [0.0, 0.0, 0.0, 0.0, 28.6, 71.4],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [828, 3022, 23195],
+          "p": [
+           [0.0, 1.4, 2.8, 9.5, 22.0, 64.3],
+           [1.0, 1.4, 5.1, 10.6, 22.6, 59.3],
+           [1.5, 2.1, 5.5, 12.3, 22.7, 55.9]
+          ],
+          "r": [86.2, 81.9, 78.6],
+          "fora": [4.4, 7.7, 11.4]
+         },
+         "todos": {
+          "n": [1960, 43133, 111450],
+          "p": [
+           [0.2, 0.9, 3.0, 8.2, 19.9, 67.8],
+           [0.9, 1.2, 3.7, 7.7, 19.7, 66.8],
+           [1.1, 1.5, 4.2, 9.1, 20.5, 63.7]
+          ],
+          "r": [87.8, 86.5, 84.2],
+          "fora": [3.4, 4.3, 5.7]
+         }
+        },
+        {
+         "n": 41,
+         "tipo": "escala",
+         "texto": "O curso proporcionou condições de acesso adequado às bibliografias indicadas nas disciplinas, de forma física ou virtual.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 4, 3],
+          "p": [0.0, 0.0, 0.0, 0.0, 57.1, 42.9],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [854, 3207, 25374],
+          "p": [
+           [0.4, 0.9, 2.1, 8.5, 20.1, 67.9],
+           [0.5, 0.8, 2.9, 9.5, 21.4, 64.9],
+           [0.9, 1.2, 4.3, 11.0, 23.0, 59.6]
+          ],
+          "r": [88.1, 86.3, 82.6],
+          "fora": [1.4, 2.0, 3.1]
+         },
+         "todos": {
+          "n": [1979, 43315, 113366],
+          "p": [
+           [0.3, 0.7, 2.9, 8.9, 19.3, 68.0],
+           [0.8, 1.2, 3.7, 8.7, 21.5, 64.1],
+           [0.9, 1.3, 4.1, 9.7, 22.1, 61.9]
+          ],
+          "r": [87.2, 85.5, 84.0],
+          "fora": [2.4, 3.9, 4.0]
+         }
+        },
+        {
+         "n": 42,
+         "tipo": "escala",
+         "texto": "As salas de aula apresentaram tamanho, mobiliário e recursos tecnológicos adequados.",
+         "turma": {
+          "n": 7,
+          "k": [0, 1, 0, 1, 2, 3],
+          "p": [0.0, 14.3, 0.0, 14.3, 28.6, 42.9],
+          "rk": 5,
+          "r": 71.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [856, 3228, 25724],
+          "p": [
+           [3.0, 3.2, 7.8, 15.5, 20.7, 49.8],
+           [3.5, 4.4, 10.1, 16.0, 21.7, 44.3],
+           [4.1, 4.2, 9.0, 15.6, 21.9, 45.2]
+          ],
+          "r": [70.4, 66.0, 67.1],
+          "fora": [1.2, 1.4, 1.7]
+         },
+         "todos": {
+          "n": [1659, 33993, 86955],
+          "p": [
+           [2.3, 2.1, 5.7, 11.8, 19.2, 58.8],
+           [2.4, 2.2, 5.3, 10.6, 22.0, 57.5],
+           [3.1, 2.7, 6.3, 11.9, 22.0, 54.1]
+          ],
+          "r": [78.1, 79.5, 76.1],
+          "fora": [18.2, 24.6, 26.4]
+         }
+        },
+        {
+         "n": 45,
+         "tipo": "escala",
+         "texto": "Os ambientes e equipamentos destinados às aulas práticas foram adequados ao curso e à quantidade de estudantes.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 2, 1, 4],
+          "p": [0.0, 0.0, 0.0, 28.6, 14.3, 57.1],
+          "rk": 5,
+          "r": 71.4,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [813, 3051, 24308],
+          "p": [
+           [1.6, 1.7, 4.3, 9.7, 22.5, 60.1],
+           [1.4, 1.8, 6.0, 13.2, 23.0, 54.7],
+           [2.3, 2.5, 6.3, 14.2, 23.2, 51.5]
+          ],
+          "r": [82.7, 77.6, 74.7],
+          "fora": [6.1, 6.8, 7.2]
+         },
+         "todos": {
+          "n": [1670, 33783, 87732],
+          "p": [
+           [1.6, 1.1, 4.3, 8.3, 19.6, 65.1],
+           [2.4, 2.0, 4.9, 9.9, 21.5, 59.3],
+           [2.8, 2.2, 5.3, 11.0, 21.8, 56.8]
+          ],
+          "r": [84.8, 80.8, 78.6],
+          "fora": [17.7, 25.1, 25.7]
+         }
+        }
+       ]
+      },
+      {
+       "titulo": "No meu curso de Licenciatura, aprendi a:",
+       "perguntas": [
+        {
+         "n": 46,
+         "tipo": "escala",
+         "texto": "Planejar o ensino considerando a proposta curricular, os conhecimentos prévios, as origens culturais, as experiências de vida e os interesses de todos os estudantes.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [858, 3239, 25870],
+          "p": [
+           [0.1, 0.2, 1.2, 5.1, 16.4, 76.9],
+           [0.2, 0.2, 1.8, 5.3, 17.5, 74.9],
+           [0.2, 0.5, 2.1, 6.2, 17.9, 73.0]
+          ],
+          "r": [93.4, 92.4, 90.9],
+          "fora": [0.9, 1.1, 1.2]
+         },
+         "todos": {
+          "n": [2000, 43788, 115069],
+          "p": [
+           [0.1, 0.4, 1.9, 5.7, 16.2, 75.9],
+           [0.5, 0.9, 2.9, 7.3, 19.4, 69.0],
+           [0.5, 0.8, 2.9, 7.5, 19.3, 69.0]
+          ],
+          "r": [92.0, 88.4, 88.3],
+          "fora": [1.4, 2.9, 2.6]
+         }
+        },
+        {
+         "n": 47,
+         "tipo": "escala",
+         "texto": "Propor objetivos de aprendizagem desafiadores aos estudantes, considerando os diferentes níveis cognitivos e dimensões do conhecimento.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [858, 3243, 25796],
+          "p": [
+           [0.1, 0.1, 1.0, 6.4, 15.4, 76.9],
+           [0.2, 0.4, 1.9, 6.2, 18.4, 72.9],
+           [0.3, 0.5, 2.3, 7.3, 19.5, 70.1]
+          ],
+          "r": [92.3, 91.3, 89.6],
+          "fora": [0.9, 0.9, 1.5]
+         },
+         "todos": {
+          "n": [2000, 43559, 114381],
+          "p": [
+           [0.1, 0.3, 1.9, 6.7, 16.5, 74.6],
+           [0.5, 1.0, 3.0, 7.6, 20.6, 67.3],
+           [0.5, 0.9, 3.0, 8.1, 20.7, 66.9]
+          ],
+          "r": [91.1, 87.9, 87.5],
+          "fora": [1.4, 3.4, 3.2]
+         }
+        },
+        {
+         "n": 48,
+         "tipo": "escala",
+         "texto": "Planejar sequências didáticas, articulando diferentes estratégias de ensino, recursos e formas de avaliação coerentes com os objetivos de aprendizagem e objetos de conhecimento.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 2, 5],
+          "p": [0.0, 0.0, 0.0, 0.0, 28.6, 71.4],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [861, 3243, 25871],
+          "p": [
+           [0.1, 0.3, 2.6, 5.9, 16.8, 74.2],
+           [0.3, 0.3, 2.4, 5.8, 18.2, 73.0],
+           [0.3, 0.6, 2.4, 6.9, 18.8, 71.0]
+          ],
+          "r": [91.1, 91.2, 89.8],
+          "fora": [0.6, 0.9, 1.2]
+         },
+         "todos": {
+          "n": [2006, 43700, 114853],
+          "p": [
+           [0.1, 0.4, 2.5, 6.1, 17.7, 73.1],
+           [0.6, 0.9, 3.2, 7.6, 20.6, 67.1],
+           [0.6, 0.9, 3.2, 8.0, 20.5, 66.8]
+          ],
+          "r": [90.8, 87.7, 87.4],
+          "fora": [1.1, 3.1, 2.8]
+         }
+        },
+        {
+         "n": 49,
+         "tipo": "escala",
+         "texto": "Utilizar estratégias e recursos diversificados das Tecnologias da Informação e Comunicação (TICs), de maneira apropriada e contextualizada ao processo de ensino e aprendizagem.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 2, 5],
+          "p": [0.0, 0.0, 0.0, 0.0, 28.6, 71.4],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [853, 3197, 25486],
+          "p": [
+           [1.2, 2.2, 4.5, 12.1, 18.6, 61.4],
+           [1.1, 1.7, 5.2, 11.1, 20.1, 60.9],
+           [1.1, 1.8, 5.3, 11.8, 21.1, 58.9]
+          ],
+          "r": [80.1, 81.0, 80.0],
+          "fora": [1.5, 2.4, 2.6]
+         },
+         "todos": {
+          "n": [1981, 42934, 112509],
+          "p": [
+           [0.9, 1.3, 3.8, 9.6, 19.6, 64.9],
+           [0.8, 1.2, 4.2, 9.2, 21.9, 62.6],
+           [0.9, 1.4, 4.5, 10.2, 22.1, 60.9]
+          ],
+          "r": [84.5, 84.6, 83.0],
+          "fora": [2.3, 4.8, 4.8]
+         }
+        },
+        {
+         "n": 50,
+         "tipo": "escala",
+         "texto": "Dominar os conhecimentos específicos da minha área de formação e saber como ensiná-los.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 2, 5],
+          "p": [0.0, 0.0, 0.0, 0.0, 28.6, 71.4],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [859, 3241, 25881],
+          "p": [
+           [0.3, 0.5, 2.6, 8.1, 22.9, 65.5],
+           [0.4, 0.6, 2.4, 8.5, 23.2, 64.9],
+           [0.3, 0.9, 2.7, 8.9, 22.2, 65.0]
+          ],
+          "r": [88.5, 88.1, 87.2],
+          "fora": [0.8, 1.0, 1.1]
+         },
+         "todos": {
+          "n": [2004, 43990, 115677],
+          "p": [
+           [0.2, 0.5, 2.6, 7.2, 20.7, 68.7],
+           [0.4, 0.9, 2.9, 7.7, 21.0, 67.1],
+           [0.5, 0.9, 3.0, 8.3, 21.3, 66.0]
+          ],
+          "r": [89.4, 88.1, 87.3],
+          "fora": [1.2, 2.4, 2.1]
+         }
+        },
+        {
+         "n": 51,
+         "tipo": "escala",
+         "texto": "Analisar como os estudantes aprendem, em cada faixa etária e etapa de ensino, utilizando estratégias, recursos e materiais adequados e contextualizados a todos os estudantes.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 2, 5],
+          "p": [0.0, 0.0, 0.0, 0.0, 28.6, 71.4],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [861, 3250, 25873],
+          "p": [
+           [0.2, 0.3, 1.7, 5.7, 19.9, 72.1],
+           [0.3, 0.2, 1.8, 7.0, 19.7, 71.0],
+           [0.4, 0.6, 2.4, 7.4, 19.6, 69.7]
+          ],
+          "r": [92.0, 90.6, 89.2],
+          "fora": [0.6, 0.7, 1.2]
+         },
+         "todos": {
+          "n": [2007, 43861, 115229],
+          "p": [
+           [0.2, 0.4, 2.2, 6.2, 18.8, 72.1],
+           [0.5, 0.9, 2.8, 7.3, 20.2, 68.4],
+           [0.5, 0.8, 2.9, 7.7, 20.4, 67.8]
+          ],
+          "r": [91.0, 88.7, 88.2],
+          "fora": [1.0, 2.7, 2.5]
+         }
+        },
+        {
+         "n": 52,
+         "tipo": "escala",
+         "texto": "Utilizar diferentes estratégias e recursos para a aprendizagem dos estudantes do público da educação especial (alunos com deficiência, alunos com transtornos globais do desenvolvimento, alunos com altas habilidades/superdotação).",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 1, 5],
+          "p": [0.0, 0.0, 0.0, 14.3, 14.3, 71.4],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [853, 3225, 25640],
+          "p": [
+           [1.3, 2.3, 5.2, 10.3, 20.3, 60.6],
+           [1.6, 2.5, 5.8, 11.1, 20.8, 58.1],
+           [1.3, 2.1, 5.4, 11.7, 20.4, 59.1]
+          ],
+          "r": [80.9, 79.0, 79.5],
+          "fora": [1.5, 1.5, 2.1]
+         },
+         "todos": {
+          "n": [1978, 43129, 113187],
+          "p": [
+           [1.2, 1.5, 4.1, 10.1, 19.8, 63.3],
+           [1.0, 1.4, 3.9, 9.2, 21.5, 63.0],
+           [1.1, 1.6, 4.5, 10.0, 21.2, 61.7]
+          ],
+          "r": [83.1, 84.5, 82.9],
+          "fora": [2.5, 4.3, 4.2]
+         }
+        },
+        {
+         "n": 53,
+         "tipo": "escala",
+         "texto": "Dominar as informações sobre a estrutura e organização do sistema educacional brasileiro, incluindo suas etapas, modalidades e as políticas a elas associadas.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 1, 5],
+          "p": [0.0, 0.0, 0.0, 14.3, 14.3, 71.4],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [856, 3229, 25647],
+          "p": [
+           [0.1, 0.7, 3.5, 9.0, 22.9, 63.8],
+           [0.4, 0.7, 3.4, 9.3, 23.6, 62.7],
+           [0.3, 0.8, 3.5, 10.7, 23.4, 61.1]
+          ],
+          "r": [86.7, 86.2, 84.6],
+          "fora": [1.2, 1.4, 2.0]
+         },
+         "todos": {
+          "n": [1984, 43203, 113465],
+          "p": [
+           [0.2, 0.6, 3.5, 8.6, 22.3, 64.7],
+           [0.5, 1.1, 3.5, 9.5, 23.4, 62.0],
+           [0.5, 1.0, 3.8, 10.3, 23.7, 60.7]
+          ],
+          "r": [87.0, 85.4, 84.4],
+          "fora": [2.2, 4.2, 4.0]
+         }
+        },
+        {
+         "n": 54,
+         "tipo": "escala",
+         "texto": "Conhecer o aluno surdo, sua cultura, identidade e a utilizar os princípios básicos da Língua Brasileira de Sinais (LIBRAS).",
+         "turma": {
+          "n": 6,
+          "k": [0, 0, 0, 0, 2, 4],
+          "p": [0.0, 0.0, 0.0, 0.0, 33.3, 66.7],
+          "rk": 6,
+          "r": 100.0,
+          "fora": 1
+         },
+         "presenciais": {
+          "n": [846, 3175, 25292],
+          "p": [
+           [1.2, 0.8, 6.3, 12.8, 16.3, 62.6],
+           [2.0, 2.9, 7.3, 11.1, 18.8, 58.0],
+           [2.1, 3.4, 7.1, 12.3, 18.9, 56.2]
+          ],
+          "r": [79.0, 76.8, 75.1],
+          "fora": [2.3, 3.0, 3.4]
+         },
+         "todos": {
+          "n": [1934, 42185, 110639],
+          "p": [
+           [1.4, 1.1, 5.6, 11.5, 18.0, 62.3],
+           [1.9, 2.5, 5.9, 11.1, 20.7, 57.9],
+           [2.1, 2.8, 6.3, 11.5, 20.3, 57.1]
+          ],
+          "r": [80.4, 78.6, 77.3],
+          "fora": [4.6, 6.4, 6.4]
+         }
+        },
+        {
+         "n": 55,
+         "tipo": "escala",
+         "texto": "Trabalhar com o tema das relações étnico-raciais e o ensino de história e cultura afro-brasileira, africana e indígena.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 3, 4],
+          "p": [0.0, 0.0, 0.0, 0.0, 42.9, 57.1],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [859, 3238, 25787],
+          "p": [
+           [0.8, 1.2, 4.0, 9.2, 17.7, 67.2],
+           [0.9, 1.5, 4.8, 9.3, 19.0, 64.5],
+           [0.7, 1.4, 3.8, 8.8, 18.6, 66.7]
+          ],
+          "r": [84.9, 83.6, 85.3],
+          "fora": [0.8, 1.1, 1.5]
+         },
+         "todos": {
+          "n": [1989, 43250, 113951],
+          "p": [
+           [0.9, 1.3, 3.4, 8.5, 18.7, 67.2],
+           [0.9, 1.4, 4.0, 9.0, 20.7, 64.1],
+           [0.8, 1.3, 4.0, 9.1, 20.2, 64.5]
+          ],
+          "r": [85.9, 84.7, 84.8],
+          "fora": [1.9, 4.1, 3.5]
+         }
+        },
+        {
+         "n": 56,
+         "tipo": "escala",
+         "texto": "Realizar a gestão da sala de aula, considerando diferentes aspectos como a organização de espaços físicos, o aproveitamento do tempo, a seleção de materiais e recursos pedagógicos.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 1, 5],
+          "p": [0.0, 0.0, 0.0, 14.3, 14.3, 71.4],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [857, 3247, 25815],
+          "p": [
+           [0.1, 0.6, 2.9, 6.2, 19.8, 70.4],
+           [0.3, 1.0, 2.8, 7.7, 20.0, 68.1],
+           [0.5, 0.9, 3.3, 9.0, 20.2, 66.1]
+          ],
+          "r": [90.2, 88.1, 86.3],
+          "fora": [1.0, 0.8, 1.4]
+         },
+         "todos": {
+          "n": [1995, 43581, 114357],
+          "p": [
+           [0.2, 0.7, 3.0, 6.1, 19.6, 70.4],
+           [0.6, 1.0, 3.3, 7.8, 20.8, 66.5],
+           [0.6, 1.0, 3.4, 8.4, 20.8, 65.8]
+          ],
+          "r": [90.1, 87.3, 86.6],
+          "fora": [1.6, 3.3, 3.2]
+         }
+        },
+        {
+         "n": 57,
+         "tipo": "escala",
+         "texto": "Identificar e desenvolver estratégias pedagógicas preventivas e corretivas para lidar com fenômenos como a indisciplina, o bullying e as diferentes formas de violência escolar.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 2, 5],
+          "p": [0.0, 0.0, 0.0, 0.0, 28.6, 71.4],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [853, 3227, 25783],
+          "p": [
+           [1.3, 1.8, 4.7, 11.1, 20.2, 61.0],
+           [1.5, 1.9, 5.3, 12.2, 20.2, 59.0],
+           [1.3, 2.0, 5.2, 11.4, 20.1, 60.0]
+          ],
+          "r": [81.1, 79.2, 80.1],
+          "fora": [1.5, 1.4, 1.5]
+         },
+         "todos": {
+          "n": [1997, 43572, 114571],
+          "p": [
+           [1.2, 1.1, 3.7, 9.2, 20.3, 64.4],
+           [0.9, 1.3, 3.8, 8.4, 20.7, 64.9],
+           [1.0, 1.4, 4.1, 9.1, 20.6, 63.7]
+          ],
+          "r": [84.8, 85.6, 84.3],
+          "fora": [1.5, 3.3, 3.0]
+         }
+        },
+        {
+         "n": 58,
+         "tipo": "escala",
+         "texto": "Desenvolver estratégias de gestão de sala de aula que busquem manter os alunos interessados e engajados nas atividades pedagógicas, criando um ambiente seguro, organizado e respeitoso.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [861, 3242, 25883],
+          "p": [
+           [0.5, 0.5, 2.2, 8.0, 19.5, 69.3],
+           [0.5, 1.0, 2.9, 8.0, 20.9, 66.6],
+           [0.5, 1.0, 3.3, 9.2, 20.2, 65.9]
+          ],
+          "r": [88.9, 87.6, 86.1],
+          "fora": [0.6, 1.0, 1.1]
+         },
+         "todos": {
+          "n": [2000, 43852, 115285],
+          "p": [
+           [0.3, 0.5, 2.5, 7.0, 19.4, 70.4],
+           [0.6, 1.0, 3.2, 7.5, 20.1, 67.6],
+           [0.6, 1.0, 3.3, 8.2, 20.1, 66.9]
+          ],
+          "r": [89.8, 87.7, 87.0],
+          "fora": [1.4, 2.7, 2.4]
+         }
+        },
+        {
+         "n": 59,
+         "tipo": "escala",
+         "texto": "Monitorar o processo de aprendizagem dos estudantes, por meio de diferentes estratégias, para identificar avanços e necessidades.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [858, 3239, 25831],
+          "p": [
+           [0.1, 0.8, 1.6, 8.0, 18.2, 71.2],
+           [0.4, 0.6, 2.4, 8.4, 19.8, 68.4],
+           [0.4, 0.8, 2.7, 8.5, 20.4, 67.2]
+          ],
+          "r": [89.4, 88.1, 87.6],
+          "fora": [0.9, 1.1, 1.3]
+         },
+         "todos": {
+          "n": [2001, 43775, 115079],
+          "p": [
+           [0.2, 0.5, 1.9, 6.7, 18.9, 71.7],
+           [0.5, 0.9, 3.0, 7.5, 20.6, 67.5],
+           [0.5, 0.9, 3.1, 8.0, 20.7, 66.8]
+          ],
+          "r": [90.7, 88.1, 87.5],
+          "fora": [1.3, 2.9, 2.6]
+         }
+        },
+        {
+         "n": 60,
+         "tipo": "escala",
+         "texto": "Utilizar estratégias e instrumentos de avaliação diversificados, considerando a heterogeneidade dos estudantes (provas, seminários, trabalhos em grupo, portfólio, autoavaliação etc.).",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 1, 6],
+          "p": [0.0, 0.0, 0.0, 0.0, 14.3, 85.7],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [859, 3243, 25823],
+          "p": [
+           [0.1, 0.6, 2.0, 6.5, 17.0, 73.8],
+           [0.2, 0.5, 2.1, 6.1, 18.2, 72.9],
+           [0.3, 0.6, 2.2, 7.0, 18.7, 71.2]
+          ],
+          "r": [90.8, 91.1, 89.9],
+          "fora": [0.8, 0.9, 1.4]
+         },
+         "todos": {
+          "n": [1987, 43314, 113746],
+          "p": [
+           [0.1, 0.7, 2.3, 6.6, 18.7, 71.7],
+           [0.6, 0.9, 3.2, 8.0, 21.1, 66.1],
+           [0.6, 0.9, 3.2, 8.3, 20.9, 66.1]
+          ],
+          "r": [90.4, 87.3, 87.0],
+          "fora": [2.0, 3.9, 3.7]
+         }
+        },
+        {
+         "n": 61,
+         "tipo": "escala",
+         "texto": "Oferecer devolutivas das avaliações compreensíveis aos estudantes, com comentários, explicações e sugestões que os auxiliem a avançar em suas aprendizagens.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 1, 5],
+          "p": [0.0, 0.0, 0.0, 14.3, 14.3, 71.4],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [856, 3234, 25807],
+          "p": [
+           [0.5, 1.3, 2.2, 8.5, 19.0, 68.5],
+           [0.5, 0.9, 3.0, 8.0, 20.2, 67.5],
+           [0.5, 1.0, 3.2, 8.7, 19.9, 66.6]
+          ],
+          "r": [87.5, 87.7, 86.5],
+          "fora": [1.2, 1.2, 1.4]
+         },
+         "todos": {
+          "n": [1989, 43418, 114120],
+          "p": [
+           [0.4, 0.9, 2.8, 8.5, 18.9, 68.6],
+           [0.8, 1.1, 3.5, 8.6, 20.9, 65.2],
+           [0.8, 1.1, 3.6, 9.0, 21.0, 64.6]
+          ],
+          "r": [87.5, 86.1, 85.6],
+          "fora": [1.9, 3.7, 3.4]
+         }
+        },
+        {
+         "n": 62,
+         "tipo": "escala",
+         "texto": "Dominar as informações sobre as avaliações externas, sabendo integrá-las ao planejamento das ações didático-pedagógicas da escola.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 1, 5],
+          "p": [0.0, 0.0, 0.0, 14.3, 14.3, 71.4],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [840, 3198, 25572],
+          "p": [
+           [1.0, 1.4, 4.2, 11.3, 21.1, 61.1],
+           [0.9, 1.4, 4.8, 11.5, 21.3, 60.0],
+           [0.8, 1.4, 4.9, 11.9, 22.5, 58.5]
+          ],
+          "r": [82.1, 81.3, 81.0],
+          "fora": [3.0, 2.3, 2.3]
+         },
+         "todos": {
+          "n": [1967, 43199, 113494],
+          "p": [
+           [0.7, 1.0, 4.0, 9.9, 20.4, 64.1],
+           [0.8, 1.2, 4.0, 9.5, 22.5, 62.0],
+           [0.8, 1.3, 4.3, 10.4, 22.7, 60.6]
+          ],
+          "r": [84.5, 84.5, 83.2],
+          "fora": [3.0, 4.2, 3.9]
+         }
+        },
+        {
+         "n": 63,
+         "tipo": "escala",
+         "texto": "Trabalhar em equipe dialogando sobre minhas práticas pedagógicas, de modo colaborativo e solidário.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 0, 6],
+          "p": [0.0, 0.0, 0.0, 14.3, 0.0, 85.7],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [860, 3237, 25864],
+          "p": [
+           [0.3, 0.3, 1.7, 6.5, 19.1, 72.0],
+           [0.3, 0.6, 2.6, 7.8, 20.0, 68.6],
+           [0.3, 0.7, 2.6, 7.6, 19.2, 69.6]
+          ],
+          "r": [91.0, 88.7, 88.8],
+          "fora": [0.7, 1.1, 1.2]
+         },
+         "todos": {
+          "n": [1994, 43514, 114431],
+          "p": [
+           [0.4, 0.5, 2.0, 6.7, 18.7, 71.7],
+           [0.8, 1.0, 3.3, 7.4, 19.8, 67.7],
+           [0.7, 1.0, 3.2, 7.7, 19.5, 67.8]
+          ],
+          "r": [90.4, 87.4, 87.4],
+          "fora": [1.7, 3.5, 3.1]
+         }
+        },
+        {
+         "n": 64,
+         "tipo": "escala",
+         "texto": "Refletir permanentemente sobre a minha prática pedagógica, revisando-a e readequando-a sempre que necessário.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 2, 5],
+          "p": [0.0, 0.0, 0.0, 0.0, 28.6, 71.4],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [860, 3241, 25873],
+          "p": [
+           [0.2, 0.1, 1.0, 3.6, 14.9, 80.1],
+           [0.3, 0.2, 1.3, 4.4, 16.5, 77.2],
+           [0.2, 0.4, 1.7, 5.5, 16.6, 75.5]
+          ],
+          "r": [95.0, 93.8, 92.1],
+          "fora": [0.7, 1.0, 1.2]
+         },
+         "todos": {
+          "n": [2001, 43818, 115183],
+          "p": [
+           [0.3, 0.3, 1.3, 4.6, 16.0, 77.4],
+           [0.5, 0.7, 2.5, 6.6, 19.0, 70.7],
+           [0.4, 0.7, 2.6, 6.6, 18.7, 71.0]
+          ],
+          "r": [93.4, 89.7, 89.7],
+          "fora": [1.3, 2.8, 2.5]
+         }
+        },
+        {
+         "n": 65,
+         "tipo": "escala",
+         "texto": "Reconhecer a importância de participar da comunidade escolar de maneira propositiva, respeitando as decisões tomadas nas instâncias colegiadas, colaborando para a melhoria da escola como um todo.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 1, 0, 6],
+          "p": [0.0, 0.0, 0.0, 14.3, 0.0, 85.7],
+          "rk": 6,
+          "r": 85.7,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [860, 3236, 25857],
+          "p": [
+           [0.1, 0.2, 1.3, 4.1, 16.4, 77.9],
+           [0.2, 0.2, 1.5, 4.7, 17.4, 75.9],
+           [0.3, 0.4, 1.8, 5.8, 17.1, 74.6]
+          ],
+          "r": [94.3, 93.4, 91.8],
+          "fora": [0.7, 1.2, 1.2]
+         },
+         "todos": {
+          "n": [2007, 43842, 115279],
+          "p": [
+           [0.3, 0.3, 1.4, 5.2, 16.5, 76.2],
+           [0.4, 0.7, 2.5, 6.3, 18.8, 71.2],
+           [0.4, 0.7, 2.4, 6.4, 18.6, 71.5]
+          ],
+          "r": [92.7, 90.0, 90.1],
+          "fora": [1.0, 2.8, 2.4]
+         }
+        },
+        {
+         "n": 66,
+         "tipo": "escala",
+         "texto": "Interagir com as famílias, respeitando as suas culturas e múltiplas formas de organização, visando a melhoria da aprendizagem de todos os estudantes.",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 0, 7],
+          "p": [0.0, 0.0, 0.0, 0.0, 0.0, 100.0],
+          "rk": 7,
+          "r": 100.0,
+          "fora": 0
+         },
+         "presenciais": {
+          "n": [857, 3228, 25806],
+          "p": [
+           [0.4, 0.2, 2.0, 5.4, 15.6, 76.4],
+           [0.5, 0.6, 2.0, 5.7, 16.2, 75.1],
+           [0.4, 0.7, 2.0, 6.0, 16.6, 74.3]
+          ],
+          "r": [92.1, 91.3, 91.0],
+          "fora": [1.0, 1.4, 1.4]
+         },
+         "todos": {
+          "n": [1996, 43698, 115066],
+          "p": [
+           [0.4, 0.3, 2.1, 5.5, 16.1, 75.8],
+           [0.5, 0.8, 2.7, 6.3, 17.9, 71.8],
+           [0.5, 0.8, 2.5, 6.3, 17.8, 72.1]
+          ],
+          "r": [91.8, 89.7, 89.9],
+          "fora": [1.6, 3.1, 2.6]
+         }
+        }
+       ]
+      },
+      {
+       "titulo": "De 0 a 10",
+       "perguntas": [
+        {
+         "n": 68,
+         "tipo": "nota",
+         "texto": "Em uma escala de 0 a 10, o quanto você recomendaria o seu curso para um amigo ou colega?",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 4],
+          "p": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 14.3, 0.0, 14.3, 14.3, 57.1],
+          "r": 9.0
+         },
+         "presenciais": {
+          "n": [866, 3274, 26179],
+          "p": [
+           [0.5, 0.1, 0.6, 0.2, 0.5, 0.7, 2.2, 4.0, 9.0, 12.2, 70.0],
+           [0.2, 0.2, 0.4, 0.3, 0.4, 1.0, 2.0, 4.9, 11.1, 12.2, 67.2],
+           [0.2, 0.2, 0.4, 0.6, 0.7, 2.2, 2.3, 5.4, 11.9, 12.1, 64.1]
+          ],
+          "r": [9.3, 9.3, 9.1]
+         },
+         "todos": {
+          "n": [2028, 45080, 118138],
+          "p": [
+           [0.5, 0.1, 0.3, 0.5, 0.7, 1.9, 2.4, 3.9, 11.6, 12.4, 65.5],
+           [0.5, 0.4, 0.5, 0.8, 1.2, 3.3, 2.9, 5.8, 13.5, 12.5, 58.6],
+           [0.4, 0.3, 0.5, 0.7, 1.1, 3.2, 2.9, 5.9, 13.4, 12.2, 59.5]
+          ],
+          "r": [9.2, 8.9, 8.9]
+         }
+        },
+        {
+         "n": 69,
+         "tipo": "nota",
+         "texto": "Em uma escala de 0 a 10, o quanto você recomendaria a sua Instituição de Educação Superior para um amigo ou colega?",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 1, 0, 0, 0, 0, 0, 2, 1, 3],
+          "p": [0.0, 0.0, 14.3, 0.0, 0.0, 0.0, 0.0, 0.0, 28.6, 14.3, 42.9],
+          "r": 8.1
+         },
+         "presenciais": {
+          "n": [866, 3274, 26179],
+          "p": [
+           [0.5, 0.1, 0.1, 0.1, 0.5, 1.2, 1.5, 2.8, 8.0, 9.6, 75.8],
+           [0.4, 0.2, 0.3, 0.4, 0.5, 1.7, 1.7, 3.8, 8.8, 9.7, 72.5],
+           [0.7, 0.4, 0.6, 0.9, 1.1, 2.9, 2.7, 5.5, 10.7, 11.5, 63.0]
+          ],
+          "r": [9.4, 9.3, 9.0]
+         },
+         "todos": {
+          "n": [2028, 45078, 118134],
+          "p": [
+           [0.7, 0.2, 0.4, 0.9, 0.7, 1.9, 2.6, 4.8, 9.2, 11.3, 67.3],
+           [1.5, 0.8, 1.1, 1.4, 1.7, 4.7, 3.5, 7.1, 13.6, 13.0, 51.6],
+           [1.3, 0.7, 1.0, 1.3, 1.7, 4.5, 3.6, 7.0, 13.3, 12.6, 53.1]
+          ],
+          "r": [9.1, 8.5, 8.6]
+         }
+        }
+       ]
+      },
+      {
+       "titulo": "Depois do curso",
+       "perguntas": [
+        {
+         "n": 18,
+         "tipo": "letra",
+         "texto": "Você pretende exercer o magistério após o término do curso?",
+         "turma": {
+          "n": 7,
+          "k": [6, 1, 0, 0],
+          "p": [85.7, 14.3, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Sim, como atuação profissional principal",
+          "Sim, mas esta não será a minha atuação profissional principal",
+          "Não",
+          "Ainda não decidi"
+         ],
+         "presenciais": {
+          "n": [866, 3274, 26180],
+          "p": [
+           [76.6, 6.1, 6.2, 11.1],
+           [72.8, 6.7, 6.4, 14.1],
+           [73.6, 9.1, 3.0, 14.2]
+          ]
+         },
+         "todos": {
+          "n": [2028, 45089, 118155],
+          "p": [
+           [73.1, 6.6, 5.9, 14.5],
+           [72.8, 7.0, 4.1, 16.1],
+           [72.4, 7.6, 3.2, 16.7]
+          ]
+         }
+        },
+        {
+         "n": 19,
+         "tipo": "letra",
+         "texto": "Onde você pretende atuar daqui a cinco anos?",
+         "turma": {
+          "n": 7,
+          "k": [3, 2, 1, 1, 0],
+          "p": [42.9, 28.6, 14.3, 14.3, 0.0]
+         },
+         "opcoes": [
+          "Em escola pública, como professor",
+          "Em escola privada, como professor",
+          "Em escola/instituição pública, na gestão educacional",
+          "Em escola/instituição privada, na gestão educacional",
+          "Em outro campo de atuação profissional não vinculado à educação"
+         ],
+         "presenciais": {
+          "n": [866, 3274, 26180],
+          "p": [
+           [68.1, 5.7, 17.3, 4.2, 4.7],
+           [70.7, 4.1, 16.7, 3.1, 5.4],
+           [70.0, 3.3, 18.2, 2.5, 6.1]
+          ]
+         },
+         "todos": {
+          "n": [2028, 45089, 118155],
+          "p": [
+           [69.5, 6.6, 14.7, 4.4, 4.8],
+           [73.7, 4.1, 14.7, 3.0, 4.6],
+           [72.3, 4.3, 15.4, 3.1, 4.9]
+          ]
+         }
+        },
+        {
+         "n": 70,
+         "tipo": "letra",
+         "texto": "Qual o seu interesse em participar da Prova Nacional Docente – 2025?",
+         "turma": {
+          "n": 7,
+          "k": [4, 0, 0, 0, 0, 3],
+          "p": [57.1, 0.0, 0.0, 0.0, 0.0, 42.9]
+         },
+         "opcoes": [
+          "Quero ser professor da rede pública",
+          "Sou professor da rede pública e quero ampliar a carga horária na mesma rede de ensino",
+          "Sou professor da rede pública e quero complementar a carga horária de trabalho em outra rede de ensino",
+          "Sou professor da rede pública e quero atuar em rede de ensino de outro estado/município",
+          "Sou professor temporário e quero ser professor efetivo",
+          "Não pretendo usar os resultados do Enade das Licenciaturas para a Prova Nacional Docente"
+         ],
+         "presenciais": {
+          "n": [866, 3274, 26179],
+          "p": [
+           [85.0, 3.5, 1.2, 1.3, 3.3, 5.8],
+           [83.7, 2.5, 0.9, 1.0, 5.4, 6.5],
+           [88.7, 1.7, 0.6, 0.8, 3.4, 4.9]
+          ]
+         },
+         "todos": {
+          "n": [2028, 45078, 118137],
+          "p": [
+           [81.1, 4.0, 1.3, 1.1, 5.0, 7.4],
+           [72.8, 5.4, 2.0, 1.8, 10.7, 7.3],
+           [79.5, 3.7, 1.5, 1.3, 7.1, 7.0]
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "prova",
+     "blocos": [
+      {
+       "titulo": null,
+       "perguntas": [
+        {
+         "n": 1,
+         "tipo": "letra",
+         "texto": "Qual foi o tempo gasto por você para concluir a prova?",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 1, 6, 0],
+          "p": [0.0, 0.0, 14.3, 85.7, 0.0]
+         },
+         "opcoes": [
+          "Menos de uma hora",
+          "Entre uma e duas horas",
+          "Entre duas e três horas",
+          "Entre três e quatro horas",
+          "Cinco horas e trinta minutos, e não consegui terminar"
+         ],
+         "presenciais": {
+          "n": [789, 2917, 22669],
+          "p": [
+           [0.1, 2.9, 21.8, 66.5, 8.6],
+           [0.7, 4.5, 23.7, 63.4, 7.7],
+           [0.9, 2.6, 15.5, 67.0, 14.0]
+          ]
+         },
+         "todos": {
+          "n": [1739, 33970, 92435],
+          "p": [
+           [0.5, 3.7, 25.3, 61.4, 9.1],
+           [1.0, 4.1, 22.0, 60.7, 12.3],
+           [1.0, 3.4, 18.9, 63.0, 13.8]
+          ]
+         },
+         "nota": "Não havia alternativa para quem terminou entre 4 horas e 5 horas e 30 minutos."
+        },
+        {
+         "n": 2,
+         "tipo": "letra",
+         "texto": "Em relação ao tempo total de aplicação, você considera que a prova foi:",
+         "turma": {
+          "n": 7,
+          "k": [3, 2, 2, 0, 0],
+          "p": [42.9, 28.6, 28.6, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Muito longa",
+          "Longa",
+          "Adequada",
+          "Curta",
+          "Muito curta"
+         ],
+         "presenciais": {
+          "n": [792, 2935, 22814],
+          "p": [
+           [38.9, 22.6, 35.6, 2.3, 0.6],
+           [34.7, 25.7, 37.2, 2.0, 0.5],
+           [31.1, 22.8, 41.4, 3.4, 1.3]
+          ]
+         },
+         "todos": {
+          "n": [1752, 34221, 93193],
+          "p": [
+           [38.1, 24.9, 34.7, 1.5, 0.7],
+           [35.7, 23.0, 38.0, 2.3, 1.0],
+           [34.0, 22.8, 39.4, 2.7, 1.1]
+          ]
+         }
+        },
+        {
+         "n": 3,
+         "tipo": "letra",
+         "texto": "As informações/instruções fornecidas para a resolução das questões foram suficientes para resolvê-las?",
+         "turma": {
+          "n": 7,
+          "k": [3, 1, 3, 0, 0],
+          "p": [42.9, 14.3, 42.9, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Sim, até excessivas",
+          "Sim, em todas elas",
+          "Sim, na maioria delas",
+          "Sim, somente em algumas",
+          "Não, em nenhuma delas"
+         ],
+         "presenciais": {
+          "n": [790, 2934, 22820],
+          "p": [
+           [12.4, 33.9, 44.2, 8.9, 0.6],
+           [9.7, 35.0, 45.1, 9.4, 0.8],
+           [9.8, 32.6, 44.6, 11.9, 1.0]
+          ]
+         },
+         "todos": {
+          "n": [1752, 34241, 93182],
+          "p": [
+           [11.8, 34.2, 42.2, 10.7, 1.0],
+           [10.6, 33.2, 41.6, 13.4, 1.2],
+           [10.1, 32.1, 42.2, 14.5, 1.2]
+          ]
+         }
+        },
+        {
+         "n": 4,
+         "tipo": "letra",
+         "texto": "Você se deparou com alguma dificuldade ao responder à prova? Qual?",
+         "turma": {
+          "n": 7,
+          "k": [2, 1, 0, 0, 4],
+          "p": [28.6, 14.3, 0.0, 0.0, 57.1]
+         },
+         "opcoes": [
+          "Desconhecimento do conteúdo",
+          "Forma diferente de abordagem do conteúdo",
+          "Espaço insuficiente para responder às questões",
+          "Falta de motivação para fazer a prova",
+          "Não tive qualquer tipo de dificuldade para responder à prova"
+         ],
+         "presenciais": {
+          "n": [786, 2921, 22712],
+          "p": [
+           [12.5, 39.6, 1.8, 12.1, 34.1],
+           [12.2, 40.7, 2.0, 13.1, 32.1],
+           [11.7, 42.5, 2.2, 12.6, 31.1]
+          ]
+         },
+         "todos": {
+          "n": [1746, 34020, 92535],
+          "p": [
+           [11.7, 41.1, 1.7, 12.4, 33.0],
+           [13.9, 43.5, 2.0, 10.7, 29.9],
+           [13.4, 44.7, 2.1, 10.4, 29.4]
+          ]
+         }
+        },
+        {
+         "n": 5,
+         "tipo": "letra",
+         "texto": "Considerando apenas as questões objetivas da prova, você percebeu que:",
+         "turma": {
+          "n": 7,
+          "k": [0, 0, 2, 3, 2],
+          "p": [0.0, 0.0, 28.6, 42.9, 28.6]
+         },
+         "opcoes": [
+          "Não estudou ainda a maioria desses conteúdos",
+          "Estudou alguns desses conteúdos, mas não os aprendeu",
+          "Estudou a maioria desses conteúdos, mas não os aprendeu",
+          "Estudou e aprendeu muitos desses conteúdos",
+          "Estudou e aprendeu todos esses conteúdos"
+         ],
+         "presenciais": {
+          "n": [790, 2924, 22743],
+          "p": [
+           [3.4, 7.7, 10.4, 63.3, 15.2],
+           [4.2, 6.7, 10.9, 66.1, 12.1],
+           [4.4, 9.1, 12.5, 65.0, 8.9]
+          ]
+         },
+         "todos": {
+          "n": [1746, 34101, 92834],
+          "p": [
+           [5.3, 11.2, 13.2, 58.2, 12.0],
+           [8.6, 14.9, 15.7, 54.5, 6.4],
+           [8.0, 15.0, 15.6, 54.8, 6.6]
+          ]
+         }
+        },
+        {
+         "n": 6,
+         "tipo": "letra",
+         "texto": "Qual o grau de dificuldade das questões de Formação Geral Docente?",
+         "turma": {
+          "n": 7,
+          "k": [0, 1, 5, 1, 0],
+          "p": [0.0, 14.3, 71.4, 14.3, 0.0]
+         },
+         "opcoes": [
+          "Muito fácil",
+          "Fácil",
+          "Médio",
+          "Difícil",
+          "Muito difícil"
+         ],
+         "presenciais": {
+          "n": [790, 2924, 22668],
+          "p": [
+           [1.1, 10.4, 63.5, 21.8, 3.2],
+           [1.3, 9.6, 62.6, 23.3, 3.1],
+           [1.4, 8.6, 63.8, 23.0, 3.2]
+          ]
+         },
+         "todos": {
+          "n": [1746, 34066, 92697],
+          "p": [
+           [1.6, 7.0, 58.9, 28.1, 4.3],
+           [1.4, 5.2, 58.2, 30.6, 4.6],
+           [1.4, 5.6, 59.0, 29.5, 4.5]
+          ]
+         }
+        },
+        {
+         "n": 7,
+         "tipo": "letra",
+         "texto": "Os enunciados das questões de Formação Geral Docente estavam compreensíveis e objetivos?",
+         "turma": {
+          "n": 7,
+          "k": [1, 5, 1, 0, 0],
+          "p": [14.3, 71.4, 14.3, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Sim, todos",
+          "Sim, a maioria",
+          "Apenas cerca da metade",
+          "Poucos",
+          "Não, nenhum"
+         ],
+         "presenciais": {
+          "n": [791, 2934, 22812],
+          "p": [
+           [23.3, 58.2, 11.8, 6.7, 0.1],
+           [21.5, 58.2, 13.2, 6.6, 0.4],
+           [21.5, 55.4, 15.1, 7.4, 0.6]
+          ]
+         },
+         "todos": {
+          "n": [1745, 34245, 93201],
+          "p": [
+           [25.1, 53.2, 11.8, 9.6, 0.3],
+           [22.9, 52.0, 14.9, 9.4, 0.8],
+           [21.8, 51.9, 15.9, 9.7, 0.7]
+          ]
+         }
+        },
+        {
+         "n": 8,
+         "tipo": "letra",
+         "texto": "Qual o grau de dificuldade das questões do Componente Específico da Área?",
+         "turma": {
+          "n": 7,
+          "k": [0, 1, 6, 0, 0],
+          "p": [0.0, 14.3, 85.7, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Muito fácil",
+          "Fácil",
+          "Médio",
+          "Difícil",
+          "Muito difícil"
+         ],
+         "presenciais": {
+          "n": [794, 2933, 22796],
+          "p": [
+           [1.0, 14.0, 66.0, 17.9, 1.1],
+           [1.3, 12.8, 65.1, 19.1, 1.8],
+           [1.4, 10.5, 67.9, 18.2, 2.0]
+          ]
+         },
+         "todos": {
+          "n": [1750, 34231, 93137],
+          "p": [
+           [1.1, 10.4, 62.6, 23.8, 2.1],
+           [1.2, 6.7, 64.1, 25.0, 3.0],
+           [1.2, 6.9, 64.9, 24.1, 2.9]
+          ]
+         }
+        },
+        {
+         "n": 9,
+         "tipo": "letra",
+         "texto": "Os enunciados das questões do Componente Específico da Área estavam compreensíveis e objetivos?",
+         "turma": {
+          "n": 7,
+          "k": [1, 6, 0, 0, 0],
+          "p": [14.3, 85.7, 0.0, 0.0, 0.0]
+         },
+         "opcoes": [
+          "Sim, todos",
+          "Sim, a maioria",
+          "Apenas cerca da metade",
+          "Poucos",
+          "Não, nenhum"
+         ],
+         "presenciais": {
+          "n": [797, 2944, 22860],
+          "p": [
+           [24.5, 59.7, 10.7, 4.6, 0.5],
+           [20.6, 60.8, 12.3, 5.6, 0.7],
+           [20.4, 57.8, 14.2, 6.9, 0.6]
+          ]
+         },
+         "todos": {
+          "n": [1760, 34338, 93442],
+          "p": [
+           [25.1, 55.5, 11.3, 7.6, 0.6],
+           [21.6, 54.3, 14.5, 8.8, 0.8],
+           [20.4, 54.2, 15.5, 9.2, 0.8]
+          ]
+         }
+        }
+       ]
+      }
+     ],
+     "responderam": {
+      "turma": 7,
+      "presenciais": [798, 2954, 22950],
+      "todos": [1765, 34456, 93808]
+     }
+    }
+   ]
+  }
+ }
+}

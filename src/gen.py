@@ -76,6 +76,8 @@ RESULTADOS = json.load(io.open("resultados.json", encoding="utf-8")) if os.path.
 CONCORRENTES = json.load(io.open("concorrentes.json", encoding="utf-8")) if os.path.exists("concorrentes.json") else {"blocos": []}
 
 PROVA_TURMA = json.load(io.open("prova_turma.json", encoding="utf-8")) if os.path.exists("prova_turma.json") else {}
+QUESTIONARIOS = json.load(io.open("questionarios.json", encoding="utf-8")) if os.path.exists("questionarios.json") else {}
+RELATORIOS = json.load(io.open("relatorios.json", encoding="utf-8")) if os.path.exists("relatorios.json") else {"cursos": {}}
 tpl = io.open("template.html", encoding="utf-8").read()
 html = tpl.replace("/*__PORT__*/", json.dumps(PORT, ensure_ascii=False)) \
           .replace("/*__EDITAIS__*/", json.dumps(EDITAIS, ensure_ascii=False)) \
@@ -83,6 +85,8 @@ html = tpl.replace("/*__PORT__*/", json.dumps(PORT, ensure_ascii=False)) \
           .replace("/*__ATOS__*/", json.dumps(ATOS, ensure_ascii=False)) \
           .replace("/*__RESULTADOS__*/", json.dumps(RESULTADOS, ensure_ascii=False)) \
           .replace("/*__CONCORRENTES__*/", json.dumps(CONCORRENTES, ensure_ascii=False)) \
-          .replace("/*__PROVA_TURMA__*/", json.dumps(PROVA_TURMA, ensure_ascii=False))
+          .replace("/*__PROVA_TURMA__*/", json.dumps(PROVA_TURMA, ensure_ascii=False)) \
+          .replace("/*__QUESTIONARIOS__*/", json.dumps(QUESTIONARIOS, ensure_ascii=False)) \
+          .replace("/*__RELATORIOS__*/", json.dumps(RELATORIOS, ensure_ascii=False))
 io.open("../index.html", "w", encoding="utf-8", newline="\n").write(html)
 print("OK -> ../index.html", len(html), "bytes")
