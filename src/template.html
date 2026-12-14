@@ -338,6 +338,8 @@
   .tp-troca button{font-size:13.5px;padding:8px 14px}
   .tp-anos{margin:0 0 10px}
   .tp-como{font-size:14px;margin:0 0 12px;line-height:1.55}
+  .tp-porque{font-size:14px;line-height:1.55;margin:0 0 12px;padding:10px 14px;background:var(--surface2);border-left:4px solid var(--teal);border-radius:8px}
+  .tp-corpo .tp-porque{font-size:13.5px;margin:10px 0}
   .tp-olhar{padding:4px 16px 14px;margin:0 0 6px}
   .tp-olhar h4{font-family:var(--font-d);font-size:14.5px;color:var(--accent);margin:12px 0 4px}
   .tp-olhar ul{margin:0;padding-left:18px}
@@ -1465,6 +1467,7 @@ function tpCelulas(x){  // turma, RS, Brasil e comparação de um grupo de quest
 }
 function tpNum(n,vale){return '<button type="button" class="tp-n'+(vale?'':' fora')+'" data-tq="'+n+'" title="Ver a questão '+n+(vale?'':' (não conta na nota)')+'">'+n+'</button>';}
 function tpAcertou(k,n){return k?'<b>'+k+' de '+n+'</b> alunos da turma '+(k===1?'acertou':'acertaram'):'<b>Nenhum</b> dos '+n+' alunos da turma acertou';}
+function tpCadernos(p){return 'havia '+p.cadernos+' cadernos diferentes, e cada aluno recebeu um só, com '+p.por_caderno+' das '+p.questoes+' questões objetivas.';}
 function tpNaoConta(q){return q.classe==='fora da nota'||q.classe==='anulada';}
 function tpBotoes(){
   if(!tpAnos(curCourse).length) return '';
@@ -1480,6 +1483,11 @@ function tpTela(){
   var m=d.modalidade, cursos='cursos '+m.nome+' de '+esc(d.curso);
   h+='<p class="tp-como">Como a turma foi em cada assunto e em cada questão, ao lado dos alunos do RS e do Brasil. As contas são feitas com os microdados do Inep, que trazem as respostas de cada aluno, sem nome. <b>Clique numa questão para abrir o enunciado</b>, o gabarito e o que a turma marcou.</p>';
   if(m.pct_fora>=1) h+='<p class="tp-como">A comparação é só com os '+cursos+', como o nosso: '+tpPct(m.pct_fora)+' dos alunos da área que fizeram a prova no país são de cursos '+esc(m.outra)+' e ficam fora desta conta (no Conceito Enade, o Inep conta todos os cursos).</p>';
+  if(p.cadernos>1){
+    var ex=d.atras[0]||d.melhor[0], faixa=p.min_alunos===p.max_alunos?p.max_alunos:'de '+p.min_alunos+' a '+p.max_alunos;
+    h+='<p class="tp-porque"><b>Por que o número de alunos muda de uma questão para outra'+(d.participantes>p.max_alunos?' e não chega aos '+d.participantes+' que fizeram a prova':'')+'?</b> Porque a prova não foi igual para todos: '+tpCadernos(p)+' Por isso, cada questão foi respondida só por uma parte da turma, '+faixa+' alunos.'+
+      (ex?' Nos assuntos, o número é de respostas, e não de alunos: “'+ex.acertos+' de '+ex.respostas+'” são '+ex.acertos+' acertos em '+ex.respostas+' respostas da turma.':'')+'</p>';
+  }
   var li=function(a){return '<li><b>'+esc(a.nome)+'</b>: '+a.acertos+' de '+a.respostas+' ('+tpPct(a.turma)+'); alunos do Brasil, nas mesmas questões, '+tpPct(a.brasil)+(a.sinal_forte?' <span class="x">sinal mais forte</span>':'')+'</li>';};
   if(d.atras.length||d.melhor.length) h+='<div class="card tp-olhar">'+
     (d.atras.length?'<h4>Onde a turma mais ficou atrás do Brasil</h4><ul>'+d.atras.map(li).join('')+'</ul>':'')+
@@ -1509,7 +1517,7 @@ function tpTela(){
   });
   h+='</tbody></table>';
 
-  h+='<h3 class="tp-h">Questão por questão</h3><p class="note" style="margin:0 0 8px">A prova teve '+p.questoes+' questões objetivas, em '+p.cadernos+' cadernos de '+p.por_caderno+', e cada aluno fez um caderno. Por isso, cada questão foi respondida por '+p.min_alunos+' a '+p.max_alunos+' alunos da turma. Uma questão só é marcada como acima ou abaixo quando uma diferença desse tamanho seria rara numa turma igual ao Brasil (menos de 5 em 100). “Sem diferença clara” não quer dizer igual ao Brasil: com tão poucos alunos, só diferenças muito grandes são marcadas.</p>'+
+  h+='<h3 class="tp-h">Questão por questão</h3><p class="note" style="margin:0 0 8px">A prova teve '+p.questoes+' questões objetivas, em '+p.cadernos+' cadernos de '+p.por_caderno+', e cada aluno fez um caderno. Por isso, cada questão foi respondida por '+p.min_alunos+' a '+p.max_alunos+(d.participantes>p.max_alunos?' dos '+d.participantes:'')+' alunos da turma. Uma questão só é marcada como acima ou abaixo quando uma diferença desse tamanho seria rara numa turma igual ao Brasil (menos de 5 em 100). “Sem diferença clara” não quer dizer igual ao Brasil: com tão poucos alunos, só diferenças muito grandes são marcadas.</p>'+
     '<p class="note" style="margin:0 0 8px">A turma acertou menos que os alunos do Brasil em '+d.questoes_menos+' questões e mais em '+d.questoes_mais+'.'+
     (d.mesma_errada.length?' <b>Metade ou mais de quem respondeu marcou a mesma alternativa errada</b> nestas:<br>'+d.mesma_errada.map(function(n){return tpNum(n,true);}).join(''):'')+'</p>'+
     '<table class="nt-tbl tp-tbl"><thead><tr><th class="n">Nº</th><th>Questão</th><th class="n">Turma</th><th class="n tp-rs">RS</th><th class="n">Brasil</th><th>Comparação</th></tr></thead><tbody>';
@@ -1543,7 +1551,7 @@ function tpJanela(){
   j=document.createElement('dialog'); j.id='tp-jan'; j.setAttribute('aria-labelledby','tp-t');
   j.innerHTML='<div class="tp-topo"><div><h3 id="tp-t"></h3><div class="as" id="tp-a"></div></div><div class="tp-nav">'+
     '<button type="button" class="tp-bt" id="tp-ant">‹ Anterior</button><button type="button" class="tp-bt" id="tp-prox">Próxima ›</button><button type="button" class="tp-bt" id="tp-x">Fechar ✕</button></div></div>'+
-    '<div class="tp-corpo"><p id="tp-r"></p><div class="tp-img" id="tp-i"></div><p class="note tp-dica">Toque na questão para ampliar ou reduzir.</p><table class="nt-tbl" id="tp-m"></table><p class="note" id="tp-f"></p></div>';
+    '<div class="tp-corpo"><p id="tp-r"></p><p class="tp-porque" id="tp-p"></p><div class="tp-img" id="tp-i"></div><p class="note tp-dica">Toque na questão para ampliar ou reduzir.</p><table class="nt-tbl" id="tp-m"></table><p class="note" id="tp-f"></p></div>';
   document.body.appendChild(j);
   document.getElementById('tp-ant').onclick=function(){tpVai(-1);};
   document.getElementById('tp-prox').onclick=function(){tpVai(1);};
@@ -1566,7 +1574,7 @@ function tpAbre(n){
   var j=tpJanela(), el=function(i){return document.getElementById(i);}, parte, q=null, k=-1;
   if(n==='disc'){
     el('tp-t').textContent='Questão discursiva'; el('tp-a').textContent=d.discursiva.nota;
-    el('tp-r').hidden=true; el('tp-m').hidden=true;
+    el('tp-r').hidden=true; el('tp-p').hidden=true; el('tp-m').hidden=true;
     el('tp-f').innerHTML='Na prova: página '+d.discursiva.pagina+' do caderno (<a href="'+esc(d.discursiva.link)+'" target="_blank" rel="noopener">abrir no site do Inep</a>).';
     tpImagem(d.discursiva.imagem,'Questão discursiva, como saiu na prova',d.discursiva.link);
   } else {
@@ -1577,9 +1585,11 @@ function tpAbre(n){
     el('tp-r').hidden=el('tp-m').hidden=false;
     el('tp-r').innerHTML=q.classe==='anulada'?'Questão <b>anulada</b> pelo Inep no gabarito definitivo: não conta para ninguém.':
       tpAcertou(q.acertos,q.respostas)+' ('+tpPct(q.turma)+') · RS '+tpPct(q.rs)+' · Brasil '+tpPct(q.brasil)+' '+tpSelo(q.classe)+(q.classe==='fora da nota'?' O Inep não contou esta questão na nota.':'');
-    var L=['A','B','C','D'], nt=q.marcas_turma.reduce(function(a,b){return a+b;},0), cl=function(l){return l===q.gabarito?' class="certa"':'';};
+    var L=['A','B','C','D'], nt=q.marcas_turma.reduce(function(a,b){return a+b;},0), parcial=d.prova.cadernos>1&&d.participantes>nt, cl=function(l){return l===q.gabarito?' class="certa"':'';};
+    el('tp-p').hidden=!parcial;
+    el('tp-p').innerHTML='<b>Por que '+nt+(nt===1?' aluno':' alunos')+', e não os '+d.participantes+' que fizeram a prova?</b> A prova não foi igual para todos: '+tpCadernos(d.prova)+' Esta questão não estava em todos os cadernos.';
     el('tp-m').innerHTML='<thead><tr><th>O que marcaram</th>'+L.map(function(l){return '<th'+cl(l)+'>'+l+(l===q.gabarito?' ✓ certa':'')+'</th>';}).join('')+'<th>em branco ou mais de uma</th></tr></thead><tbody>'+
-      '<tr><td>Turma ('+nt+(nt===1?' aluno':' alunos')+')</td>'+L.map(function(l,i){return '<td'+cl(l)+'>'+q.marcas_turma[i]+'</td>';}).join('')+'<td>'+q.marcas_turma[4]+'</td></tr>'+
+      '<tr><td>Turma ('+nt+(parcial?' dos '+d.participantes+' alunos':nt===1?' aluno':' alunos')+')</td>'+L.map(function(l,i){return '<td'+cl(l)+'>'+q.marcas_turma[i]+'</td>';}).join('')+'<td>'+q.marcas_turma[4]+'</td></tr>'+
       '<tr><td>Brasil</td>'+L.map(function(l,i){return '<td'+cl(l)+'>'+tpPct(q.marcas_brasil[i])+'</td>';}).join('')+'<td>'+q.marcas_brasil[4].toFixed(1).replace('.',',')+'%</td></tr></tbody>';
     el('tp-f').innerHTML=esc(q.competencia)+'. Habilidade: '+esc(q.habilidade)+'.<br>Na prova: caderno '+esc(q.caderno)+', questão '+q.posicao+', página '+q.pagina+' (<a href="'+esc(q.link)+'" target="_blank" rel="noopener">abrir o caderno no site do Inep</a>). Código Inep '+esc(q.codigo)+'.';
     tpImagem(q.imagem,'Questão '+q.n+', como saiu na prova',q.link);
