@@ -332,6 +332,75 @@
   .hab-i{font-size:13.5px;color:var(--ink);line-height:1.5;margin:4px 0}
   .hab-fonte{font-size:11.5px;color:var(--muted);margin-top:6px}
   @media (max-width:560px){.lei-item{grid-template-columns:1fr auto}.lei-d{grid-column:1/-1}.nt-tbl{font-size:12px}.nt-tbl th,.nt-tbl td{padding:5px 7px}}
+/* prova-turma: início */
+  /* aba Provas e gabaritos › Nossa turma na prova */
+  .tp-troca{margin:14px 0 0}
+  .tp-troca button{font-size:13.5px;padding:8px 14px}
+  .tp-anos{margin:0 0 10px}
+  .tp-como{font-size:14px;margin:0 0 12px;line-height:1.55}
+  .tp-olhar{padding:4px 16px 14px;margin:0 0 6px}
+  .tp-olhar h4{font-family:var(--font-d);font-size:14.5px;color:var(--accent);margin:12px 0 4px}
+  .tp-olhar ul{margin:0;padding-left:18px}
+  .tp-olhar li{margin:4px 0;line-height:1.45}
+  .tp-olhar .x{font-size:12px;font-weight:700;white-space:nowrap;color:var(--accent);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+  .tp-olhar .note{margin:10px 0 0}
+  .tp-h{font-size:17px;margin:24px 0 4px}
+  .tp-conta{display:flex;gap:7px;flex-wrap:wrap;margin:6px 0 8px}
+  .tp-b{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap;
+    color:var(--muted);background:var(--surface2);border:1px solid var(--line)}
+  .tp-b.acima{color:var(--green);background:var(--st-now-bg);border-color:transparent}
+  .tp-b.abaixo{color:var(--st-urgent);background:var(--st-urgent-bg);border-color:transparent}
+  .tp-tbl{background:var(--surface)}
+  .tp-tbl td.n{font-variant-numeric:lining-nums tabular-nums}
+  .tp-tbl th:last-child{min-width:166px}
+  .tp-tbl .tp-g td{background:var(--surface2);font-weight:700;color:var(--accent);font-family:var(--font-d)}
+  .tp-tbl .tp-g .d{color:var(--muted)}
+  .tp-tbl .d{display:block;font-size:12px;color:var(--muted);margin-top:2px;font-family:var(--font-b);font-weight:400}
+  .tp-tbl .x{display:block;font-size:12px;font-weight:700;margin-top:2px}
+  .tp-tbl tr.tp-q{cursor:pointer}
+  .tp-tbl tr.tp-q:hover td{background:var(--surface2)}
+  .tp-n{appearance:none;font:inherit;font-size:12.5px;min-width:32px;padding:2px 8px;margin:4px 5px 0 0;cursor:pointer;
+    border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--teal);font-weight:600}
+  .tp-n:hover{border-color:var(--teal);background:var(--st-now-bg)}
+  .tp-n.fora{border-style:dashed;color:var(--muted)}
+  .tp-l{appearance:none;border:0;background:none;padding:0;margin:0;font:inherit;color:var(--teal);text-align:left;
+    text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+  .tp-bt{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--teal);border-radius:8px;
+    font-family:var(--font-b);font-size:13.5px;font-weight:600;padding:7px 13px;cursor:pointer}
+  .tp-bt:hover{border-color:var(--teal);background:var(--st-now-bg)}
+  .tp-bt:disabled{opacity:.4;cursor:default}
+  .tp-ler{margin:18px 0 0}
+  .tp-ler summary{cursor:pointer;color:var(--teal);font-weight:600;font-size:14px}
+  .tp-ler li{margin:6px 0;font-size:13.5px;line-height:1.5}
+  #tp-jan{width:min(960px,96vw);max-width:none;max-height:94vh;padding:0;border:1px solid var(--line);border-radius:14px;
+    background:var(--surface);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.4);overflow:auto}
+  #tp-jan::backdrop{background:rgba(8,16,26,.6)}
+  .tp-topo{position:sticky;top:0;z-index:2;background:var(--surface);border-bottom:1px solid var(--line);padding:12px 18px;
+    display:flex;gap:10px 16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+  .tp-topo h3{font-size:18px}
+  .tp-topo .as{font-size:13.5px;color:var(--muted)}
+  .tp-nav{display:flex;gap:6px;flex-wrap:wrap}
+  .tp-corpo{padding:12px 18px 18px}
+  .tp-corpo p{margin:6px 0}
+  .tp-img{margin:10px 0;border:1px solid var(--line);border-radius:8px;background:#fff;min-height:120px;overflow-x:auto}
+  .tp-img img{display:block;width:100%;max-width:900px;height:auto;margin:0 auto}
+  .tp-img p{color:#5b6b7e;padding:14px 16px;margin:0}
+  .tp-dica{display:none}
+  #tp-m th,#tp-m td{text-align:center}
+  #tp-m th:first-child,#tp-m td:first-child{text-align:left}
+  #tp-m .certa{color:var(--green);background:var(--st-now-bg);font-weight:700}
+  @media (max-width:560px){
+    .tp-tbl .tp-rs{display:none}
+    .tp-tbl th:last-child{min-width:0}
+    .tp-tbl th,.tp-tbl td{padding:5px 6px}
+    .tp-l{overflow-wrap:anywhere}
+    .tp-tbl .tp-b{white-space:normal;border-radius:10px;padding:2px 7px;font-size:11.5px;line-height:1.3;text-align:center}
+    #tp-jan{width:100vw;max-height:100dvh;border-radius:0;border:0}
+    .tp-topo{padding:10px 12px}.tp-corpo{padding:10px 12px 16px}
+    .tp-dica{display:block}
+    .tp-img.grande img{width:760px;max-width:none}
+  }
+/* prova-turma: fim */
 </style>
 
 <header class="top">
@@ -341,7 +410,7 @@
       <div class="sub">Faculdade Três de Maio — SETREM · ENADE e PND dos 7 cursos de graduação</div>
     </div>
     <div class="spacer"></div>
-    <div class="updated tnum">Conteúdo revisado em <b id="upd">08/12/2026</b></div>
+    <div class="updated tnum">Conteúdo revisado em <b id="upd">14/12/2026</b></div>
     <button class="tbtn" id="theme" type="button">Tema</button>
   </div>
 </header>
@@ -684,6 +753,7 @@ var ATOS=/*__ATOS__*/;
 var RESULTADOS=/*__RESULTADOS__*/;
 /* todos os cursos da área de cada curso da SETREM, por ano do histórico — para a busca por instituição (cópia direta da planilha oficial do Inep) */
 var CONCORRENTES=/*__CONCORRENTES__*/;
+var PROVA_TURMA=/*__PROVA_TURMA__*/;
 
 /* abas — "Procuradoria" só entra quando destravada (código) */
 function tabList(){
@@ -1267,7 +1337,7 @@ function renderMain(){
       '<p class="note">Clique em um componente para ver, na tela, o perfil, as competências com suas habilidades e os objetos de conhecimento — conteúdo reproduzido exatamente conforme a portaria oficial.</p>';
     }
   } else if(curTab==='pg'){
-    h=renderProvas();
+    h=tpBotoes()+(pgSub==='turma'&&tpDados()?tpTela():renderProvas());
   } else if(curTab==='editais'){
     var eds=EDITAIS[curCourse]||[];
     if(!eds.length){ h='<div class="panel-head"><h2>Editais</h2><span class="cx">'+esc(cx)+'</span></div>'+waitBox('O edital do ENADE/PND da próxima avaliação de '+c.nome+' ainda não foi publicado. Aparecerá aqui, com resumo e link oficial do DOU, quando sair.'); }
@@ -1374,6 +1444,155 @@ function applyPI(){ document.body.classList.toggle('pi', isPI); refreshPIBadges(
   refreshAccess();
 })();
 
+/* prova-turma: início */
+/* ---------- Provas e gabaritos › Nossa turma na prova ----------
+   Dados: PROVA_TURMA[curso][ano], gerado dos microdados do Inep (pasta ENADE 2025, exporta_prova_painel.py).
+   O botão só aparece nos cursos que têm dados; nos outros a aba fica como sempre foi. */
+var pgSub='oficial', tpAno=null, tpQ=null;
+function tpAnos(k){var x=(typeof PROVA_TURMA!=='undefined'&&PROVA_TURMA[k])||null;return x?Object.keys(x).sort().reverse():[];}
+function tpDados(){var a=tpAnos(curCourse);if(!a.length)return null;return PROVA_TURMA[curCourse][a.indexOf(tpAno)>=0?tpAno:a[0]];}
+function tpMil(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
+function tpDec(n){return String(n).replace('.',',');}
+function tpPct(n){return n==null?'—':tpDec(n)+'%';}
+function tpSelo(c,antes){
+  var t={'acima':'▲ ','na média':'● ','abaixo':'▼ '}[c];
+  return '<span class="tp-b'+(c==='acima'||c==='abaixo'?' '+c:'')+'">'+(t||'')+(antes||'')+esc(c||'—')+'</span>';
+}
+function tpCelulas(x){  // turma, RS, Brasil e comparação de um grupo de questões
+  if(x.turma==null) return '<td class="n">—</td><td class="n tp-rs">—</td><td class="n">—</td><td><span class="d">sem respostas suficientes na turma</span></td>';
+  return '<td class="n"><b>'+tpPct(x.turma)+'</b><span class="d">'+x.acertos+' de '+x.respostas+'</span></td><td class="n tp-rs">'+tpPct(x.rs)+'</td><td class="n">'+tpPct(x.brasil)+'</td>'+
+    '<td>'+tpSelo(x.classe)+'<span class="d">à frente de '+tpPct(x.a_frente_de)+' dos cursos</span>'+(x.sinal_forte?'<span class="x">sinal mais forte</span>':'')+'</td>';
+}
+function tpNum(n,vale){return '<button type="button" class="tp-n'+(vale?'':' fora')+'" data-tq="'+n+'" title="Ver a questão '+n+(vale?'':' (não conta na nota)')+'">'+n+'</button>';}
+function tpAcertou(k,n){return k?'<b>'+k+' de '+n+'</b> alunos da turma '+(k===1?'acertou':'acertaram'):'<b>Nenhum</b> dos '+n+' alunos da turma acertou';}
+function tpNaoConta(q){return q.classe==='fora da nota'||q.classe==='anulada';}
+function tpBotoes(){
+  if(!tpAnos(curCourse).length) return '';
+  var b=function(id,txt){return '<button type="button" aria-pressed="'+(pgSub===id?'true':'false')+'" onclick="pgSub=\''+id+'\';renderMain();window.scrollTo(0,0);">'+txt+'</button>';};
+  return '<div class="cal-filter tp-troca">'+b('oficial','Provas e gabaritos')+b('turma','Nossa turma na prova')+'</div>';
+}
+function tpTela(){
+  var d=tpDados(), p=d.prova, anos=tpAnos(curCourse), valem={};
+  d.questoes.forEach(function(q){valem[q.n]=!tpNaoConta(q);});
+  var h='<div class="panel-head"><h2>Nossa turma na prova</h2><span class="cx">'+esc(d.curso)+' · Enade '+d.ano+'</span></div>';
+  if(anos.length>1) h+='<div class="cal-filter tp-anos">'+anos.map(function(a){
+    return '<button type="button" aria-pressed="'+(String(d.ano)===a?'true':'false')+'" onclick="tpAno=\''+a+'\';renderMain();">'+a+'</button>';}).join('')+'</div>';
+  var m=d.modalidade, cursos='cursos '+m.nome+' de '+esc(d.curso);
+  h+='<p class="tp-como">Como a turma foi em cada assunto e em cada questão, ao lado dos alunos do RS e do Brasil. As contas são feitas com os microdados do Inep, que trazem as respostas de cada aluno, sem nome. <b>Clique numa questão para abrir o enunciado</b>, o gabarito e o que a turma marcou.</p>';
+  if(m.pct_fora>=1) h+='<p class="tp-como">A comparação é só com os '+cursos+', como o nosso: '+tpPct(m.pct_fora)+' dos alunos da área que fizeram a prova no país são de cursos '+esc(m.outra)+' e ficam fora desta conta (no Conceito Enade, o Inep conta todos os cursos).</p>';
+  var li=function(a){return '<li><b>'+esc(a.nome)+'</b>: '+a.acertos+' de '+a.respostas+' ('+tpPct(a.turma)+'); alunos do Brasil, nas mesmas questões, '+tpPct(a.brasil)+(a.sinal_forte?' <span class="x">sinal mais forte</span>':'')+'</li>';};
+  if(d.atras.length||d.melhor.length) h+='<div class="card tp-olhar">'+
+    (d.atras.length?'<h4>Onde a turma mais ficou atrás do Brasil</h4><ul>'+d.atras.map(li).join('')+'</ul>':'')+
+    (d.melhor.length?'<h4>Onde a turma mais passou do Brasil</h4><ul>'+d.melhor.map(li).join('')+'</ul>':'')+
+    '<p class="note">Entram aqui os assuntos com '+d.minimo_respostas+' respostas ou mais. Onde não há “sinal mais forte”, a diferença pode ser sorte.</p></div>';
+
+  var conta=function(c){return d.assuntos.filter(function(a){return a.classe===c;}).length;};
+  h+='<h3 class="tp-h">Por assunto</h3><div class="tp-conta">'+['acima','na média','abaixo'].map(function(c){return tpSelo(c,conta(c)+' ');}).join('')+'</div>'+
+    '<p class="note" style="margin:0 0 8px">Comparação com os '+tpMil(d.cursos_comparados)+' '+cursos+' do país. São poucas respostas por assunto: um acerto a mais ou a menos na turma mudaria a coluna de '+d.muda_com_um.quantos+' dos '+d.muda_com_um.de+'. A tabela mostra onde olhar primeiro, não é conclusão fechada.</p>'+
+    '<table class="nt-tbl tp-tbl"><thead><tr><th>Assunto e questões</th><th class="n">Turma</th><th class="n tp-rs">RS</th><th class="n">Brasil</th><th>Comparação</th></tr></thead><tbody>';
+  var partes=[['FG','Formação Geral'],['CE','Componente Específico']];
+  partes.forEach(function(pt){
+    h+='<tr class="tp-g"><td>'+pt[1]+', no conjunto</td>'+tpCelulas(d.conjuntos[pt[0]])+'</tr>';
+    d.assuntos.filter(function(a){return a.parte===pt[0];}).forEach(function(a){
+      var u=a.uma_questao;
+      h+='<tr><td>'+esc(a.nome)+'<br>'+a.questoes.map(function(n){return tpNum(n,valem[n]);}).join('')+
+        (u?'<span class="d">A maior parte da diferença vem da questão '+u.questao+'; sem ela, '+tpPct(u.turma)+' contra '+tpPct(u.brasil)+'.</span>':'')+'</td>'+tpCelulas(a)+'</tr>';
+    });
+  });
+  h+='</tbody></table>';
+
+  h+='<h3 class="tp-h">Por dificuldade e por competência</h3><p class="note" style="margin:0 0 8px">As mesmas respostas, agrupadas de outro jeito. A dificuldade sai do que os alunos do país acertaram em cada questão; as competências são as do mapa da prova do Inep.</p>'+
+    '<table class="nt-tbl tp-tbl"><thead><tr><th>Grupo de questões</th><th class="n">Turma</th><th class="n tp-rs">RS</th><th class="n">Brasil</th><th>Comparação</th></tr></thead><tbody>';
+  [['Dificuldade',function(x){return x.tipo==='dificuldade';}],['Competências da Formação Geral',function(x){return x.parte==='FG';}],['Competências do Componente Específico',function(x){return x.parte==='CE';}]].forEach(function(g){
+    h+='<tr class="tp-g"><td colspan="5">'+g[0]+'</td></tr>'+d.tipos.filter(g[1]).map(function(x){
+      return '<tr><td>'+esc(x.nome)+'<span class="d">'+x.n_questoes+(x.n_questoes===1?' questão':' questões')+'</span></td>'+tpCelulas(x)+'</tr>';}).join('');
+  });
+  h+='</tbody></table>';
+
+  h+='<h3 class="tp-h">Questão por questão</h3><p class="note" style="margin:0 0 8px">A prova teve '+p.questoes+' questões objetivas, em '+p.cadernos+' cadernos de '+p.por_caderno+', e cada aluno fez um caderno. Por isso, cada questão foi respondida por '+p.min_alunos+' a '+p.max_alunos+' alunos da turma. Uma questão só é marcada como acima ou abaixo quando uma diferença desse tamanho seria rara numa turma igual ao Brasil (menos de 5 em 100). “Sem diferença clara” não quer dizer igual ao Brasil: com tão poucos alunos, só diferenças muito grandes são marcadas.</p>'+
+    '<p class="note" style="margin:0 0 8px">A turma acertou menos que os alunos do Brasil em '+d.questoes_menos+' questões e mais em '+d.questoes_mais+'.'+
+    (d.mesma_errada.length?' <b>Metade ou mais de quem respondeu marcou a mesma alternativa errada</b> nestas:<br>'+d.mesma_errada.map(function(n){return tpNum(n,true);}).join(''):'')+'</p>'+
+    '<table class="nt-tbl tp-tbl"><thead><tr><th class="n">Nº</th><th>Questão</th><th class="n">Turma</th><th class="n tp-rs">RS</th><th class="n">Brasil</th><th>Comparação</th></tr></thead><tbody>';
+  partes.forEach(function(pt){
+    h+='<tr class="tp-g"><td colspan="6">'+pt[1]+'</td></tr>';
+    d.questoes.filter(function(q){return q.parte===pt[0];}).forEach(function(q){
+      h+='<tr class="tp-q" data-tq="'+q.n+'"><td class="n">'+q.n+'</td><td><button type="button" class="tp-l" data-tq="'+q.n+'" title="Ver a questão '+q.n+'">'+esc(q.assuntos.join('; '))+'</button></td>'+
+        '<td class="n">'+(q.turma==null?'—':'<b>'+tpPct(q.turma)+'</b><span class="d">'+q.acertos+' de '+q.respostas+'</span>')+'</td><td class="n tp-rs">'+tpPct(q.rs)+'</td><td class="n">'+tpPct(q.brasil)+'</td><td>'+tpSelo(q.classe)+'</td></tr>';
+    });
+  });
+  h+='</tbody></table>';
+
+  h+='<h3 class="tp-h">Discursiva</h3><p class="tp-como">Média da turma: <b>'+tpDec(d.discursiva.turma)+'</b> de 20 pontos. Média dos cursos do Brasil: '+tpDec(d.discursiva.brasil)+'.</p>'+
+    '<button type="button" class="tp-bt" data-tq="disc">Ver a questão discursiva</button>';
+
+  var fora=d.questoes.filter(function(q){return q.classe==='fora da nota';}), anul=d.questoes.filter(function(q){return q.classe==='anulada';});
+  var ns=function(l){return (l.length>1?'questões ':'questão ')+l.map(function(q){return q.n;}).join(', ');};
+  h+='<details class="tp-ler"><summary>Como ler estes números</summary><ul>'+
+    '<li><b>De onde vêm:</b> os microdados trazem o que cada aluno do país marcou e a nota dele, sem nenhuma média ou comparação pronta; as porcentagens daqui são calculadas com essas respostas. O Conceito Enade não muda: é o publicado pelo Inep, na aba Nota e Conceito.</li>'+
+    '<li><b>Turma, RS e Brasil:</b> acertos sobre respostas dos alunos, sempre nas mesmas questões que a turma respondeu. RS e Brasil são os alunos dos '+cursos+'. Entra na conta quem marcou pelo menos uma alternativa válida na prova.</li>'+
+    '<li><b>Por assunto:</b> os assuntos são os do mapa da prova do Inep, e uma questão pode ter dois. ▲ acima é o terço de cursos que mais acertou; ● na média, o terço do meio; ▼ abaixo, o terço que menos acertou. A lista vai do assunto em que a turma ficou mais atrás do Brasil ao que ficou mais à frente.</li>'+
+    '<li><b>Sinal mais forte:</b> menos de 5 em cada 100 turmas do mesmo tamanho, sorteadas entre os alunos do país que fizeram os mesmos cadernos, iriam tão mal (ou, do outro lado, tão bem). Com tantos assuntos, a sorte sozinha marcaria cerca de '+d.esperado_acaso.abaixo+' abaixo e '+d.esperado_acaso.acima+' acima.</li>'+
+    (fora.length?'<li><b>Fora da nota</b> ('+ns(fora)+'): o Inep não contou na nota, pela regra da <a href="'+esc(d.fontes.nota_tecnica)+'" target="_blank" rel="noopener">Nota Técnica 15/2026</a>.</li>':'')+
+    (anul.length?'<li><b>Anulada</b> ('+ns(anul)+'): anulada pelo Inep no gabarito definitivo; não conta para ninguém.</li>':'')+
+    '<li><b>Turma pequena:</b> uma ou duas respostas mudam bastante uma porcentagem.</li></ul></details>'+
+    '<p class="note">Fontes: <a href="'+esc(d.fontes.microdados)+'" target="_blank" rel="noopener">microdados do Enade '+d.ano+'</a> e <a href="'+esc(d.fontes.provas)+'" target="_blank" rel="noopener">cadernos, gabaritos definitivos e mapa da prova</a>, do Inep. As questões aparecem como saíram no caderno do Inep.</p>';
+  return h;
+}
+function tpJanela(){
+  var j=document.getElementById('tp-jan'); if(j) return j;
+  j=document.createElement('dialog'); j.id='tp-jan'; j.setAttribute('aria-labelledby','tp-t');
+  j.innerHTML='<div class="tp-topo"><div><h3 id="tp-t"></h3><div class="as" id="tp-a"></div></div><div class="tp-nav">'+
+    '<button type="button" class="tp-bt" id="tp-ant">‹ Anterior</button><button type="button" class="tp-bt" id="tp-prox">Próxima ›</button><button type="button" class="tp-bt" id="tp-x">Fechar ✕</button></div></div>'+
+    '<div class="tp-corpo"><p id="tp-r"></p><div class="tp-img" id="tp-i"></div><p class="note tp-dica">Toque na questão para ampliar ou reduzir.</p><table class="nt-tbl" id="tp-m"></table><p class="note" id="tp-f"></p></div>';
+  document.body.appendChild(j);
+  document.getElementById('tp-ant').onclick=function(){tpVai(-1);};
+  document.getElementById('tp-prox').onclick=function(){tpVai(1);};
+  document.getElementById('tp-x').onclick=function(){j.close();};
+  j.addEventListener('close',function(){document.documentElement.style.overflow='';});
+  j.addEventListener('click',function(e){if(e.target===j)j.close();});
+  document.getElementById('tp-i').onclick=function(e){if(e.target.tagName==='IMG')this.classList.toggle('grande');};  // só muda no celular (ver o CSS)
+  return j;
+}
+function tpImagem(src,alt,link){
+  var cx=document.getElementById('tp-i'), im=new Image();
+  cx.innerHTML='<p>Abrindo a questão…</p>'; cx.scrollLeft=0;
+  im.alt=alt;
+  im.onload=function(){if(cx.getAttribute('data-src')===src){cx.innerHTML='';cx.appendChild(im);}};
+  im.onerror=function(){if(cx.getAttribute('data-src')===src)cx.innerHTML='<p>A imagem não abriu. <a href="'+esc(link)+'" target="_blank" rel="noopener">Ver a questão no caderno do Inep ›</a></p>';};
+  cx.setAttribute('data-src',src); im.src=src;
+}
+function tpAbre(n){
+  var d=tpDados(); if(!d) return;
+  var j=tpJanela(), el=function(i){return document.getElementById(i);}, parte, q=null, k=-1;
+  if(n==='disc'){
+    el('tp-t').textContent='Questão discursiva'; el('tp-a').textContent=d.discursiva.nota;
+    el('tp-r').hidden=true; el('tp-m').hidden=true;
+    el('tp-f').innerHTML='Na prova: página '+d.discursiva.pagina+' do caderno (<a href="'+esc(d.discursiva.link)+'" target="_blank" rel="noopener">abrir no site do Inep</a>).';
+    tpImagem(d.discursiva.imagem,'Questão discursiva, como saiu na prova',d.discursiva.link);
+  } else {
+    d.questoes.forEach(function(x,i){if(String(x.n)===String(n)){q=x;k=i;}});
+    if(!q) return;
+    parte=q.parte==='FG'?'Formação Geral':'Componente Específico';
+    el('tp-t').textContent='Questão '+q.n+' — '+parte; el('tp-a').textContent='Assunto: '+q.assuntos.join('; ');
+    el('tp-r').hidden=el('tp-m').hidden=false;
+    el('tp-r').innerHTML=q.classe==='anulada'?'Questão <b>anulada</b> pelo Inep no gabarito definitivo: não conta para ninguém.':
+      tpAcertou(q.acertos,q.respostas)+' ('+tpPct(q.turma)+') · RS '+tpPct(q.rs)+' · Brasil '+tpPct(q.brasil)+' '+tpSelo(q.classe)+(q.classe==='fora da nota'?' O Inep não contou esta questão na nota.':'');
+    var L=['A','B','C','D'], nt=q.marcas_turma.reduce(function(a,b){return a+b;},0), cl=function(l){return l===q.gabarito?' class="certa"':'';};
+    el('tp-m').innerHTML='<thead><tr><th>O que marcaram</th>'+L.map(function(l){return '<th'+cl(l)+'>'+l+(l===q.gabarito?' ✓ certa':'')+'</th>';}).join('')+'<th>em branco ou mais de uma</th></tr></thead><tbody>'+
+      '<tr><td>Turma ('+nt+(nt===1?' aluno':' alunos')+')</td>'+L.map(function(l,i){return '<td'+cl(l)+'>'+q.marcas_turma[i]+'</td>';}).join('')+'<td>'+q.marcas_turma[4]+'</td></tr>'+
+      '<tr><td>Brasil</td>'+L.map(function(l,i){return '<td'+cl(l)+'>'+tpPct(q.marcas_brasil[i])+'</td>';}).join('')+'<td>'+q.marcas_brasil[4].toFixed(1).replace('.',',')+'%</td></tr></tbody>';
+    el('tp-f').innerHTML=esc(q.competencia)+'. Habilidade: '+esc(q.habilidade)+'.<br>Na prova: caderno '+esc(q.caderno)+', questão '+q.posicao+', página '+q.pagina+' (<a href="'+esc(q.link)+'" target="_blank" rel="noopener">abrir o caderno no site do Inep</a>). Código Inep '+esc(q.codigo)+'.';
+    tpImagem(q.imagem,'Questão '+q.n+', como saiu na prova',q.link);
+  }
+  tpQ=k; el('tp-ant').hidden=el('tp-prox').hidden=k<0;
+  el('tp-ant').disabled=k<=0; el('tp-prox').disabled=k>=d.questoes.length-1;
+  if(!j.open){j.showModal();document.documentElement.style.overflow='hidden';}
+  j.scrollTop=0;
+}
+function tpVai(p){var d=tpDados(), k=tpQ+p; if(d&&tpQ>=0&&k>=0&&k<d.questoes.length) tpAbre(d.questoes[k].n);}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-tq]'); if(b) tpAbre(b.getAttribute('data-tq'));});
+document.addEventListener('keydown',function(e){var j=document.getElementById('tp-jan'); if(!j||!j.open) return; if(e.key==='ArrowLeft') tpVai(-1); if(e.key==='ArrowRight') tpVai(1);});
+/* prova-turma: fim */
 /* ---------- modal ---------- */
 function showModal(h){
   document.getElementById('modal-body').innerHTML=h;
