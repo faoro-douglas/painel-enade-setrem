@@ -986,15 +986,44 @@ function renderCenso(){
   }).join('');
   var h='<div class="panel-head"><h2>Censo da Educação Superior</h2><span class="cx">só Procuradoria · declaração institucional no Censup</span></div>';
   h+='<p class="note">Área só sua. Os coordenadores não cuidam do Censo — quem declara é a IES (representante legal + Recenseador Institucional). Esta aba reúne, num lugar só, o cronograma, a legislação e os manuais.</p>';
-  h+='<div style="background:var(--surface2);border-left:4px solid var(--violet);border-radius:0 10px 10px 0;padding:11px 14px;margin:6px 0 16px">'+
-     '<div style="font-weight:700;color:var(--violet);font-size:13.5px">Próximo ciclo — Censo 2026 (coleta em 2027)</div>'+
-     '<div style="font-size:12.5px;color:var(--ink);margin-top:3px">Cronograma <b>ainda não publicado</b> — deve sair por volta de dezembro/2026 (a Portaria 771 do ciclo anterior saiu em 05/12/2025). O robô vigia todo dia útil e avisa por e-mail assim que a portaria sair.</div></div>';
-  h+='<div class="cal-group">Calendário do ciclo 2025 (coleta 2026) — encerrado</div>';
+  // --- Ciclo ATUAL: Censo 2026 (ano letivo 2026, coleta 2027) — Portaria INEP 619/2026 ---
+  var p619='https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=15/12/2026&jornal=600&pagina=9&totalArquivos=30';
+  var tag=function(ies){return '<span style="font-size:10px;font-weight:800;letter-spacing:.3px;padding:2px 7px;border-radius:5px;background:'+(ies?'var(--st-now-bg)':'var(--surface2)')+';color:'+(ies?'var(--teal)':'var(--muted)')+'">'+(ies?'IES — VOCÊ':'INEP')+'</span>';};
+  var crono=[
+    {n:1,d:'20/01 a 26/02/2027',t:'Confirmação de cadastro do Recenseador Institucional (RI)',ies:1},
+    {n:2,d:'01/02 a 25/03/2027',t:'Preenchimento dos dados censitários (verificação de erros sem pendências)',ies:1},
+    {n:3,d:'29/03 a 20/04/2027',t:'Conferência, ajustes e envio das justificativas dos relatórios de consistência',ies:1},
+    {n:4,d:'22/04 a 11/05/2027',t:'Análise e resposta às justificativas pelo Inep',ies:0},
+    {n:5,d:'12/05 a 04/06/2027',t:'Verificação de conformidade (após ajustar com base nas respostas do Inep)',ies:1},
+    {n:6,d:'07/06 a 18/06/2027',t:'Análise dos dados pelo Inep (edição bloqueada para as IES)',ies:0},
+    {n:7,d:'07/06 a 11/06/2027',t:'Notificação no DOU das IES que não fizeram a verificação de conformidade',ies:0,sanc:1},
+    {n:8,d:'21/06 a 16/07/2027',t:'Retificação de dados e conclusão do preenchimento',ies:1},
+    {n:9,d:'19/07/2027',t:'Registro no Censup das IES que não concluíram nem foram dispensadas do preenchimento',ies:0,sanc:1},
+    {n:10,d:'19/07 a 23/07/2027',t:'Publicação no DOU da relação das IES não concluídas / não dispensadas',ies:0,sanc:1},
+    {n:11,d:'20/07 a 09/08/2027',t:'Consolidação e homologação dos dados',ies:0},
+    {n:12,d:'10/08 a 22/10/2027',t:'Preparação dos produtos de divulgação do Censo',ies:0},
+    {n:13,d:'25/10/2027',t:'Divulgação do Censo da Educação Superior',ies:0}
+  ];
+  var cRows=crono.map(function(f){
+    return '<div style="display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-top:1px solid var(--line)'+(f.ies?';background:var(--st-now-bg)':'')+'">'+
+      '<div style="min-width:24px;font-weight:800;color:var(--muted);font-size:12px;padding-top:2px">'+f.n+'</div>'+
+      pill(f.d,f.sanc)+
+      '<div style="font-size:13.5px;flex:1"><b>'+esc(f.t)+'</b>'+(f.sanc?' <span style="color:var(--wine);font-size:11.5px">· aparece no DOU — atenção do PI</span>':'')+
+      '<div style="margin-top:4px">'+tag(f.ies)+'</div></div></div>';
+  }).join('');
+  h+='<div style="background:var(--st-now-bg);border-left:4px solid var(--teal);border-radius:0 10px 10px 0;padding:12px 15px;margin:6px 0 10px">'+
+     '<div style="font-weight:800;color:var(--teal);font-size:14px">Ciclo atual — Censo 2026 (ano letivo 2026, coleta em 2027)</div>'+
+     '<div style="font-size:12.5px;color:var(--ink);margin-top:4px">Cronograma publicado pela <a href="'+p619+'" target="_blank" rel="noopener"><b>Portaria INEP nº 619, de 14/12/2026</b></a> — DOU Seção 1, Edição Extra A nº 235, de 15/12/2026. Quem declara no Censup é a IES: <b>representante legal + Recenseador Institucional</b>.</div>'+
+     '<div style="font-size:12.5px;color:var(--ink);margin-top:8px"><b>Suas datas-chave (SETREM):</b> confirmar o RI a partir de <b>20/01/2027</b> · preenchimento no Censup de <b>01/02 a 25/03/2027</b> · <b>conclusão do preenchimento até 16/07/2027</b>. Depois é com o Inep, até a <b>divulgação em 25/10/2027</b>.</div></div>';
+  h+='<div class="cal-group" style="margin-top:14px">Cronograma completo — 13 passos <span style="font-weight:400;color:var(--muted)">(as linhas em destaque são as suas)</span></div>';
+  h+='<div class="card" style="padding:2px 8px">'+cRows+'</div>';
+  h+='<div class="cal-group" style="margin-top:18px">Ciclo anterior — Censo 2025 (coleta 2026) · encerrado</div>';
   h+='<p class="note" style="margin-top:2px">Prazos fixados pela <a href="'+L.p771+'" target="_blank" rel="noopener">Portaria INEP nº 771, de 05/12/2025</a> (conferidos na cartilha oficial do INEP).</p>';
   h+='<div class="card" style="padding:4px 14px">'+rows+'</div>';
   h+='<div class="cal-group" style="margin-top:18px">Legislação do Censo</div>';
   h+='<div class="card"><div style="font-size:13px;line-height:2">'+
-     '<a href="'+L.p771+'" target="_blank" rel="noopener">Portaria INEP nº 771/2025 — Cronograma do Censo</a><br>'+
+     '<a href="'+p619+'" target="_blank" rel="noopener">Portaria INEP nº 619/2026 — Cronograma do Censo 2026 (coleta 2027)</a><br>'+
+     '<a href="'+L.p771+'" target="_blank" rel="noopener">Portaria INEP nº 771/2025 — Cronograma do Censo 2025 (anterior)</a><br>'+
      '<a href="'+L.d9235+'" target="_blank" rel="noopener">Decreto nº 9.235/2017, art. 103 — obrigação de declarar o Censo todo ano</a><br>'+
      '<b>Portaria MEC nº 794/2013</b> — regras gerais do Censo<br>'+
      '<b>Decreto nº 6.425/2008</b> — base da obrigatoriedade<br>'+
@@ -1007,7 +1036,7 @@ function renderCenso(){
      '<a href="'+L.censup+'" target="_blank" rel="noopener">Sistema Censup — onde a declaração é feita ›</a><br>'+
      '<a href="'+L.result+'" target="_blank" rel="noopener">Resultados e Painel Estatístico ›</a>'+
      '</div></div>';
-  h+='<p class="note">Confira sempre o ato oficial antes de agir. As datas foram conferidas na cartilha oficial do INEP (base legal: Portaria INEP 771/2025). O próximo cronograma (2027) entra aqui assim que o INEP publicar.</p>';
+  h+='<p class="note">Confira sempre o ato oficial antes de agir. O cronograma do ciclo atual foi conferido no texto oficial da <b>Portaria INEP nº 619, de 14/12/2026</b> (DOU Seção 1, Edição Extra A nº 235; código de autenticidade 06002026121500009). O ciclo de 2025 segue a Portaria INEP 771/2025.</p>';
   return h;
 }
 function renderPIEnade(){
